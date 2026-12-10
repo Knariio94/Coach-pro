@@ -452,7 +452,7 @@ html[data-screen=config] #view .cp-cloud-actions{grid-template-columns:minmax(0,
 
 .cp-pack-panel{padding:8px;border:1px solid var(--line);border-radius:10px;margin:9px 0}.cp-pack-entry{padding:4px 0;font-size:13px}.cp-pack-entry span{min-width:0;flex:1;overflow-wrap:anywhere}.cp-pack-entry button{font-size:12px;min-height:40px}.cp-pack-panel button:disabled{opacity:.5}.abpgrid .row button{min-width:0;font-size:12px;padding:7px 5px}
 
-/* V0.85.2 — stadium welcome, independent of training modules */
+/* V0.86 — stadium welcome, independent of training modules */
 html[data-screen=welcome] body{background:#071510}
 html[data-screen=welcome] main{max-width:none;padding:0;display:block}
 .cp85-welcome{position:relative;min-height:100vh;min-height:100dvh;isolation:isolate;overflow:hidden;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top)) 18px max(24px,env(safe-area-inset-bottom));color:#f7faf6;text-align:center;background:#071510}
@@ -488,7 +488,7 @@ html[data-screen=welcome] main{max-width:none;padding:0;display:block}
 @media print{.cp85-welcome{display:none!important}}
 .cp85-top label.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
-/* V0.85.2: account status and one-time entrance */
+/* V0.86: account status and one-time entrance */
 .cp852-account{display:flex;align-items:center;gap:10px;padding:2px 3px 6px;min-width:0;color:#e5f4e3}
 .cp852-account-dot{width:9px;height:9px;border-radius:50%;background:#a9eb70;box-shadow:0 0 0 4px #a9eb701b;flex:none;margin:0 3px}
 .cp852-account>span:last-child{min-width:0;display:grid;gap:2px}
@@ -498,7 +498,40 @@ html[data-screen=welcome] main{max-width:none;padding:0;display:block}
 @media(prefers-reduced-motion:no-preference){.cp852-intro .cp85-emblem,.cp852-intro .cp85-brand{animation:cp852-enter .55s ease-out both}.cp852-intro .cp85-description,.cp852-intro .cp85-features{animation:cp852-enter .55s .12s ease-out both}.cp852-intro .cp85-access{animation:cp852-enter .55s .23s ease-out both}}
 @media(prefers-reduced-motion:reduce){.cp852-intro *{animation:none!important}}
 
-</style></head><body><main><header><div class="app-wordmark"><span class="app-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 4v16M2 9h4v6H2m20-6h-4v6h4"/><circle cx="12" cy="12" r="3"/></svg></span><div><div class="eyebrow">Asistente de campo · V0.85.2</div><h1>COACH <span>PRO</span></h1><small id="team-header">Planifica. Entrena. Ajusta.</small></div></div><div class="row no-print" style="gap:6px;justify-content:flex-end"><span class="tag" id="storage-status">LOCAL</span><button class="small" id="open-config" aria-label="Configuración">⚙ Ajustes</button></div></header><div id="screen-context" class="screen-context no-print"></div><div id="view"></div><p id="app-footer" class="footer-note no-print">Coach Pro · Revisa las cargas y la adecuación antes de cada sesión. Datos guardados en este dispositivo.</p></main><nav class="tabs" aria-label="Navegación rápida"><button data-tab="home" aria-pressed="false">⌂<br>Inicio</button><button data-tab="session" aria-pressed="false">⚡<br>Sesión</button><button data-tab="library" aria-pressed="false">▤<br>Tareas</button><button data-tab="week" aria-pressed="false">▦<br>Semana</button><button data-tab="board" aria-pressed="false">▧<br>Pizarra</button></nav><script>
+
+/* V0.86 — illustrated interactive tour, independent from training state */
+.cp85-access .cp86-launch{display:flex;align-items:center;justify-content:center;gap:8px;background:transparent;border-color:#96bc9960;font-size:13px;font-weight:650;min-height:44px}
+.cp86-launch svg{width:18px;height:18px;color:#b4ed52}
+#cp86-tour{position:fixed;inset:0;max-width:none;max-height:none;width:100%;height:100%;height:100dvh;margin:0;padding:0;border:0;background:#081712;color:#f5faf6;overflow:auto;overscroll-behavior:contain}
+#cp86-tour::backdrop{background:#081712}
+.cp86-wrap{width:min(100%,560px);margin:auto;min-height:100%;display:grid;align-content:center;gap:clamp(10px,2.4vh,20px);padding:max(16px,env(safe-area-inset-top)) 18px max(16px,env(safe-area-inset-bottom))}
+.cp86-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cp86-head strong{font-size:16px;letter-spacing:-.03em}.cp86-head strong span{color:#b4ed52}
+#cp86-tour button{background:#173128;color:#f5faf6;border:1px solid #416253;min-height:44px}
+#cp86-tour button.primary{background:#b4ed52;color:#102017;border-color:#b4ed52}
+#cp86-tour button:disabled{opacity:.42}
+.cp86-stepbar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.cp86-stepbar span{height:4px;background:#315146;border-radius:4px;overflow:hidden}
+.cp86-stepbar span.done{background:#b4ed52}.cp86-stepbar span.current i{display:block;width:0;height:100%;background:#b4ed52;border-radius:4px}
+.cp86-art{display:grid;place-items:center;min-height:0;width:100%;aspect-ratio:16/10;max-height:36vh;border-radius:20px;border:1px solid #416253;background:radial-gradient(ellipse at 50% 40%,#214d3a,#0c211a);overflow:hidden}
+.cp86-art svg{width:100%;height:100%;max-height:100%;display:block}
+.cp86-copy{text-align:center;min-height:114px;display:grid;align-content:center;gap:7px}
+.cp86-copy h2{color:#fff;font-size:clamp(24px,6vw,36px);line-height:1.12;margin:0;letter-spacing:-.035em}
+.cp86-copy p{color:#d0dfd6;font-size:clamp(14px,3vw,17px);margin:0;line-height:1.45}
+.cp86-counter{font-size:11px;font-weight:750;letter-spacing:.14em;color:#b4ed52;text-transform:uppercase}
+.cp86-controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px}.cp86-controls button{padding:8px 6px;font-size:13px}
+.cp86-controls button:last-child{font-weight:750}
+.cp86-a{transform-box:fill-box;transform-origin:center}
+@keyframes cp86-reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cp86-move{0%,15%{transform:translate(0,0)}75%,100%{transform:translate(var(--dx,0px),var(--dy,0px))}}
+@keyframes cp86-draw{from{stroke-dashoffset:140}to{stroke-dashoffset:0}}
+@keyframes cp86-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){.cp86-art .cp86-a{animation:cp86-reveal .6s var(--delay,0s) both}.cp86-art .cp86-move{animation:cp86-move 3s .6s ease-in-out both}.cp86-art .cp86-draw{stroke-dasharray:140;animation:cp86-draw 2s .5s both}.cp86-art .cp86-pulse{animation:cp86-pulse 2s .5s infinite}}
+#cp86-tour[data-paused=true] .cp86-art *{animation-play-state:paused!important}
+@media(orientation:landscape) and (max-height:620px) and (min-width:600px){.cp86-wrap{width:min(100%,1000px);grid-template-columns:1fr 1fr;gap:10px 24px}.cp86-head,.cp86-stepbar{grid-column:1/-1}.cp86-art{grid-column:1;grid-row:3/5;max-height:55vh}.cp86-copy{grid-column:2;min-height:0}.cp86-controls{grid-column:2}}
+@media print{#cp86-tour{display:none!important}}
+
+</style></head><body><main><header><div class="app-wordmark"><span class="app-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 4v16M2 9h4v6H2m20-6h-4v6h4"/><circle cx="12" cy="12" r="3"/></svg></span><div><div class="eyebrow">Asistente de campo · V0.86</div><h1>COACH <span>PRO</span></h1><small id="team-header">Planifica. Entrena. Ajusta.</small></div></div><div class="row no-print" style="gap:6px;justify-content:flex-end"><span class="tag" id="storage-status">LOCAL</span><button class="small" id="open-config" aria-label="Configuración">⚙ Ajustes</button></div></header><div id="screen-context" class="screen-context no-print"></div><div id="view"></div><p id="app-footer" class="footer-note no-print">Coach Pro · Revisa las cargas y la adecuación antes de cada sesión. Datos guardados en este dispositivo.</p></main><nav class="tabs" aria-label="Navegación rápida"><button data-tab="home" aria-pressed="false">⌂<br>Inicio</button><button data-tab="session" aria-pressed="false">⚡<br>Sesión</button><button data-tab="library" aria-pressed="false">▤<br>Tareas</button><button data-tab="week" aria-pressed="false">▦<br>Semana</button><button data-tab="board" aria-pressed="false">▧<br>Pizarra</button></nav><script>
 'use strict';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
@@ -1949,7 +1982,7 @@ function configSettings(v,f=defaults){v=v&&typeof v==='object'?v:{};return{n:con
 function configClean(v){v=v&&typeof v==='object'?v:{};return{team:configText(v.team,80),coach:configText(v.coach,80),theme:CONFIG_THEMES.includes(v.theme)?v.theme:'dark',homeColor:configColor(v.homeColor,'#3295ef'),awayColor:configColor(v.awayColor,'#e45353'),vibrate:v.vibrate!==false,prefs:configSettings(v.prefs,defaults)}}
 let profile=configClean(load('profile',{}));
 function configApplyAppearance(){document.documentElement?.setAttribute('data-theme',profile.theme);let h=document.getElementById('team-header');if(h)h.textContent=[profile.team,profile.coach].filter(Boolean).join(' · ')||'Planifica. Entrena. Ajusta.'}
-function configView(){let p=profile,f=p.prefs;let option=(id,items,val)=>'<select id="'+id+'">'+planOpts(items,val)+'</select>';return '<section class="panel config-form"><div class="eyebrow">Configuración</div><h2>Mi perfil de entrenador</h2><label class="field">Equipo o club<input id="cfg-team" maxlength="80" placeholder="Nombre del equipo" value="'+esc(p.team)+'"></label><label class="field">Entrenador<input id="cfg-coach" maxlength="80" placeholder="Nombre o alias" value="'+esc(p.coach)+'"></label><h3>Preferencias de entrenamiento</h3><p class="muted">Estas son tus preferencias habituales. No modifican las sesiones guardadas.</p><div class="grid"><label class="field">Jugadores de campo<input id="cfg-n" type="number" min="4" max="30" value="'+f.n+'"></label><label class="field">Porteros<input id="cfg-k" type="number" min="0" max="4" value="'+f.k+'"></label><label class="field">Duración habitual'+option('cfg-d',[45,60,75,90,120],f.d)+'</label><label class="field">Categoría'+option('cfg-category',CONFIG_CATS,f.category)+'</label></div><label class="field">Objetivo habitual'+option('cfg-objective',objectives,f.objective)+'</label><div class="grid"><label class="field">Carga'+option('cfg-load',['Baja','Media','Alta'],f.load)+'</label><label class="field">Momento respecto al partido'+option('cfg-day',CONFIG_DAYS,f.day)+'</label></div><h3>Recursos habituales del club</h3>'+clubResourceFields(f)+'<h3>Apariencia y pizarra</h3><label class="field">Tema<select id="cfg-theme">'+[['dark','Oscuro original'],['blue','Azul noche'],['contrast','Alto contraste']].map(([k,t])=>'<option value="'+k+'" '+(k===p.theme?'selected':'')+'>'+t+'</option>').join('')+'</select></label><div class="grid"><label class="field">Mi equipo<input type="color" id="cfg-home" value="'+p.homeColor+'"></label><label class="field">Rival<input type="color" id="cfg-away" value="'+p.awayColor+'"></label></div><label class="config-check"><input type="checkbox" id="cfg-vibrate" '+(p.vibrate?'checked':'')+'> Vibrar al terminar el cronómetro (si el dispositivo lo admite)</label><div class="actions config-actions"><button class="primary" id="cfg-save">Guardar ajustes</button><button id="cfg-reset">Restablecer ajustes</button></div><p class="config-info">Los colores de las fichas se aplican también a las vistas previas ABP. El color no modifica el esquema ni las posiciones.</p></section><section class="panel"><h3>Mis datos y copias de seguridad</h3><p class="muted">Los datos están en este navegador. Conserva una copia privada antes de borrar datos, cambiar de dispositivo o reinstalar.</p><div class="config-stats"><div><b>'+saved.length+'</b><small>Sesiones</small></div><div><b>'+bSaved.length+'</b><small>Jugadas y pizarras</small></div><div><b>'+players.length+'</b><small>Jugadores</small></div><div><b>'+Object.keys(attendance).length+'</b><small>Listas de asistencia</small></div></div><button id="backup" class="primary full">Exportar copia completa JSON</button><label class="field" style="margin-top:12px">Importar copia<input id="restore" type="file" accept=".json,application/json"></label><p class="config-info">La copia puede contener nombres de jugadores y otros datos del club. No la publiques ni la subas al repositorio público.</p></section>'+cpCloudView()+'<section class="panel"><h3>Coach Pro V0.85.2</h3><p class="muted">Modo local disponible · Conexión privada opcional. La web puede funcionar sin internet después de cargar y almacenar sus archivos.</p><button id="cfg-install" class="full">Cómo instalar la aplicación</button><p id="cfg-install-help" hidden class="meta">Android: abre el menú de Chrome y elige Instalar aplicación o Añadir a pantalla de inicio. iPhone/iPad: abre en Safari, toca Compartir y Añadir a pantalla de inicio. En ordenador, busca el icono de instalación en la barra de direcciones.</p></section>'}
+function configView(){let p=profile,f=p.prefs;let option=(id,items,val)=>'<select id="'+id+'">'+planOpts(items,val)+'</select>';return '<section class="panel config-form"><div class="eyebrow">Configuración</div><h2>Mi perfil de entrenador</h2><label class="field">Equipo o club<input id="cfg-team" maxlength="80" placeholder="Nombre del equipo" value="'+esc(p.team)+'"></label><label class="field">Entrenador<input id="cfg-coach" maxlength="80" placeholder="Nombre o alias" value="'+esc(p.coach)+'"></label><h3>Preferencias de entrenamiento</h3><p class="muted">Estas son tus preferencias habituales. No modifican las sesiones guardadas.</p><div class="grid"><label class="field">Jugadores de campo<input id="cfg-n" type="number" min="4" max="30" value="'+f.n+'"></label><label class="field">Porteros<input id="cfg-k" type="number" min="0" max="4" value="'+f.k+'"></label><label class="field">Duración habitual'+option('cfg-d',[45,60,75,90,120],f.d)+'</label><label class="field">Categoría'+option('cfg-category',CONFIG_CATS,f.category)+'</label></div><label class="field">Objetivo habitual'+option('cfg-objective',objectives,f.objective)+'</label><div class="grid"><label class="field">Carga'+option('cfg-load',['Baja','Media','Alta'],f.load)+'</label><label class="field">Momento respecto al partido'+option('cfg-day',CONFIG_DAYS,f.day)+'</label></div><h3>Recursos habituales del club</h3>'+clubResourceFields(f)+'<h3>Apariencia y pizarra</h3><label class="field">Tema<select id="cfg-theme">'+[['dark','Oscuro original'],['blue','Azul noche'],['contrast','Alto contraste']].map(([k,t])=>'<option value="'+k+'" '+(k===p.theme?'selected':'')+'>'+t+'</option>').join('')+'</select></label><div class="grid"><label class="field">Mi equipo<input type="color" id="cfg-home" value="'+p.homeColor+'"></label><label class="field">Rival<input type="color" id="cfg-away" value="'+p.awayColor+'"></label></div><label class="config-check"><input type="checkbox" id="cfg-vibrate" '+(p.vibrate?'checked':'')+'> Vibrar al terminar el cronómetro (si el dispositivo lo admite)</label><div class="actions config-actions"><button class="primary" id="cfg-save">Guardar ajustes</button><button id="cfg-reset">Restablecer ajustes</button></div><p class="config-info">Los colores de las fichas se aplican también a las vistas previas ABP. El color no modifica el esquema ni las posiciones.</p></section><section class="panel"><h3>Mis datos y copias de seguridad</h3><p class="muted">Los datos están en este navegador. Conserva una copia privada antes de borrar datos, cambiar de dispositivo o reinstalar.</p><div class="config-stats"><div><b>'+saved.length+'</b><small>Sesiones</small></div><div><b>'+bSaved.length+'</b><small>Jugadas y pizarras</small></div><div><b>'+players.length+'</b><small>Jugadores</small></div><div><b>'+Object.keys(attendance).length+'</b><small>Listas de asistencia</small></div></div><button id="backup" class="primary full">Exportar copia completa JSON</button><label class="field" style="margin-top:12px">Importar copia<input id="restore" type="file" accept=".json,application/json"></label><p class="config-info">La copia puede contener nombres de jugadores y otros datos del club. No la publiques ni la subas al repositorio público.</p></section>'+cpCloudView()+'<section class="panel"><h3>Coach Pro V0.86</h3><p class="muted">Modo local disponible · Conexión privada opcional. La web puede funcionar sin internet después de cargar y almacenar sus archivos.</p><button id="cfg-install" class="full">Cómo instalar la aplicación</button><p id="cfg-install-help" hidden class="meta">Android: abre el menú de Chrome y elige Instalar aplicación o Añadir a pantalla de inicio. iPhone/iPad: abre en Safari, toca Compartir y Añadir a pantalla de inicio. En ordenador, busca el icono de instalación en la barra de direcciones.</p></section>'}
 function configSave(){let get=id=>document.getElementById(id).value;let n=Number(get('cfg-n')),k=Number(get('cfg-k'));if(!Number.isInteger(n)||n<4||n>30||!Number.isInteger(k)||k<0||k>4)return false;profile=configClean({team:get('cfg-team'),coach:get('cfg-coach'),theme:get('cfg-theme'),homeColor:get('cfg-home'),awayColor:get('cfg-away'),vibrate:document.getElementById('cfg-vibrate').checked,prefs:{n,k,d:+get('cfg-d'),category:get('cfg-category'),objective:get('cfg-objective'),load:get('cfg-load'),day:get('cfg-day'),...clubReadResources()}});return save('profile',profile)}
 function configUseDefaults(){settings={...profile.prefs};save('settings',settings);render();return true}
 function configSnapshot(){bPhaseSync();let cs={};for(let [k,c] of clocks)if(k.startsWith('s-')){refreshClock(c);cs[k]={...c}}return{format:'coach-pro',version:3,exportedAt:new Date().toISOString(),settings,profile,week,saved,favorites,boards:bSaved,plans,players,attendance,matches,privateExercises,boardVertical:bVertical,boardDraft:{board,title:bTitle,notes:bNotes,category:bCategory},trainingDraft:session?{session,index:fieldIndex,done:fieldDone,clocks:cs}:null}}
@@ -2246,7 +2279,7 @@ function homeIcon(k){
  const shapes={home:'<path d="m3 10 9-7 9 7v10H3zM9 20v-6h6v6"/>',session:'<path d="M13 2 4 14h7l-1 8 10-12h-8z"/>',library:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/>',week:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-12 4h2m4 0h2m-8 3h2"/>',board:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 4v16M2 9h4v6H2m20-6h-4v6h4"/><circle cx="12" cy="12" r="3"/>',abp:'<path d="M5 22V3l14 3-14 5"/><path d="M5 17a5 5 0 0 1 5 5"/>',team:'<circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/>',saved:'<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/>',config:'<circle cx="12" cy="12" r="3"/><path d="m10 3-.8 2.4-2.1 1-2.5-.5-2 3.5 1.7 1.9v2.4l-1.7 1.9 2 3.5 2.5-.5 2.1 1 .8 2.4h4l.8-2.4 2.1-1 2.5.5 2-3.5-1.7-1.9v-2.4l1.7-1.9-2-3.5-2.5.5-2.1-1L14 3z"/>',local:'<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',check:'<path d="m5 12 4 4 10-10"/>'};
  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(shapes[k]||shapes.check)+'</svg>'
 }
-/* V0.85.2: only the welcome page is localized; the stored preference is reusable. */
+/* V0.86: only the welcome page is localized; the stored preference is reusable. */
 const CP85_TEXT={
  es:['Tu asistente de fútbol','Idioma','PLANIFICA · ENTRENA · EVOLUCIONA','Todo lo que necesitas para preparar tus entrenamientos, gestionar tu equipo y llevar tus ideas al campo.','Entrenamientos','Pizarra táctica','Planificación','Iniciar sesión / Crear cuenta','Continuar sin cuenta','Entrar en Coach Pro','Correo electrónico','Contraseña','Iniciar sesión','Crear cuenta','Volver','La cuenta es opcional. Tus datos locales siguen en este dispositivo.','La bienvenida está traducida; los módulos aún están en español.','Diseñado para entrenadores de fútbol'],
  en:['Your football assistant','Language','PLAN · TRAIN · EVOLVE','Prepare your training sessions, manage your team and bring your ideas onto the pitch.','Training','Tactical board','Planning','Sign in / Create account','Continue without an account','Enter Coach Pro','Email','Password','Sign in','Create account','Back','An account is optional. Your local data stays on this device.','The welcome screen is translated; the modules are still in Spanish.','Designed for football coaches'],
@@ -2265,11 +2298,122 @@ function welcomeView(){
  const langs=[['es','Español'],['en','English'],['pt','Português'],['fr','Français']];
  const select='<label class="sr-only" for="cp85-lang">'+t[1]+'</label><select id="cp85-lang" aria-label="'+t[1]+'">'+langs.map(([k,n])=>'<option value="'+k+'" '+(k===cp85Lang?'selected':'')+'>'+n+'</option>').join('')+'</select>';
  const form='<label class="field">'+t[10]+'<input id="cp-cloud-email" type="email" autocomplete="username" maxlength="254" placeholder="tu@email.com"></label><label class="field">'+t[11]+'<input id="cp-cloud-password" type="password" autocomplete="current-password" maxlength="128"></label><div class="actions"><button id="cp-cloud-login" class="primary">'+t[12]+'</button><button id="cp-cloud-signup">'+t[13]+'</button></div><p id="cp-cloud-message" role="status" aria-live="polite">'+esc(cpCloudMessage||'')+'</p><button id="cp85-auth-close">'+t[14]+'</button>';
+ const tour=(!cp85AuthOpen||a)?'<button type="button" class="cp86-launch" id="cp86-launch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg>'+CP86_TOUR[cp85Lang].launch+' · 42 s</button>':'';
  const access=a?account+'<button class="primary" data-tab="home">'+t[9]+' →</button>':cp85AuthOpen?form:'<button class="primary" id="cp85-auth-open">'+t[7]+' →</button><button data-tab="home">'+t[8]+'</button><p>'+t[15]+'</p>';
- return '<section class="cp85-welcome'+(animate?' cp852-intro':'')+'" lang="'+cp85Lang+'">'+cp85Stadium()+'<div class="cp85-shell"><div class="cp85-top"><span class="eyebrow">'+t[0]+'</span>'+select+'</div><div class="cp85-emblem" aria-hidden="true">'+homeIcon('board')+'</div><div class="cp85-brand"><h1 class="brand-word">COACH <span>PRO</span></h1><p class="brand-line">'+t[2]+'</p></div><p class="cp85-description">'+t[3]+'</p><div class="cp85-features"><span>'+homeIcon('session')+t[4]+'</span><span>'+homeIcon('board')+t[5]+'</span><span>'+homeIcon('week')+t[6]+'</span></div><div class="cp85-access">'+access+(cp85Lang!=='es'?'<p>'+t[16]+'</p>':'')+'</div><p class="cp85-credits">'+t[17]+' · V0.85.2<small>Designed by Jose Santos</small></p></div></section>';
+ return '<section class="cp85-welcome'+(animate?' cp852-intro':'')+'" lang="'+cp85Lang+'">'+cp85Stadium()+'<div class="cp85-shell"><div class="cp85-top"><span class="eyebrow">'+t[0]+'</span>'+select+'</div><div class="cp85-emblem" aria-hidden="true">'+homeIcon('board')+'</div><div class="cp85-brand"><h1 class="brand-word">COACH <span>PRO</span></h1><p class="brand-line">'+t[2]+'</p></div><p class="cp85-description">'+t[3]+'</p><div class="cp85-features"><span>'+homeIcon('session')+t[4]+'</span><span>'+homeIcon('board')+t[5]+'</span><span>'+homeIcon('week')+t[6]+'</span></div><div class="cp85-access">'+access+tour+(cp85Lang!=='es'?'<p>'+t[16]+'</p>':'')+'</div><p class="cp85-credits">'+t[17]+' · V0.86<small>Designed by Jose Santos</small></p></div></section>';
 }
 document.addEventListener('change',e=>{if(e.target.id!=='cp85-lang')return;if(cpCloudBusy){e.target.value=cp85Lang;return}const v=e.target.value;if(!Object.hasOwn(CP85_TEXT,v))return;cp85Lang=v;try{localStorage.setItem('coachpro-language-v1',v)}catch{}render();document.getElementById('cp85-lang')?.focus()});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||tab!=='welcome'||cpCloudBusy)return;if(b.id==='cp85-auth-open'||b.id==='cp85-auth-close'){cp85AuthOpen=b.id==='cp85-auth-open';cpCloudMessage='';render();document.getElementById(cp85AuthOpen?'cp-cloud-email':'cp85-auth-open')?.focus()}});
+
+/* V0.86: seven scenes, six seconds each; no network, audio, or account required. */
+const CP86_TOUR={
+ es:{launch:'Descubre Coach Pro',skip:'Salir',back:'Anterior',next:'Siguiente',pause:'Pausar',play:'Reanudar',replay:'Repetir',finish:'Finalizar',step:'Función',slides:[
+ ['Entrena a tu manera','Genera sesiones adaptadas a tus jugadores, objetivo y tiempo.'],
+ ['Tu biblioteca de tareas','Encuentra ejercicios, crea los tuyos y prepara sesiones propias.'],
+ ['Planifica la semana','Organiza entrenamientos, partidos y descanso de un vistazo.'],
+ ['Pizarra táctica','Dibuja movimientos, sistemas y fases; reproduce tus jugadas.'],
+ ['Balón parado','Prepara córners, faltas y estrategias para competir.'],
+ ['Gestiona tu equipo','Controla jugadores, asistencia y partidos desde un mismo lugar.'],
+ ['Guarda y comparte','Exporta informes, comparte tareas y jugadas y sincroniza tu cuenta de forma opcional.']]},
+ en:{launch:'Discover Coach Pro',skip:'Exit',back:'Previous',next:'Next',pause:'Pause',play:'Resume',replay:'Replay',finish:'Finish',step:'Feature',slides:[
+ ['Train your way','Build sessions for your players, goals and available time.'],
+ ['Your drill library','Find exercises, create your own and prepare custom sessions.'],
+ ['Plan your week','Organise training, matches and rest at a glance.'],
+ ['Tactical board','Draw movements, formations and phases; replay your plays.'],
+ ['Set pieces','Prepare corners, free kicks and match strategies.'],
+ ['Manage your team','Track players, attendance and matches in one place.'],
+ ['Save and share','Export reports, share drills and plays, and optionally sync your account.']]},
+ pt:{launch:'Descobre Coach Pro',skip:'Sair',back:'Anterior',next:'Seguinte',pause:'Pausar',play:'Retomar',replay:'Repetir',finish:'Terminar',step:'Função',slides:[
+ ['Treina à tua maneira','Cria sessões adaptadas aos jogadores, objetivos e tempo.'],
+ ['A tua biblioteca de tarefas','Encontra exercícios, cria os teus e prepara sessões próprias.'],
+ ['Planeia a semana','Organiza treinos, jogos e descanso num relance.'],
+ ['Quadro tático','Desenha movimentos, sistemas e fases; reproduz as jogadas.'],
+ ['Bolas paradas','Prepara cantos, livres e estratégias de jogo.'],
+ ['Gere a tua equipa','Controla jogadores, presenças e jogos num só lugar.'],
+ ['Guarda e partilha','Exporta relatórios, partilha tarefas e jogadas e sincroniza a conta opcionalmente.']]},
+ fr:{launch:'Découvrez Coach Pro',skip:'Quitter',back:'Précédent',next:'Suivant',pause:'Pause',play:'Reprendre',replay:'Revoir',finish:'Terminer',step:'Fonction',slides:[
+ ['Entraînez à votre façon','Créez des séances adaptées aux joueurs, aux objectifs et au temps disponible.'],
+ ['Votre bibliothèque','Trouvez des exercices, créez les vôtres et préparez vos séances.'],
+ ['Planifiez la semaine','Organisez entraînements, matchs et repos en un coup d’œil.'],
+ ['Tableau tactique','Dessinez mouvements, systèmes et phases ; rejouez vos actions.'],
+ ['Coups de pied arrêtés','Préparez corners, coups francs et stratégies de match.'],
+ ['Gérez votre équipe','Suivez joueurs, présences et matchs au même endroit.'],
+ ['Enregistrez et partagez','Exportez des rapports, partagez des exercices et synchronisez votre compte si vous le souhaitez.']]}
+};
+function cp86Illustration(i){
+ const g='#b4ed52',w='#dfefe3',m='#719f86',blue='#71c6ef';
+ const line=(d,col=w,width=3,cls='')=>'<path d="'+d+'" stroke="'+col+'" stroke-width="'+width+'" fill="none" stroke-linecap="round" stroke-linejoin="round" class="'+cls+'"/>';
+ const rect=(x,y,width,height,fill='#173e2e',stroke=m,rx=8)=>'<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" rx="'+rx+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.5"/>';
+ const dot=(x,y,col=g,r=7)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+col+'" stroke="#0a2117" stroke-width="1.5"/>';
+ const group=(s,delay=0)=>'<g class="cp86-a" style="--delay:'+delay+'s">'+s+'</g>';
+ const pitch=rect(23,24,254,142,'#23563c',m,5)+line('M150 24V166 M23 65H57V125H23 M277 65H243V125H277',w,1.5)+'<circle cx="150" cy="95" r="20" fill="none" stroke="'+w+'" stroke-width="1.5"/>';
+ const arrow=(d,tip)=>line(d,g,3,'cp86-draw')+line(tip,g,3);
+ let art='';
+ if(i===0){art=rect(65,20,170,155)+group(rect(111,13,78,17,'#719f86',m,5)+line('M103 54H203M103 86H203M103 118H203M103 146H170',w,4),.1);[54,86,118,146].forEach((y,j)=>{art+=group(dot(87,y,g,9)+line('M83 '+y+'l3 3 6 -7','#143020',2),.2+j*.25)});}
+ if(i===1){[0,1,2].forEach(j=>{const x=28+j*84,y=43+(j===1?-12:0);art+=group(rect(x,y,76,108)+rect(x+8,y+10,60,44,'#255b3d',m,4)+line('M'+(x+38)+' '+(y+10)+'v44',w,1)+dot(x+20,y+26,j===1?blue:g,4)+dot(x+55,y+41,g,4)+line('M'+(x+12)+' '+(y+68)+'h52 M'+(x+12)+' '+(y+82)+'h36',w,3),j*.25)});art+=group(dot(252,144,g,15)+line('M244 144h16m-8-8v16','#143020',3),.9)}
+ if(i===2){art=rect(25,34,250,125)+line('M25 57H275 M52 25V45 M248 25V45',w,3);for(let j=0;j<7;j++){const x=36+j*33;art+=group(rect(x,68,29,76,j===4?'#486629':'#204c37',j===4?g:m,5)+(j===0||j===1||j===3||j===4?dot(x+14,105,j===4?blue:g,7):line('M'+(x+9)+' 105h11',m,2)),j*.12)}}
+ if(i===3){art=pitch+group(dot(55,95,blue)+dot(105,55)+dot(105,135)+dot(155,95)+dot(222,50)+dot(222,140),.1)+arrow('M105 55Q150 20 215 50','M206 40l9 10-13 3')+arrow('M155 95Q192 90 231 75','M220 70l11 5-9 8')+'<g class="cp86-move" style="--dx:50px;--dy:-15px">'+dot(155,95,'#fff',3.5)+'</g>'}
+ if(i===4){art=rect(35,25,230,142,'#23563c',m,5)+line('M35 25V167 M85 25V167 M35 58H125V134H35 M35 78H62V114H35',w,1.7)+line('M28 80H35V112H28Z',w,2)+group(dot(52,37,blue)+dot(105,66)+dot(120,98)+dot(107,128)+dot(74,95,blue)+dot(151,113),.1)+arrow('M52 37Q125 18 105 85','M99 74l6 11 8-10')+'<g class="cp86-move" style="--dx:53px;--dy:48px">'+dot(52,37,'#fff',4)+'</g>'}
+ if(i===5){art=rect(52,20,196,150);for(let j=0;j<4;j++){let y=44+j*34;art+=group(dot(75,y,j%2?blue:g,9)+line('M94 '+(y-3)+'h82 M94 '+(y+7)+'h50',w,2.5)+dot(223,y,j===2?m:g,9)+(j===2?line('M219 '+y+'h8','#143020',2):line('M218 '+y+'l4 4 6 -8','#143020',2)),j*.25)}}
+ if(i===6){art=group(rect(34,58,66,85)+line('M49 78h36 M49 91h36 M49 104h24',w,3)+line('M53 128l8 7 17-17',g,3),.05)+group('<path d="M125 97a15 15 0 0 1 4-29 24 24 0 0 1 46-4 18 18 0 0 1 4 36h-54Z" fill="#204b37" stroke="'+m+'" stroke-width="2"/>'+line('M151 89V65m-10 10 10-10 10 10',g,3),.25)+group(rect(209,49,56,101,'#153e2c',m,10)+rect(217,60,40,74,'#23563c',m,4)+dot(237,142,g,3),.5)+arrow('M102 114H137','M128 107l9 7-9 7')+arrow('M174 114H206','M197 107l9 7-9 7')}
+ return '<svg viewBox="0 0 300 190" aria-hidden="true" focusable="false">'+art+'</svg>';
+}
+let cp86State=null;
+const CP86_MS=6000;
+function cp86Close(){
+ if(!cp86State)return;const s=cp86State;cp86State=null;clearInterval(s.timer);
+ if(s.el.open)s.el.close();s.el.remove();if(s.trigger?.isConnected)s.trigger.focus();
+}
+function cp86Render(){
+ const s=cp86State;if(!s)return;const t=CP86_TOUR[s.lang],slide=t.slides[s.index],n=t.slides.length;
+ s.el.dataset.paused=String(!s.playing);
+ s.el.querySelector('.cp86-stepbar').innerHTML=t.slides.map((_,j)=>'<span class="'+(j<s.index?'done':j===s.index?'current':'')+'">'+(j===s.index?'<i></i>':'')+'</span>').join('');
+ s.el.querySelector('.cp86-art').innerHTML=cp86Illustration(s.index);
+ s.el.querySelector('.cp86-counter').textContent=t.step+' '+(s.index+1)+' / '+n;
+ s.el.querySelector('#cp86-title').textContent=slide[0];s.el.querySelector('#cp86-desc').textContent=slide[1];
+ s.el.querySelector('#cp86-back').disabled=s.index===0;
+ s.el.querySelector('#cp86-next').textContent=s.index===n-1?t.finish:t.next+' →';
+ cp86Update();
+}
+function cp86Update(){
+ const s=cp86State;if(!s)return;const t=CP86_TOUR[s.lang];
+ const progress=s.el.querySelector('.cp86-stepbar .current i');if(progress)progress.style.width=Math.min(100,s.elapsed/CP86_MS*100)+'%';
+ s.el.dataset.paused=String(!s.playing);
+ s.el.querySelector('#cp86-play').textContent=s.ended?t.replay:s.playing?t.pause:t.play;
+}
+function cp86Go(index){
+ const s=cp86State;if(!s)return;const n=CP86_TOUR[s.lang].slides.length;
+ s.index=Math.max(0,Math.min(n-1,index));s.elapsed=0;s.ended=false;s.last=performance.now();cp86Render();
+}
+function cp86Tick(){
+ const s=cp86State;if(!s)return;if(!s.el.isConnected||!s.el.open||tab!=='welcome'){cp86Close();return}
+ const now=performance.now(),delta=Math.max(0,now-s.last);s.last=now;
+ if(!s.playing||document.hidden)return;
+ s.elapsed+=delta;
+ if(s.elapsed>=CP86_MS){if(s.index<CP86_TOUR[s.lang].slides.length-1){cp86Go(s.index+1);return}s.elapsed=CP86_MS;s.playing=false;s.ended=true}
+ cp86Update();
+}
+function cp86Open(trigger){
+ if(cp86State||tab!=='welcome'||cpCloudBusy)return;
+ const lang=cp85Lang,t=CP86_TOUR[lang],el=document.createElement('dialog');
+ el.id='cp86-tour';el.lang=lang;el.setAttribute('aria-labelledby','cp86-title');el.setAttribute('aria-describedby','cp86-desc');
+ el.innerHTML='<div class="cp86-wrap"><div class="cp86-head"><strong>COACH <span>PRO</span></strong><button type="button" id="cp86-exit">'+t.skip+' ×</button></div><div class="cp86-stepbar" aria-hidden="true"></div><div class="cp86-art"></div><div class="cp86-copy" aria-live="polite" aria-atomic="true"><div class="cp86-counter"></div><h2 id="cp86-title"></h2><p id="cp86-desc"></p></div><div class="cp86-controls"><button type="button" id="cp86-back">‹ '+t.back+'</button><button type="button" id="cp86-play"></button><button type="button" class="primary" id="cp86-next"></button></div></div>';
+ document.body.append(el);
+ const playing=!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ cp86State={el,trigger,lang,index:0,elapsed:0,last:performance.now(),playing,ended:false,timer:null};
+ el.addEventListener('cancel',e=>{e.preventDefault();cp86Close()});
+ el.addEventListener('close',()=>{if(cp86State?.el===el)cp86Close()});
+ el.addEventListener('click',e=>{const b=e.target.closest('button'),s=cp86State;if(!b||!s)return;
+ if(b.id==='cp86-exit'){cp86Close();return}
+ if(b.id==='cp86-back'){cp86Go(s.index-1);return}
+ if(b.id==='cp86-next'){if(s.index===CP86_TOUR[s.lang].slides.length-1)cp86Close();else cp86Go(s.index+1);return}
+ if(b.id==='cp86-play'){if(s.ended){s.playing=true;cp86Go(0)}else{s.playing=!s.playing;s.last=performance.now();cp86Update()}}
+ });
+ cp86Render();try{el.showModal()}catch{cp86Close();notify('No se pudo abrir la presentación.');return}cp86State.timer=setInterval(cp86Tick,100);el.querySelector('#cp86-exit').focus();
+}
+document.addEventListener('visibilitychange',()=>{if(cp86State){cp86State.last=performance.now();if(document.hidden){cp86State.playing=false;cp86Update()}}});
+document.addEventListener('click',e=>{const b=e.target.closest('#cp86-launch');if(b)cp86Open(b)});
+
 function homeUpcoming(types,today=planISO(new Date())){
  return Object.keys(plans).filter(d=>d>=today&&types.includes(plans[d].type)).sort()[0]||null
 }
@@ -2299,7 +2443,7 @@ function homeActivity(today=planISO(new Date())){
 }
 function homeView(){
  let modules=[['session','Entrenamiento','Generar sesión'],['library','Biblioteca','Ejercicios y tareas'],['week','Planificación','Semana y partidos'],['board','Pizarra táctica','Sistemas y dibujos'],['abp','Balón parado','Estrategias y ABP'],['team','Mi equipo','Plantilla, asistencia y partidos'],['saved','Guardadas','Mis entrenamientos'],['config','Ajustes','Preferencias y copias']];
- return '<div class="home-section home-heading"><div><div class="eyebrow">Tu centro de trabajo</div><h2>Herramientas del entrenador</h2></div></div><div class="home-modules">'+modules.map(([k,title,desc])=>'<button class="home-module'+(k==='session'?' home-module-main':'')+'" data-tab="'+k+'"><span class="module-symbol">'+homeIcon(k)+'</span><span class="module-copy"><strong>'+esc(title)+'</strong><small>'+esc(desc)+'</small></span><span class="module-arrow" aria-hidden="true">›</span></button>').join('')+'</div>'+homeActivity()+cpShareImportButton()+'<div class="home-footer"><button class="home-brand-credit" data-tab="welcome" aria-label="Volver a la portada de Coach Pro"><span class="designer-credit">Designed by Jose Santos</span><small>V0.85.2</small></button></div>'
+ return '<div class="home-section home-heading"><div><div class="eyebrow">Tu centro de trabajo</div><h2>Herramientas del entrenador</h2></div></div><div class="home-modules">'+modules.map(([k,title,desc])=>'<button class="home-module'+(k==='session'?' home-module-main':'')+'" data-tab="'+k+'"><span class="module-symbol">'+homeIcon(k)+'</span><span class="module-copy"><strong>'+esc(title)+'</strong><small>'+esc(desc)+'</small></span><span class="module-arrow" aria-hidden="true">›</span></button>').join('')+'</div>'+homeActivity()+cpShareImportButton()+'<div class="home-footer"><button class="home-brand-credit" data-tab="welcome" aria-label="Volver a la portada de Coach Pro"><span class="designer-credit">Designed by Jose Santos</span><small>V0.86</small></button></div>'
 }
 
 /* V0.80: informes profesionales, vista previa y exportación mediante impresión del navegador. */
