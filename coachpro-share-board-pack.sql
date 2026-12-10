@@ -1,0 +1,2 @@
+alter table public.coachpro_shared_content drop constraint coachpro_shared_content_payload_check;
+alter table public.coachpro_shared_content add constraint coachpro_shared_content_payload_check check (jsonb_typeof(payload)='object' and coalesce(payload->>'format','')='coach-pro-share' and coalesce(payload->>'version','')='1' and coalesce(payload->>'type','') in ('task','session','board','pack') and octet_length(payload::text)<=262144);
