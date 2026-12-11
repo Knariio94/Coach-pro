@@ -693,7 +693,7 @@ button.cp-feedback-done{outline:2px solid #22c55e;outline-offset:-2px}
 <script src="./technical-en.js"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V0.99.16';
+const CP_APP_VERSION='V0.99.17';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -3049,12 +3049,35 @@ const CP_SUB_TEXT={
 };
 function cpSubT(){return CP_SUB_TEXT[cp85Lang]||CP_SUB_TEXT.es}
 function cpSubEntry(){return '<button type="button" class="full small no-print" data-cp-subscriptions>▤ '+esc(cpSubT()[0])+'</button>'}
+const CP_ACCESS_TEXT={
+es:['Estado de tu licencia','Inicia sesión para consultar tu licencia.','Consultando estado…','No se pudo consultar. Comprueba tu conexión.','Propietario · Sin vencimiento','Licencia gratuita','Licencia de club','Suscripción individual','Prueba gratuita','Sin licencia activa','Acceso abierto durante el desarrollo.','Vencimiento','Iniciar prueba de 7 días','Actualizar estado','Prueba ya utilizada','La prueba comienza al activarla. No se requiere tarjeta.'],
+en:['Your licence status','Sign in to check your licence.','Checking status…','Unable to check. Check your connection.','Owner · No expiry','Complimentary licence','Club licence','Individual subscription','Free trial','No active licence','Access remains open during development.','Expiry','Start 7-day trial','Refresh status','Trial already used','Your trial begins on activation. No card required.'],
+pt:['Estado da licença','Inicia sessão para consultar a licença.','A consultar…','Não foi possível consultar. Verifica a ligação.','Proprietário · Sem limite','Licença gratuita','Licença de clube','Subscrição individual','Teste gratuito','Sem licença ativa','Acesso aberto durante o desenvolvimento.','Validade','Iniciar teste de 7 dias','Atualizar estado','Teste já utilizado','O teste começa ao ativar. Sem cartão.'],
+fr:['État de votre licence','Connectez-vous pour consulter votre licence.','Consultation…','Impossible de consulter. Vérifiez votre connexion.','Propriétaire · Sans expiration','Licence offerte','Licence club','Abonnement individuel','Essai gratuit','Aucune licence active','Accès ouvert pendant le développement.','Expiration','Commencer l’essai de 7 jours','Actualiser','Essai déjà utilisé','L’essai commence à son activation. Sans carte.'],
+it:['Stato della licenza','Accedi per consultare la licenza.','Verifica in corso…','Impossibile verificare. Controlla la connessione.','Proprietario · Senza scadenza','Licenza gratuita','Licenza club','Abbonamento individuale','Prova gratuita','Nessuna licenza attiva','Accesso aperto durante lo sviluppo.','Scadenza','Avvia prova di 7 giorni','Aggiorna stato','Prova già utilizzata','La prova inizia all’attivazione. Nessuna carta.'],
+de:['Lizenzstatus','Melde dich an, um deine Lizenz zu prüfen.','Status wird geprüft…','Abruf fehlgeschlagen. Prüfe deine Verbindung.','Inhaber · Ohne Ablaufdatum','Kostenlose Lizenz','Vereinslizenz','Einzelabo','Kostenlose Testphase','Keine aktive Lizenz','Zugang während der Entwicklung offen.','Ablauf','7-Tage-Test starten','Status aktualisieren','Testphase bereits genutzt','Die Testphase beginnt mit der Aktivierung. Keine Karte nötig.']};
+async function cpSubAccess(el,start=false){
+ const t=CP_ACCESS_TEXT[cp85Lang]||CP_ACCESS_TEXT.es,box=el.querySelector('[data-cp-access]');if(!box)return;
+ if(!cpCloudAccount){box.textContent=t[1];return}
+ const id=cpCloudAccount.id;box.textContent=t[2];
+ try{
+  const a=await cpCloudEnsure(),data=await cpCloudRequest(a,'/rest/v1/rpc/'+(start?'cp_start_my_trial':'cp_my_access'),'POST',{},a.token);
+  if(!el.isConnected||cpCloudAccount?.id!==id||a.id!==id)return;
+  const labels={owner:4,complimentary:5,club:6,google_play:7,app_store:7,trial:8,none:9};
+  box.replaceChildren();const strong=document.createElement('strong');strong.style.color='#b4ed52';strong.textContent=t[labels[data.source]??9];box.append(strong);
+  const append=text=>{const p=document.createElement('p');p.textContent=text;box.append(p)};
+  if(data.ends_at)append(t[11]+': '+new Date(data.ends_at).toLocaleString(cp85Lang,{dateStyle:'medium',timeStyle:'short'}));
+  if(!data.enforcement_enabled)append(t[10]);
+  if(data.trial_used&&data.source==='none')append(t[14]);
+  if(data.trial_available){append(t[15]);const b=document.createElement('button');b.type='button';b.textContent=t[12];b.onclick=()=>{b.disabled=true;cpSubAccess(el,true)};box.append(b)}
+ }catch{if(el.isConnected&&cpCloudAccount?.id===id)box.textContent=t[3]}
+}
 function cpSubOpen(trigger){
  if(document.getElementById('cp-sub-dialog')||cp86State)return;
  const t=cpSubT(),el=document.createElement('dialog');el.id='cp-sub-dialog';el.lang=cp85Lang;el.setAttribute('aria-labelledby','cp-sub-title');
- const prices=['9,99 €','24,99 €','44,99 €','79,99 €'];
- el.innerHTML='<div class="cp-sub-wrap"><div class="row between"><strong style="color:#b4ed52">COACH PRO</strong><button type="button" data-cp-sub-close aria-label="'+esc(t[15])+'">×</button></div><div class="eyebrow">'+esc(t[1])+'</div><h2 id="cp-sub-title">'+esc(t[0])+'</h2><section class="cp-sub-trial"><h3>'+esc(t[2])+'</h3><p>'+esc(t[3])+'</p></section><h3>'+esc(t[4])+'</h3><div class="cp-sub-grid">'+prices.map((p,i)=>'<div class="cp-sub-plan'+(i===3?' cp-sub-annual':'')+'"><span>'+esc(t[5+i])+'</span><strong>'+p+'</strong>'+(i===3?'<small>'+esc(t[16])+'</small>':'')+'</div>').join('')+'</div><h3>'+esc(t[9])+'</h3><p>'+esc(t[10])+'</p><div class="cp-sub-grid">'+[5,10,20].map(n=>'<div class="cp-sub-plan"><strong>'+n+'</strong><span>'+esc(t[11])+'</span></div>').join('')+'<div class="cp-sub-plan"><strong>20+</strong><span>'+esc(t[12])+'</span></div></div><p class="meta">'+esc(t[13])+'</p><p class="notice">'+esc(t[14])+'</p><button type="button" class="full" data-cp-sub-close>'+esc(t[15])+'</button></div>';
- document.body.append(el);el.addEventListener('close',()=>{el.remove();if(trigger.isConnected)trigger.focus()});el.addEventListener('click',e=>{if(e.target.closest('[data-cp-sub-close]'))el.close()});try{el.showModal()}catch{el.remove()}
+ const prices=['9,99 €','24,99 €','44,99 €','79,99 €'],accessT=CP_ACCESS_TEXT[cp85Lang]||CP_ACCESS_TEXT.es;
+ el.innerHTML='<div class="cp-sub-wrap"><div class="row between"><strong style="color:#b4ed52">COACH PRO</strong><button type="button" data-cp-sub-close aria-label="'+esc(t[15])+'">×</button></div><div class="eyebrow">'+esc(t[1])+'</div><h2 id="cp-sub-title">'+esc(t[0])+'</h2><section class="cp-sub-trial"><h3>'+esc(accessT[0])+'</h3><div data-cp-access role="status" aria-live="polite"></div><button type="button" data-cp-access-refresh>'+esc(accessT[13])+'</button></section><section class="cp-sub-trial"><h3>'+esc(t[2])+'</h3><p>'+esc(t[3])+'</p></section><h3>'+esc(t[4])+'</h3><div class="cp-sub-grid">'+prices.map((p,i)=>'<div class="cp-sub-plan'+(i===3?' cp-sub-annual':'')+'"><span>'+esc(t[5+i])+'</span><strong>'+p+'</strong>'+(i===3?'<small>'+esc(t[16])+'</small>':'')+'</div>').join('')+'</div><h3>'+esc(t[9])+'</h3><p>'+esc(t[10])+'</p><div class="cp-sub-grid">'+[5,10,20].map(n=>'<div class="cp-sub-plan"><strong>'+n+'</strong><span>'+esc(t[11])+'</span></div>').join('')+'<div class="cp-sub-plan"><strong>20+</strong><span>'+esc(t[12])+'</span></div></div><p class="meta">'+esc(t[13])+'</p><p class="notice">'+esc(t[14])+'</p><button type="button" class="full" data-cp-sub-close>'+esc(t[15])+'</button></div>';
+ document.body.append(el);el.addEventListener('close',()=>{el.remove();if(trigger.isConnected)trigger.focus()});el.addEventListener('click',e=>{if(e.target.closest('[data-cp-sub-close]'))el.close();if(e.target.closest('[data-cp-access-refresh]'))cpSubAccess(el)});try{el.showModal();cpSubAccess(el)}catch{el.remove()}
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cp-subscriptions]');if(b)cpSubOpen(b)});
 
