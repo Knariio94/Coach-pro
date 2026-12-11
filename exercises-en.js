@@ -881,9 +881,9 @@ window.CP_EN_LIBRARY = {
     "Accuracy before power."
   ],
   "cp-b38-074": [
-    "Attack after a low side pass",
-    "Band support, finisher arrives from inner lane; a single active shot. Band send satin to interior arrival.",
-    "Get coordinated to the pass."
+    "Finishing after a low wide pass",
+    "A support player stays wide while the finisher arrives from the inside lane. Only one shot at a time. Play a ground pass from the wide area into the arriving finisher.",
+    "Time the run to meet the pass."
   ],
   "cp-b38-075": [
     "Attack after delayed side pass",
@@ -2711,9 +2711,9 @@ window.CP_EN_LIBRARY = {
     "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-027": [
-    "First touch to overcome a line",
-    "The receiver waits behind a line of cones. Receive satin, directs the first touch towards a side gate and delivers to the background support. Change side and rotate positions.",
-    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "First touch to break a line",
+    "The receiver waits behind a line of cones, receives a ground pass, directs the first touch towards a side gate and passes to the support player at the far end. Change sides and rotate positions.",
+    "Encourage decision-making and support; adapt the opposition and avoid dangerous contact."
   ],
   "cp-b45-028": [
     "Wall with defender closing the return",
@@ -2876,9 +2876,9 @@ window.CP_EN_LIBRARY = {
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-010": [
-    "Band pass with two finishing zones",
-    "The passer drives on the outside and the finisher chooses a near or far mark according to the reference cone. He receives satin and knocks towards a gate. Change roles; No one picks up during the shooting.",
-    "Controlled hit, without players on the path; Pick up after signal."
+    "Wide pass with two finishing zones",
+    "The passer dribbles on the outside and the finisher chooses a near or far marker according to the reference cone. Receive a ground pass and strike towards a gate. Change roles; nobody retrieves balls during the shot.",
+    "Strike with control and keep the path clear; retrieve balls on the signal."
   ],
   "cp-b46-011": [
     "Defender's winning possession and counter-gate shot",
@@ -3376,9 +3376,9 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-010": [
-    "Diagonal pass after uncheck pause",
-    "The receiver threatens a uncheck towards the bottom and returns to a support zone. The passer waits for it to be offered free and connects satin; The third player receives the next pass. Change roles.",
-    "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
+    "Diagonal pass after a delayed run",
+    "The receiver feints a run in behind and returns to a support area. The passer waits for the receiver to become free and plays a ground pass; the third player receives the next pass. Change roles.",
+    "Prioritise decision-making, support and safe spacing; adapt opposition and avoid dangerous tackles."
   ],
   "cp-b48-011": [
     "Conservation with reception after change of height",
@@ -3431,9 +3431,9 @@ window.CP_EN_LIBRARY = {
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-021": [
-    "Precision finish after a backward control",
-    "The receiver receives before a cone and orients the ball slightly backwards to gain space; Then he knocks satin at the cone gate. The passer is located out of the shot; Rotate and alternate foot.",
-    "Controlled hit, without players on the path; Pick up after signal."
+    "Accuracy finishing after a backward first touch",
+    "The receiver takes a pass in front of a cone and directs the first touch slightly backwards to create space, then strikes along the ground through a cone gate. The passer stays out of the shooting lane; rotate and alternate feet.",
+    "Strike with control and keep the path clear; retrieve balls on the signal."
   ],
   "cp-b48-022": [
     "Second action after rejection directed by the coach",
@@ -4101,9 +4101,9 @@ window.CP_EN_LIBRARY = {
     "High quality of execution; Only players prepared and with full warm up. Stop in the face of pain, loss of technique or fatigue; recover completely."
   ],
   "cp-b51-005": [
-    "Unchecked unchecked reaction in lanes",
-    "The passer gives a signal and the runner executes a break of 12 m at a controlled high rate; Receive satin if the pass is accurate. Brake in free zone and change roles. One start per set, maximum five per player, 120 s of pause.",
-    "High quality of execution; Only players prepared and with full warm up. Stop in the face of pain, loss of technique or fatigue; recover completely."
+    "Reactive unopposed runs in lanes",
+    "The passer gives a signal and the runner makes a 12 m run at a controlled high pace; receive a ground pass if it is accurate. Decelerate in a clear area and change roles. One start per set, maximum five per player, 120 s recovery.",
+    "Maintain high-quality execution; only fully warmed-up, prepared players take part. Stop if pain, loss of technique or fatigue occurs; recover fully."
   ],
   "cp-b51-006": [
     "Vertical power with stabilized landing",
@@ -4276,9 +4276,9 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-040": [
-    "Offensive corner with drag and arrival to the second space",
-    "Rehearse Corner Satin: An attacker approaches and drags reference without blocking; Another arrives in delayed space to receive and finish. An active goalkeeper; Do not simultaneous finishing, no contact on locks. Rotate punch and receivers.",
-    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
+    "Attacking corner with a decoy run and delayed arrival",
+    "Rehearse a low corner: one attacker moves towards the ball and draws the reference defender away without blocking; another arrives in the deeper space to receive and finish. One active goalkeeper; no simultaneous shots or contact when screening. Rotate the corner taker and receivers.",
+    "Strike with control and keep its path clear; retrieve balls on the signal and follow the rules."
   ],
   "cp-b51-041": [
     "Defensive corner with three references output",
