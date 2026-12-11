@@ -638,7 +638,7 @@ button.cp-feedback-done{outline:2px solid #22c55e;outline-offset:-2px}
 <script src="./technical-en.js"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V0.99.6';
+const CP_APP_VERSION='V0.99.7';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -1335,7 +1335,7 @@ document.addEventListener('click',e=>{
  }
 });
 
-function render(){if(bVideoJob&&tab!=='board')bVideoCancel('Exportación cancelada al salir de la pizarra.');if(bAnim)bAnimStop(false);document.documentElement?.setAttribute('data-screen',fieldMode?'field':tab);document.getElementById('view').innerHTML=fieldMode&&session?fieldView():tab==='welcome'?welcomeView():tab==='home'?homeView():tab==='guide'?cpGuideView():tab==='templates'?cpTplView():tab==='session'?sessionView():tab==='library'?libraryView():tab==='week'?weekView():tab==='board'?boardView():tab==='abp'?abpView():tab==='team'?teamView():tab==='config'?configView():savedView();document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.tab===tab)));document.getElementById('storage-status').textContent=storageOK?'LOCAL':'SIN GUARDADO';configApplyAppearance();uiNavigation();cp87Chrome();if(tab==='board')bInit();if(tab==='templates')void cpTplEnsure();if(activeClock&&circuitPlans.has(activeClock)&&![...document.querySelectorAll('[data-clock]')].some(el=>el.dataset.clock===activeClock)){pauseActive();persistTraining()}updateTimer();fieldWakeUI();fieldWakeSync();hydrateGraphics()}
+function render(){if(bVideoJob&&tab!=='board')bVideoCancel('Exportación cancelada al salir de la pizarra.');if(bAnim)bAnimStop(false);document.documentElement?.setAttribute('data-screen',fieldMode?'field':tab);document.getElementById('view').innerHTML=fieldMode&&session?fieldView():tab==='welcome'?welcomeView():tab==='home'?homeView():tab==='guide'?cpGuideView():tab==='templates'?cpTplView():tab==='session'?sessionView():tab==='library'?libraryView():tab==='week'?weekView():tab==='board'?boardView():tab==='abp'?abpView():tab==='team'?teamView():tab==='config'?configView():savedView();document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.tab===tab)));document.getElementById('storage-status').textContent=storageOK?'LOCAL':'SIN GUARDADO';configApplyAppearance();uiNavigation();cp87Chrome();if(tab==='board')bInit();if(tab==='templates')void cpTplEnsure();if(activeClock&&circuitPlans.has(activeClock)&&![...document.querySelectorAll('[data-clock]')].some(el=>el.dataset.clock===activeClock)){pauseActive();persistTraining()}updateTimer();fieldWakeUI();fieldWakeSync();hydrateGraphics();cpAutoScreen()}
 /* V0.90.1: visible, accessible action feedback; only explicit success gets a check. */
 let cpFeedbackClick=null,cpFeedbackClickTimer=0,cpFeedbackTimer=0;
 const cpFeedbackButtons=new WeakMap();
@@ -3121,13 +3121,15 @@ function cpCloudBoot(){
 var cpAutoReady=false;
 const CP_AUTO_KEY='coachpro-sync-v1';
 const CP_AUTO_FIELDS=Object.freeze({settings:'settings',profile:'profile',week:'week',sessions:'saved',favorites:'favorites',boards:'boards',plans:'plans',players:'players',attendance:'attendance',matches:'matches',privateExercises:'privateExercises',boardVertical:'boardVertical',boardDraft:'boardDraft',trainingDraft:'trainingDraft'});
-let cpAutoTimer=null,cpAutoRunning=false,cpAutoStale=false;
+let cpAutoTimer=null,cpAutoRunning=false,cpAutoStale=false,cpAutoAgain=false,cpAutoLastScreen='';
+function cpAutoSchedule(delay=250){if(!cpAutoReady||!cpCloudAccount||navigator.onLine===false||document.visibilityState==='hidden')return;clearTimeout(cpAutoTimer);cpAutoTimer=setTimeout(()=>{if(cpAutoRunning||cpCloudBusy){cpAutoAgain=true;return}void cpAutoTick()},delay)}
+function cpAutoScreen(){const screen=fieldMode?'field':tab;if(screen===cpAutoLastScreen)return;cpAutoLastScreen=screen;if(['home','welcome'].includes(screen))cpAutoSchedule(100)}
 function cpAutoState(id=cpCloudAccount?.id){try{let x=JSON.parse(localStorage.getItem(CP_AUTO_KEY)||'null');return x&&x.id===id&&typeof x.revision==='string'&&typeof x.hash==='string'?x:null}catch{return null}}
 function cpAutoStore(a,revision,hash,enabled,paused=false){if(cpCloudAccount?.id!==a.id)throw Error('La cuenta cambió.');let state={id:a.id,revision,hash,enabled:!!enabled,paused:!!paused};localStorage.setItem(CP_AUTO_KEY,JSON.stringify(state));return state}
 function cpAutoRaw(){return Object.keys(CP_AUTO_FIELDS).map(k=>[k,localStorage.getItem('coachpro-'+k)])}
 async function cpAutoHash(raw){const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(raw)));return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('')}
 function cpAutoCapture(){const raw=cpAutoRaw(),snapshot=cpCloudLocalBackup();for(const [k,v] of raw)if(v!==null)snapshot[CP_AUTO_FIELDS[k]]=JSON.parse(v);configReadBackup(snapshot);return {raw,snapshot}}
-function cpAutoChanged(key){if(!cpAutoReady||!Object.hasOwn(CP_AUTO_FIELDS,key)||cpAutoRunning||cpCloudBusy||!cpAutoState()?.enabled)return;cpCloudStatus(navigator.onLine===false?'Sin conexión. Tus datos locales siguen disponibles.':'Sincronización pendiente.');clearTimeout(cpAutoTimer);cpAutoTimer=setTimeout(cpAutoTick,2500)}
+function cpAutoChanged(key){if(!cpAutoReady||!Object.hasOwn(CP_AUTO_FIELDS,key)||cpAutoRunning||cpCloudBusy||!cpAutoState()?.enabled)return;cpCloudStatus(navigator.onLine===false?'Sin conexión. Tus datos locales siguen disponibles.':'Sincronización pendiente.');cpAutoSchedule(800)}
 Object.assign(CP87_LABELS,{"Inicia sesión para guardar y recuperar tus datos automáticamente. Puedes usar Coach Pro sin conexión. Las copias manuales siguen disponibles.":["Sign in to save and restore your data automatically. You can use Coach Pro offline. Manual backups remain available."],"La sincronización se activa al vincular tu cuenta. Si existen datos diferentes, se protege cada copia y se solicita una elección.":["Sync starts when your account is linked. If different data exists, both copies are protected and you are asked to choose."],"Cuenta conectada y guardada.":["Account connected and saved."],"Hay datos locales y en la nube. Elige qué copia conservar en Ajustes; no se ha sustituido nada.":["Local and cloud data exist. Choose which copy to keep in Settings; nothing has been replaced."],"Sincronización pendiente. Elige una copia en Ajustes.":["Sync pending. Choose a copy in Settings."],"Sincronización pendiente. Elige Subir copia en Ajustes.":["Sync pending. Choose Upload backup in Settings."]});
 const CP_RECOVERY_KEYS=['coachpro-cloud-merge-local','coachpro-cloud-merge-remote','coachpro-cloud-rollback'];
 function cpRecoveryDb(){return new Promise((resolve,reject)=>{const q=indexedDB.open('coachpro-sync-recovery',1);q.onupgradeneeded=()=>q.result.createObjectStore('copies');q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error);q.onblocked=()=>reject(Error('Almacenamiento de seguridad ocupado.'))})}
@@ -3271,7 +3273,7 @@ async function cpAutoTick(){
  try{
   await (navigator.locks?.request?navigator.locks.request('coachpro-sync-v1-lock',run):run());
  }catch(err){cpCloudStatus(err.message||'Sincronización pendiente. Tus datos locales se conservan.')}
- finally{cpAutoRunning=false}
+ finally{cpAutoRunning=false;if(cpAutoAgain){cpAutoAgain=false;cpAutoSchedule(150)}}
  async function run(){
   if(cpCloudBusy||!cpCloudAccount)return;
   if(!cpAutoState()){await cpAutoLink(false);return}
@@ -3285,7 +3287,7 @@ async function cpAutoTick(){
   if(JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))return;
   const action=cpAutoPolicy(st,remote,hash);
   if(action==='same'){const base=await cpRecoveryRead('base:'+a.id);if(!base||base.revision!==st.revision){const full=await cpCloudRead(a);if(full?.revision===st.revision)await cpAutoBase(a,st.revision,full.snapshot);}if(!cpCloudMessage||/pendiente|Sin conexión|Cuenta guardada/i.test(cpCloudMessage))cpCloudStatus('Sincronización al día.');return}
-  if(action==='conflict'){if(remote&&['home','welcome','config'].includes(tab)&&!fieldMode&&!matchDirty&&!customDraft&&privateEditing===null&&!bDrag&&!bDraft&&!bAnim&&!bVideoJob){const full=await cpCloudRead(a);if(full?.revision===remote.revision&&await cpAutoMergeKnown(a,st,local,full))return;}cpAutoStore(a,st.revision,st.hash,false,true);cpCloudStatus('Sincronización pausada: ambas copias cambiaron o falta la copia remota. Exporta una copia JSON y elige qué versión conservar con los botones manuales.');if(tab==='config')render();return}
+  if(action==='conflict'){if(remote&&(!['home','welcome','config'].includes(tab)||fieldMode||matchDirty||customDraft||privateEditing!==null||bDrag||bDraft||bAnim||bVideoJob)){cpCloudStatus('Cambios en ambos dispositivos. Vuelve a Inicio para comprobar la sincronización.');return}if(remote&&['home','welcome','config'].includes(tab)&&!fieldMode&&!matchDirty&&!customDraft&&privateEditing===null&&!bDrag&&!bDraft&&!bAnim&&!bVideoJob){const full=await cpCloudRead(a);if(full?.revision===remote.revision&&await cpAutoMergeKnown(a,st,local,full))return;}cpAutoStore(a,st.revision,st.hash,false,true);cpCloudStatus('Sincronización pausada: ambas copias cambiaron o falta la copia remota. Exporta una copia JSON y elige qué versión conservar con los botones manuales.');if(tab==='config')render();return}
   if(action==='push'){
    if(!storageOK)throw Error('Almacenamiento local con errores. Exporta una copia antes de sincronizar.');
    const revision=await cpAutoWrite(a,remote,local.snapshot);if(cpCloudAccount?.id!==a.id)return;
@@ -3306,9 +3308,10 @@ function cpAutoBoot(){
  window.addEventListener('storage',e=>{if(e.key===null||Object.keys(CP_AUTO_FIELDS).some(k=>e.key==='coachpro-'+k)){cpAutoStale=true;if(cpAutoState()?.enabled)cpCloudStatus('Otra pestaña modificó los datos. Recarga antes de sincronizar.')}});
  window.addEventListener('online',()=>{void cpAutoTick()});
  window.addEventListener('offline',()=>{if(cpCloudAccount)cpCloudStatus('Sin conexión. Tus datos locales siguen disponibles.')});
- document.addEventListener('visibilitychange',()=>{void cpAutoTick()});
- setInterval(cpAutoTick,15000);
- setTimeout(cpAutoTick,1500)
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')cpAutoSchedule(100)});
+ window.addEventListener('focus',()=>cpAutoSchedule(100));
+ setInterval(()=>{if(!cpAutoRunning&&!cpCloudBusy)void cpAutoTick()},8000);
+ cpAutoSchedule(300)
 }
 
 function cpCloudConfig(){return CP_CLOUD_PUBLIC}
