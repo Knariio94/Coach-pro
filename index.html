@@ -690,7 +690,7 @@ button.cp-feedback-done{outline:2px solid #22c55e;outline-offset:-2px}
 <script src="./technical-en.js"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V0.99.11';
+const CP_APP_VERSION='V0.99.12';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -3738,7 +3738,7 @@ async function cpTplDownload(id,button){
  finally{cpTplExporting=false}
 }
 
-cpCloudBoot();if(cpCloudAccount&&tab==='welcome')tab='home';cpAutoBoot();
+cpCloudBoot();cpAutoBoot();
 window.addEventListener('hashchange',()=>{void cpShareOpenLink()});
 if(cpShareToken(location.hash))setTimeout(cpShareOpenLink,600);
 if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});render();window.cpSplashFinish?.();
