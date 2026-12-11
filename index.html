@@ -1959,7 +1959,7 @@ document.addEventListener('change',e=>{
  if(tab!=='team'||teamTab!=='matches'||!matchDraft)return;const x=e.target;
  if(x.id==='cp-line-formation'&&Object.hasOwn(cpLineForms(matchDraft),x.value)){matchDraft.lineup=cpLineClean(matchDraft,{formation:x.value,slots:cpLineClean(matchDraft).slots});matchMarkDirty();cpLineRefresh();return}
  if(x.dataset.cpLineSlot!==undefined){if(cpLineAssign(matchDraft,Number(x.dataset.cpLineSlot),x.value)){matchMarkDirty();cpLineRefresh()}return}
- if(x.dataset.matchStat==='selection'||x.dataset.matchField==='format')queueMicrotask(()=>{if(tab==='team'&&teamTab==='matches'&&matchDraft){matchDraft.lineup=cpLineClean(matchDraft);cpLineRefresh()}});
+ if(x.dataset.matchField==='format'){matchDraft.format=Number(x.value);matchDraft.lineup=cpLineClean(matchDraft);cpLineRefresh()}
 });
 document.addEventListener('click',async e=>{
  const b=e.target.closest('button');if(!b||tab!=='team'||teamTab!=='matches'||!matchDraft)return;
@@ -2074,7 +2074,7 @@ document.addEventListener('change',e=>{
  if(p&&k==='selection'&&MATCH_ROLES.includes(x.value)){
   if(x.value==='No convocado'&&(p.minutes||p.goals||p.yellow||p.red)&&!confirm('¿Quitar este jugador de la convocatoria y borrar sus estadísticas de este partido?')){x.value=p.selection;return}
   p.selection=x.value;if(p.selection==='No convocado')p.minutes=p.goals=p.yellow=p.red=0;
-  matchMarkDirty();let article=x.closest('.match-player');if(article)article.outerHTML=matchPlayerRow(p,matchDraft);matchRefreshCounts()
+  matchMarkDirty();let article=x.closest('.match-player');if(article)article.outerHTML=matchPlayerRow(p,matchDraft);matchRefreshCounts();matchDraft.lineup=cpLineClean(matchDraft);cpLineRefresh()
  }
 });
 
