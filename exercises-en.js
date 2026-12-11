@@ -131,9 +131,9 @@ window.CP_EN_LIBRARY = {
     "Smooth pass, progressive pace."
   ],
   "cp-b37-003": [
-    "Pass and ankle mobility",
-    "A ball per pair; In trios, use third support. After controlling, lift heels comfortably before returning.",
-    "Smooth pass, progressive pace."
+    "Passing and ankle mobility",
+    "Use one ball per pair. In groups of three, the third player offers support. After controlling the ball, gently raise your heels before returning the pass.",
+    "Pass gently and gradually increase the tempo."
   ],
   "cp-b37-004": [
     "Ankle mobility on the go",
@@ -866,9 +866,9 @@ window.CP_EN_LIBRARY = {
     "Look before hitting."
   ],
   "cp-b38-071": [
-    "Attack after front pass",
-    "Central support and finisher, prepared goalkeeper; Rotate every attempt. Receive from front to goal and finish along the ground.",
-    "Precision before power."
+    "Finishing after a straight pass",
+    "Set up a central support player, a finisher and a goalkeeper ready for the shot. Rotate roles after each attempt. Receive facing goal and finish with a low shot.",
+    "Accuracy before power."
   ],
   "cp-b38-072": [
     "Shot after side control",
@@ -1021,8 +1021,8 @@ window.CP_EN_LIBRARY = {
     "Control before power."
   ],
   "cp-b38-102": [
-    "Cross reception and gaze pause",
-    "Passer to the opposite side, receiver and pickup; cone gate. Control, look and finish.",
+    "Receiving a diagonal pass and looking up before finishing",
+    "Position the passer on the opposite side, with a receiver and a player to collect the ball. Use a cone gate as the target. Control the pass, look up at the target and finish.",
     "Control before power."
   ],
   "cp-b38-103": [
@@ -4016,7 +4016,7 @@ window.CP_EN_LIBRARY = {
     "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-038": [
-    "Youth and senior · 4v2 finishing through gates",
+    "Youth and senior · 4v2 finishing through cone gates",
     "Four attackers play against two defenders and aim to finish through one of two cone gates after a backward pass or a switch of play. With seven to nine players, add a support player or defender while maintaining numerical superiority. Keep the shot low and the lane clear.",
     "Strike the ball with control and keep its path clear; retrieve balls on the signal and follow the rules."
   ],
