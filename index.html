@@ -638,7 +638,7 @@ button.cp-feedback-done{outline:2px solid #22c55e;outline-offset:-2px}
 <script src="./technical-en.js"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V0.99.1';
+const CP_APP_VERSION='V0.99.2';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -3129,7 +3129,8 @@ async function cpAutoHash(raw){const bytes=await crypto.subtle.digest('SHA-256',
 function cpAutoCapture(){const raw=cpAutoRaw(),snapshot=cpCloudLocalBackup();for(const [k,v] of raw)if(v!==null)snapshot[CP_AUTO_FIELDS[k]]=JSON.parse(v);configReadBackup(snapshot);return {raw,snapshot}}
 function cpAutoChanged(key){if(!cpAutoReady||!Object.hasOwn(CP_AUTO_FIELDS,key)||cpAutoRunning||cpCloudBusy||!cpAutoState()?.enabled)return;cpCloudStatus(navigator.onLine===false?'Sin conexión. Tus datos locales siguen disponibles.':'Sincronización pendiente.');clearTimeout(cpAutoTimer);cpAutoTimer=setTimeout(cpAutoTick,2500)}
 Object.assign(CP87_LABELS,{"Inicia sesión para guardar y recuperar tus datos automáticamente. Puedes usar Coach Pro sin conexión. Las copias manuales siguen disponibles.":["Sign in to save and restore your data automatically. You can use Coach Pro offline. Manual backups remain available."],"La sincronización se activa al vincular tu cuenta. Si existen datos diferentes, se protege cada copia y se solicita una elección.":["Sync starts when your account is linked. If different data exists, both copies are protected and you are asked to choose."],"Cuenta conectada y guardada.":["Account connected and saved."],"Hay datos locales y en la nube. Elige qué copia conservar en Ajustes; no se ha sustituido nada.":["Local and cloud data exist. Choose which copy to keep in Settings; nothing has been replaced."],"Sincronización pendiente. Elige una copia en Ajustes.":["Sync pending. Choose a copy in Settings."],"Sincronización pendiente. Elige Subir copia en Ajustes.":["Sync pending. Choose Upload backup in Settings."]});
-function cpAutoPanel(){let st=cpAutoState();return '<div class="config-info"><strong>'+esc(cp87Text("Sincronización automática:"))+' '+esc(cp87Text(st?.paused?'pausada por conflicto':st?.enabled?'activada':'desactivada'))+'</strong><p class="meta">'+esc(cp87Text("La sincronización se activa al vincular tu cuenta. Si existen datos diferentes, se protege cada copia y se solicita una elección."))+'</p><button class="full" id="cp-cloud-auto">'+esc(cp87Text(st?.paused?'Revisar sincronización':st?.enabled?'Desactivar sincronización':'Activar sincronización'))+'</button></div>'}
+function cpAutoPanel(){let st=cpAutoState();return '<div class="config-info"><strong>'+esc(cp87Text("Sincronización automática:"))+' '+esc(cp87Text(st?.paused?'pausada por conflicto':st?.enabled?'activada':'desactivada'))+'</strong><p class="meta">'+esc(cp87Text("La sincronización se activa al vincular tu cuenta. Si existen datos diferentes, se protege cada copia y se solicita una elección."))+'</p><button class="full" id="cp-cloud-auto">'+esc(cp87Text(st?.paused?'Revisar sincronización':st?.enabled?'Desactivar sincronización':'Activar sincronización'))+'</button>'+(['coachpro-cloud-merge-local','coachpro-cloud-merge-remote'].some(k=>localStorage.getItem(k))?'<button class="full small" id="cp-sync-recovery">Descargar copias anteriores a la combinación</button>':'')+'</div>'}
+document.addEventListener('click',e=>{if(e.target.closest('button')?.id!=='cp-sync-recovery')return;try{const copies=['coachpro-cloud-merge-local','coachpro-cloud-merge-remote'].map(k=>JSON.parse(localStorage.getItem(k)||'null'));const url=URL.createObjectURL(new Blob([JSON.stringify({local:copies[0],nube:copies[1]},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='CoachPro-copias-antes-de-combinar.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}catch{notify('No se pudieron descargar las copias anteriores.')}});
 async function cpAutoLink(explicit=false){
  const a=await cpCloudEnsure(),st=cpAutoState(a.id);
  if(st)return;
@@ -3157,6 +3158,43 @@ async function cpAutoLink(explicit=false){
  }
  cpCloudStatus('Sincronización al día.');
  if(tab==='home'||tab==='welcome'||tab==='config')render();
+}
+// Conservative recovery for legacy snapshots without a common base.
+function cpAutoCanonical(v){if(Array.isArray(v))return '['+v.map(cpAutoCanonical).join(',')+']';if(v&&typeof v==='object')return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+cpAutoCanonical(v[k])).join(',')+'}';return JSON.stringify(v)}
+function cpAutoBoardMerge(local,remote){
+ const eq=(a,b)=>cpAutoCanonical(a)===cpAutoCanonical(b);
+ const l=configReadBackup(local),r=configReadBackup(remote);
+ const fields=Object.values(CP_AUTO_FIELDS);
+ if(fields.some(k=>!Object.hasOwn(l,k)||!Object.hasOwn(r,k)))return null;
+ const differences=fields.filter(k=>!eq(l[k],r[k])&&!['boards','boardDraft'].includes(k));
+ if(differences.length)return null;
+ const key=v=>JSON.stringify([v.category||'',v.title]);
+ const lm=new Map(l.boards.map(v=>[key(v),v])),rm=new Map(r.boards.map(v=>[key(v),v]));
+ if(lm.size!==l.boards.length||rm.size!==r.boards.length)return null;
+ const boards=r.boards.slice(),collisions=[];
+ for(const [k,v] of lm){if(!rm.has(k)){boards.push(v);continue}if(!eq(v,rm.get(k)))collisions.push(v)}
+ return {boards,collisions,draftDifferent:!eq(l.boardDraft,r.boardDraft)};
+}
+async function cpAutoResolveBoards(a,st,local,remote){
+ if(!remote||!storageOK||cpAutoStale||tab!=='config')return false;
+ const merge=cpAutoBoardMerge(local.snapshot,remote.snapshot);
+ if(!merge)return false;
+ const boards=merge.boards.slice();
+ for(const v of merge.collisions){
+  const suffix=' (móvil/local)';let title=v.title.slice(0,80-suffix.length)+suffix,n=2;
+  while(boards.some(x=>x.title===title&&(x.category||'')===(v.category||''))){let end=' (local '+n+++')';title=v.title.slice(0,80-end.length)+end}
+  boards.push({...v,title});
+ }
+ if(!confirm('¿Combinar las jugadas de ambos dispositivos? Se conservarán las jugadas de las dos copias, incluidas las versiones distintas con otro nombre. Las jugadas eliminadas podrían reaparecer. '+(merge.draftDifferent?'Se conservará el borrador local; ambos borradores quedarán en copias de seguridad. ':'')+'No se sustituirán otros datos.'))return false;
+ if(cpCloudAccount?.id!==a.id||cpAutoStale||tab!=='config'||JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))throw Error('Los datos cambiaron. Vuelve a intentarlo.');
+ localStorage.setItem('coachpro-cloud-merge-local',JSON.stringify(local.snapshot));
+ localStorage.setItem('coachpro-cloud-merge-remote',JSON.stringify(remote.snapshot));
+ const snapshot={...local.snapshot,boards};configReadBackup(snapshot);
+ const revision=await cpAutoWrite(a,remote,snapshot);
+ if(cpCloudAccount?.id!==a.id||JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))throw Error('Se guardó la combinación en la nube, pero los datos locales cambiaron. No se han sustituido.');
+ if(!save('boards',boards))throw Error('La combinación está en la nube, pero no se pudo guardar localmente.');
+ bSaved=boards;cpAutoStore(a,revision,await cpAutoHash(cpAutoRaw()),true);
+ cpCloudStatus('Sincronización al día.');render();cpConfirm('Jugadas combinadas correctamente.');return true;
 }
 function cpAutoPolicy(st,remote,hash){if(!remote||remote.revision!==st.revision)return remote&&hash===st.hash?'pull':'conflict';return hash===st.hash?'same':'push'}
 async function cpAutoWrite(a,remote,snapshot){
@@ -3261,7 +3299,7 @@ document.addEventListener('click',async e=>{
    const a=await cpCloudEnsure(),st=cpAutoState();if(!st){await cpAutoLink(true);if(tab==='config')render();return}
    if(cpAutoStale)throw Error('Recarga la aplicación antes de activar la sincronización.');
    if(st.enabled){cpAutoStore(a,st.revision,st.hash,false);cpCloudStatus('Sincronización automática desactivada.');}
-   else{const local=cpAutoCapture(),hash=await cpAutoHash(local.raw),remote=await cpCloudRead(a);if(cpCloudAccount?.id!==a.id||JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))throw Error('Los datos cambiaron. Vuelve a intentarlo.');if(cpAutoPolicy(st,remote,hash)==='conflict'){cpAutoStore(a,st.revision,st.hash,false,true);cpCloudStatus('Hay cambios diferentes en ambos dispositivos. Exporta una copia JSON de cada dispositivo antes de elegir Subir copia o Recuperar copia. No se ha sustituido ningún dato.');if(tab==='config')render();return}cpAutoStore(a,st.revision,st.hash,true);cpCloudStatus('Sincronización automática activada.');setTimeout(cpAutoTick,100);}
+   else{const local=cpAutoCapture(),hash=await cpAutoHash(local.raw),remote=await cpCloudRead(a);if(cpCloudAccount?.id!==a.id||JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))throw Error('Los datos cambiaron. Vuelve a intentarlo.');if(cpAutoPolicy(st,remote,hash)==='conflict'){if(await cpAutoResolveBoards(a,st,local,remote))return;cpAutoStore(a,st.revision,st.hash,false,true);cpCloudStatus('Hay cambios diferentes en ambos dispositivos. Exporta una copia JSON de cada dispositivo antes de elegir Subir copia o Recuperar copia. No se ha sustituido ningún dato.');if(tab==='config')render();return}cpAutoStore(a,st.revision,st.hash,true);cpCloudStatus('Sincronización automática activada.');setTimeout(cpAutoTick,100);}
    if(tab==='config')render();cpConfirm(st.enabled?'Sincronización automática desactivada.':'Sincronización automática activada.',b);
   }else if(b.id==='cp-cloud-logout'){
    let a=cpCloudAccount,ended=true;const st=cpAutoState();if(!st||!storageOK||await cpAutoHash(cpAutoRaw())!==st.hash){if(!confirm('Puede haber cambios sin sincronizar. Si cierras sesión, permanecerán en este navegador. ¿Cerrar sesión igualmente?'))return}try{a=await cpCloudEnsure()}catch{ended=false}await cpCloudLock(async()=>{const latest=cpCloudStored();if(latest?.id===a?.id)a=latest;if(cpCloudAccount?.id===a?.id||!cpCloudAccount)cpCloudKeep(null);try{if(a)await cpCloudRequest(a,'/auth/v1/logout?scope=local','POST',undefined,a.token)}catch{ended=false}});cpCloudStatus(ended?'Sesión cerrada en este dispositivo. Los datos locales siguen guardados.':'Sesión local cerrada. No se pudo confirmar la revocación en el servidor.');if(tab==='config')render();
