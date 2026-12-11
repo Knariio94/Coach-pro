@@ -336,7 +336,12 @@ window.CP_EN_TECH = {
   "Gráfico aportado por el entrenador": "Coach-provided diagram",
   "Esta ficha aún no tiene gráfico asociado.": "No diagram has been attached to this drill.",
   "Adapta la tarea según el criterio del entrenador.": "Adapt the drill using the coach's judgement.",
-  "Consultar el objetivo y las indicaciones de la ficha.": "Refer to the objective and instructions of the drill."
+  "Consultar el objetivo y las indicaciones de la ficha.": "Refer to the objective and instructions of the drill.",
+  "Catálogo antiguo de pruebas:": "Old test catalogue:",
+  "fichas detectadas. Puedes retirarlas de las búsquedas y del generador sin borrar sesiones ni gráficos.": "drills found. You can remove them from searches and the generator without deleting sessions or diagrams.",
+  "Archivar catálogo antiguo": "Archive old catalogue",
+  "Espera a que termine la sincronización o recarga la aplicación.": "Wait for synchronisation to finish or reload the app.",
+  "No se pudo guardar el archivo de fichas.": "Could not save archived drills."
 };
 window.cpEnTechnical = function technical(text) {
  let s=String(text??"");if(!s)return s;
