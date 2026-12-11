@@ -1,5 +1,6 @@
 /* COACH PRO technical English; untranslated strings retain their original content. */
 window.CP_EN_TECH = {
+  "Alternar guía y compañero o las funciones indicadas en la ficha.": "Alternate leader and partner or the roles specified in the drill.",
   "Un balón por pareja; en tríos, usar tercer apoyo.": "One ball per pair; in groups of three, use a third support player.",
   "Distribuir jugadores en espacio libre, separados al menos dos metros.": "Spread players out in a clear area, at least two metres apart.",
   "Dos puertas anchas por pareja; receptor y pasador alternan.": "Two wide gates per pair; alternate passer and receiver.",
