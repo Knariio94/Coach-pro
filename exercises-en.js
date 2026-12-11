@@ -21,9 +21,9 @@ window.CP_EN_LIBRARY = {
     "Control and communication; No strong pass."
   ],
   "cp-a10": [
-    "Soft reception gates",
-    "Each pair is looking for a cone-free gate. A player passes through it, his partner receives and both walk or trot to another gate. Do not compete by number of passes; In trios toggle receiver.",
-    "Look before passing and choose unoccupied gates."
+    "Gentle passing and receiving through gates",
+    "Each pair looks for an unoccupied cone gate. One player passes through the gate, their partner receives, and both walk or jog to another gate. Do not compete for the most passes. In groups of three, rotate the receiver.",
+    "Look up before passing and choose unoccupied gates."
   ],
   "cp-a11": [
     "Displacements in waves without ball",
