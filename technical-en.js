@@ -389,5 +389,6 @@ window.cpEnTechnical = function technical(text) {
  [/Ritmo (conversacional|moderado), reduce intensidad en los tramos vivos/g,(_,x)=>({conversacional:"Conversational",moderado:"Moderate"}[x])+" pace; reduce intensity in the brisk sections"]
  ];
  for(const [rx,repl] of rules)s=s.replace(rx,repl);
+ s=s.replace(/\b(\d+) (pair|goalkeeper|defender|group|area|round)\(s\)/g,(_,n,w)=>n+" "+w+(Number(n)===1?"":"s"));
  return s;
 };
