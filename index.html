@@ -638,7 +638,7 @@ button.cp-feedback-done{outline:2px solid #22c55e;outline-offset:-2px}
 <script src="./technical-en.js"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V0.99.4';
+const CP_APP_VERSION='V0.99.5';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -3155,11 +3155,13 @@ async function cpAutoLink(explicit=false){
  }
  if(!unchanged()){if(explicit)throw Error('Los datos o la cuenta cambiaron durante la comprobación. Inténtalo otra vez.');return}
  if(remote){
-  await cpAutoRestore(remote.snapshot);
+  await cpAutoRestore(remote.snapshot,unchanged);
+  await cpAutoBase(a,remote.revision,remote.snapshot);
   cpAutoStore(a,remote.revision,await cpAutoHash(cpAutoRaw()),true);
  }else{
   const revision=await cpAutoWrite(a,null,local.snapshot);
   if(cpCloudAccount?.id!==a.id)return;
+  await cpAutoBase(a,revision,local.snapshot);
   cpAutoStore(a,revision,hash,true);
  }
  cpCloudStatus('Sincronización al día.');
@@ -3200,8 +3202,49 @@ async function cpAutoResolveBoards(a,st,local,remote){
  const revision=await cpAutoWrite(a,remote,snapshot);
  if(cpCloudAccount?.id!==a.id||JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))throw Error('Se guardó la combinación en la nube, pero los datos locales cambiaron. No se han sustituido.');
  if(!save('boards',boards))throw Error('La combinación está en la nube, pero no se pudo guardar localmente.');
- bSaved=boards;cpAutoStore(a,revision,await cpAutoHash(cpAutoRaw()),true);
+ bSaved=boards;await cpAutoBase(a,revision,snapshot);cpAutoStore(a,revision,await cpAutoHash(cpAutoRaw()),true);
  cpCloudStatus('Sincronización al día.');render();cpConfirm('Jugadas combinadas correctamente.');return true;
+}
+async function cpAutoBase(a,revision,snapshot){await cpRecoveryPut([['base:'+a.id,{revision,snapshot:JSON.parse(JSON.stringify(snapshot))}]])}
+function cpAutoThreeWay(base,local,remote){
+ const eq=(a,b)=>cpAutoCanonical(a)===cpAutoCanonical(b);
+ const out={...local};const fields=Object.values(CP_AUTO_FIELDS);
+ if(fields.some(k=>![base,local,remote].every(x=>Object.hasOwn(x,k))))return null;
+ for(const k of fields){
+  const b=base[k],l=local[k],r=remote[k];
+  if(eq(l,r)||eq(r,b))continue;
+  if(eq(l,b)){out[k]=r;continue}
+  if(k!=='boards')return null;
+  const key=v=>JSON.stringify([v.category||'',v.title]);
+  const maps=[b,l,r].map(arr=>new Map(arr.map(v=>[key(v),v])));
+  if(maps.some((m,i)=>m.size!==[b,l,r][i].length))return null;
+  const merged=[];
+  for(const id of new Set([...maps[2].keys(),...maps[1].keys(),...maps[0].keys()])){
+   const [bv,lv,rv]=maps.map(m=>m.get(id));
+   let v;if(eq(lv,rv)||eq(rv,bv))v=lv;else if(eq(lv,bv))v=rv;else return null;
+   if(v!==undefined)merged.push(v);
+  }
+  out[k]=merged;
+ }
+ return out;
+}
+async function cpAutoMergeKnown(a,st,local,remote){
+ if(!remote||!storageOK||cpAutoStale||!['home','welcome','config'].includes(tab)||fieldMode||matchDirty||customDraft||privateEditing!==null||bDrag||bDraft||bAnim||bVideoJob)return false;
+ const base=await cpRecoveryRead('base:'+a.id);
+ if(!base||base.revision!==st.revision)return false;
+ const snapshot=cpAutoThreeWay(base.snapshot,local.snapshot,remote.snapshot);
+ if(!snapshot)return false;
+ const unchanged=()=>cpCloudAccount?.id===a.id&&!cpAutoStale&&['home','welcome','config'].includes(tab)&&!fieldMode&&!matchDirty&&!customDraft&&privateEditing===null&&!bDrag&&!bDraft&&!bAnim&&!bVideoJob&&JSON.stringify(local.raw)===JSON.stringify(cpAutoRaw());
+ if(!unchanged())return false;
+ configReadBackup(snapshot);
+ await cpRecoveryPut([[CP_RECOVERY_KEYS[0],local.snapshot],[CP_RECOVERY_KEYS[1],remote.snapshot]]);
+ if(!unchanged())return false;
+ const revision=await cpAutoWrite(a,remote,snapshot);
+ if(!unchanged())throw Error('Cambios locales durante la sincronización. Se conservan ambas copias.');
+ await cpAutoRestore(snapshot,unchanged);
+ await cpAutoBase(a,revision,snapshot);
+ cpAutoStore(a,revision,await cpAutoHash(cpAutoRaw()),true);
+ cpCloudStatus('Sincronización al día.');render();return true;
 }
 function cpAutoPolicy(st,remote,hash){if(!remote||remote.revision!==st.revision)return remote&&hash===st.hash?'pull':'conflict';return hash===st.hash?'same':'push'}
 async function cpAutoWrite(a,remote,snapshot){
@@ -3210,12 +3253,13 @@ async function cpAutoWrite(a,remote,snapshot){
  if(!Array.isArray(result)||result.length!==1||result[0].revision!==revision)throw Error('La copia cambió o no se confirmó la subida. Comprueba ambas copias.');
  return revision
 }
-async function cpAutoRestore(snapshot){
+async function cpAutoRestore(snapshot,guard=()=>true){
  const clean=configReadBackup(snapshot),before=cpCloudLocalBackup();
  // Never apply partial remote data automatically.
  if(Object.values(CP_AUTO_FIELDS).some(k=>!Object.hasOwn(clean,k)))throw Error('La copia remota es incompleta. Usa la recuperación manual.');
  await cpRecoveryMigrate();
  await cpRecoveryPut([[CP_RECOVERY_KEYS[2],before]]);
+ if(!guard())throw Error('Los datos locales cambiaron. No se ha sustituido nada.');
  if(!configRestore(clean)){const ok=configRestore(configReadBackup(before));throw Error(ok?'No se pudo recuperar la copia; datos anteriores restaurados.':'Error de almacenamiento. Conserva tu copia JSON.')}
 }
 async function cpAutoTick(){
@@ -3240,17 +3284,18 @@ async function cpAutoTick(){
   if(cpCloudAccount?.id!==a.id||cpAutoStale||!cpAutoState(a.id)?.enabled||cpAutoState(a.id)?.revision!==st.revision)return;
   if(JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))return;
   const action=cpAutoPolicy(st,remote,hash);
-  if(action==='same'){if(!cpCloudMessage||/pendiente|Sin conexión|Cuenta guardada/i.test(cpCloudMessage))cpCloudStatus('Sincronización al día.');return}
-  if(action==='conflict'){cpAutoStore(a,st.revision,st.hash,false,true);cpCloudStatus('Sincronización pausada: ambas copias cambiaron o falta la copia remota. Exporta una copia JSON y elige qué versión conservar con los botones manuales.');if(tab==='config')render();return}
+  if(action==='same'){const base=await cpRecoveryRead('base:'+a.id);if(!base||base.revision!==st.revision){const full=await cpCloudRead(a);if(full?.revision===st.revision)await cpAutoBase(a,st.revision,full.snapshot);}if(!cpCloudMessage||/pendiente|Sin conexión|Cuenta guardada/i.test(cpCloudMessage))cpCloudStatus('Sincronización al día.');return}
+  if(action==='conflict'){if(remote&&['home','welcome','config'].includes(tab)&&!fieldMode&&!matchDirty&&!customDraft&&privateEditing===null&&!bDrag&&!bDraft&&!bAnim&&!bVideoJob){const full=await cpCloudRead(a);if(full?.revision===remote.revision&&await cpAutoMergeKnown(a,st,local,full))return;}cpAutoStore(a,st.revision,st.hash,false,true);cpCloudStatus('Sincronización pausada: ambas copias cambiaron o falta la copia remota. Exporta una copia JSON y elige qué versión conservar con los botones manuales.');if(tab==='config')render();return}
   if(action==='push'){
    if(!storageOK)throw Error('Almacenamiento local con errores. Exporta una copia antes de sincronizar.');
    const revision=await cpAutoWrite(a,remote,local.snapshot);if(cpCloudAccount?.id!==a.id)return;
-   cpAutoStore(a,revision,hash,true);cpCloudStatus('Guardado automático: '+new Date().toLocaleString());return
+   await cpAutoBase(a,revision,local.snapshot);cpAutoStore(a,revision,hash,true);cpCloudStatus('Guardado automático: '+new Date().toLocaleString());return
   }
   if(tab!=='home'&&tab!=='welcome'||fieldMode||matchDirty||bDrag||bDraft||bAnim){cpCloudStatus('Copia nueva disponible. Se recuperará al volver al menú principal, si no hay cambios locales.');return}
   const full=await cpCloudRead(a);
   if(!full||full.revision!==remote.revision||cpCloudAccount?.id!==a.id||cpAutoStale||!cpAutoState(a.id)?.enabled||cpAutoState(a.id)?.revision!==st.revision||JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw())||(tab!=='home'&&tab!=='welcome')||fieldMode||matchDirty||bDrag||bDraft||bAnim)return;
-  await cpAutoRestore(full.snapshot);
+  await cpAutoRestore(full.snapshot,()=>cpCloudAccount?.id===a.id&&!cpAutoStale&&['home','welcome'].includes(tab)&&!fieldMode&&!matchDirty&&!customDraft&&privateEditing===null&&!bDrag&&!bDraft&&!bAnim&&!bVideoJob&&JSON.stringify(local.raw)===JSON.stringify(cpAutoRaw()));
+  await cpAutoBase(a,full.revision,full.snapshot);
   const recoveredRaw=cpAutoRaw(),newHash=await cpAutoHash(recoveredRaw);
   cpAutoStore(a,full.revision,newHash,true);cpCloudStatus('Copia de otro dispositivo recuperada: '+new Date().toLocaleString());render();
  }
@@ -3309,7 +3354,7 @@ document.addEventListener('click',async e=>{
    const a=await cpCloudEnsure(),st=cpAutoState();if(!st){await cpAutoLink(true);if(tab==='config')render();if(!cpAutoState()?.enabled)notify(cpCloudMessage||'No se pudo vincular el dispositivo.');return}
    if(cpAutoStale)throw Error('Recarga la aplicación antes de activar la sincronización.');
    if(st.enabled){cpAutoStore(a,st.revision,st.hash,false);cpCloudStatus('Sincronización automática desactivada.');}
-   else{const local=cpAutoCapture(),hash=await cpAutoHash(local.raw),remote=await cpCloudRead(a);if(cpCloudAccount?.id!==a.id||JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))throw Error('Los datos cambiaron. Vuelve a intentarlo.');if(cpAutoPolicy(st,remote,hash)==='conflict'){if(await cpAutoResolveBoards(a,st,local,remote))return;cpAutoStore(a,st.revision,st.hash,false,true);cpCloudStatus('Hay cambios diferentes en ambos dispositivos. Exporta una copia JSON de cada dispositivo antes de elegir Subir copia o Recuperar copia. No se ha sustituido ningún dato.');if(tab==='config')render();notify(cpCloudMessage);return}cpAutoStore(a,st.revision,st.hash,true);cpCloudStatus('Sincronización automática activada.');setTimeout(cpAutoTick,100);}
+   else{const local=cpAutoCapture(),hash=await cpAutoHash(local.raw),remote=await cpCloudRead(a);if(cpCloudAccount?.id!==a.id||JSON.stringify(local.raw)!==JSON.stringify(cpAutoRaw()))throw Error('Los datos cambiaron. Vuelve a intentarlo.');if(cpAutoPolicy(st,remote,hash)==='conflict'){if(await cpAutoMergeKnown(a,st,local,remote)||await cpAutoResolveBoards(a,st,local,remote))return;cpAutoStore(a,st.revision,st.hash,false,true);cpCloudStatus('Hay cambios diferentes en ambos dispositivos. Exporta una copia JSON de cada dispositivo antes de elegir Subir copia o Recuperar copia. No se ha sustituido ningún dato.');if(tab==='config')render();notify(cpCloudMessage);return}cpAutoStore(a,st.revision,st.hash,true);cpCloudStatus('Sincronización automática activada.');setTimeout(cpAutoTick,100);}
    if(tab==='config')render();cpConfirm(st.enabled?'Sincronización automática desactivada.':'Sincronización automática activada.',b);
   }else if(b.id==='cp-cloud-logout'){
    let a=cpCloudAccount,ended=true;const st=cpAutoState();if(!st||!storageOK||await cpAutoHash(cpAutoRaw())!==st.hash){if(!confirm('Puede haber cambios sin sincronizar. Si cierras sesión, permanecerán en este navegador. ¿Cerrar sesión igualmente?'))return}try{a=await cpCloudEnsure()}catch{ended=false}await cpCloudLock(async()=>{const latest=cpCloudStored();if(latest?.id===a?.id)a=latest;if(cpCloudAccount?.id===a?.id||!cpCloudAccount)cpCloudKeep(null);try{if(a)await cpCloudRequest(a,'/auth/v1/logout?scope=local','POST',undefined,a.token)}catch{ended=false}});cpCloudStatus(ended?'Sesión cerrada en este dispositivo. Los datos locales siguen guardados.':'Sesión local cerrada. No se pudo confirmar la revocación en el servidor.');if(tab==='config')render();
@@ -3324,7 +3369,7 @@ document.addEventListener('click',async e=>{
     const captured=cpAutoCapture(),hash=await cpAutoHash(captured.raw);
     if(cpCloudAccount?.id!==a.id)throw Error('La cuenta cambió.');
     const revision=await cpAutoWrite(a,remote,captured.snapshot);
-    cpAutoStore(a,revision,hash,true);
+    await cpAutoBase(a,revision,captured.snapshot);cpAutoStore(a,revision,hash,true);
     cpCloudStatus('Copia subida correctamente. '+new Date().toLocaleString());cpConfirm('Copia subida correctamente.',b);
    }else{
     if(!remote){cpCloudStatus('No hay ninguna copia en esta cuenta.');return}
@@ -3332,7 +3377,7 @@ document.addEventListener('click',async e=>{
     if(!confirm('La copia de '+new Date(remote.updated_at).toLocaleString()+' sustituirá los datos de este dispositivo. Exporta antes una copia JSON si todavía no lo has hecho. ¿Continuar?')){cpCloudStatus('Recuperación cancelada.');return}
     try{await cpRecoveryMigrate();await cpRecoveryPut([[CP_RECOVERY_KEYS[2],before]])}catch{throw Error('No hay espacio para una copia local de seguridad. No se ha sustituido ningún dato.')}
     if(!configRestore(snapshot)){const restored=configRestore(configReadBackup(before));if(tab==='config')render();throw Error(restored?'Falló el guardado; se recuperaron los datos anteriores.':'Falló el guardado y la restauración. Conserva la copia JSON y no borres los datos del navegador.')}
-    cpAutoStore(a,remote.revision,await cpAutoHash(cpAutoRaw()),true);cpAutoStale=false;
+    await cpAutoBase(a,remote.revision,remote.snapshot);cpAutoStore(a,remote.revision,await cpAutoHash(cpAutoRaw()),true);cpAutoStale=false;
     cpCloudStatus('Copia recuperada correctamente.');if(tab==='config')render();cpConfirm('Copia recuperada correctamente.',b);
    }
   }
