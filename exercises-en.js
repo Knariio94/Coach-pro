@@ -1,39 +1,39 @@
-/* COACH PRO: imported English drafts, existing reviewed translations take priority. */
+/* COACH PRO: English drafts with reviewed football glossary; existing reviewed translations take priority. */
 window.CP_EN_LIBRARY = {
   "cp-a06": [
-    "Couples on the move and signal",
+    "Pairs on the move and signal",
     "In pairs with the ball, walk and pass during the first round. Then, jogging to the free space after each pass. At the signal, change the receiving foot. In Trios, the third offers a side support.",
-    "separation between couples; Raise the pace little by little."
+    "Separation between pairs; Raise the pace little by little."
   ],
   "cp-a07": [
     "Mobility between four corners",
-    "Four corner zones. move from one to the other to the soft trot; In each corner make two comfortable movements of the ankle, hip or shoulders before continuing. Alternate direction to the signal, without races.",
+    "Four corner zones. Move from one to the other to the soft trot; In each corner make two comfortable movements of the ankle, hip or shoulders before continuing. Alternate direction to the signal, without races.",
     "Avoid crossings: They all circulate in the same direction."
   ],
   "cp-a08": [
     "Driving with mirror companion",
-    "Each couple shares a lane. The guide drives slowly with smooth path changes; His teammate still doesn't play the ball. Change guide every 30–45 s. If there is a trio, alternate the three papers.",
+    "Each pair shares a lane. The guide drives slowly with smooth path changes; His teammate still doesn't play the ball. Change guide every 30–45 s. If there is a trio, alternate the three roles.",
     "Do not chase at maximum speed; keep distance."
   ],
   "cp-a09": [
     "Triangle with mobile support",
     "Organize a triangle with an inner player and companions outside. Move inside, receive return and move to a free vertex. Change inside every 45–60 s. With four or five players keep the vertices busy and rotate.",
-    "control and communication; No strong pass."
+    "Control and communication; No strong pass."
   ],
   "cp-a10": [
-    "Soft reception doors",
-    "Each couple is looking for a cone-free door. A player passes through it, his partner receives and both walk or trot to another door. Do not compete by number of passes; In trios toggle receiver.",
-    "Look before passing and choose unoccupied doors."
+    "Soft reception gates",
+    "Each pair is looking for a cone-free gate. A player passes through it, his partner receives and both walk or trot to another gate. Do not compete by number of passes; In trios toggle receiver.",
+    "Look before passing and choose unoccupied gates."
   ],
   "cp-a11": [
-    "Displacements in waves without balloon",
+    "Displacements in waves without ball",
     "Each group works in a strip. Move forward, then smooth jog, side steps and coordinated gear. Return outside the lane and change guide. Make staggered exits so as not to be reached.",
-    "increase progressively; No sprints or maximum jumps."
+    "Increase progressively; No sprints or maximum jumps."
   ],
   "cp-t05": [
     "Control towards free support",
-    "A central player receives from an outsider. Orient your control to another support and pass. The pin then occupies the center and the previous receiver exits to the empty position. The other supports are adjusted without crossing.",
-    "receive from profile; First touch to free space."
+    "A central player receives from an outsider. Orient your control to another support and pass. The passer then occupies the center and the previous receiver exits to the empty position. The other supports are adjusted without crossing.",
+    "Receive side-on; First touch to free space."
   ],
   "cp-t06": [
     "Diagonal pass and uncheck",
@@ -47,7 +47,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-t08": [
     "Control duel to two exits",
-    "A support serves the attacker, who receives with a defender in front and chooses one of two side doors. The defender tries to close the output without sliding input. Short action of up to 8 s, then attacker-defender-support rotation. The others rest and prepare the next ball.",
+    "A support serves the attacker, who receives with a defender in front and chooses one of two side gates. The defender tries to close the output without sliding input. Short action of up to 8 s, then attacker-defender-support rotation. The others rest and prepare the next ball.",
     "Control oriented away from the defender; Pause enough."
   ],
   "cp-t09": [
@@ -57,12 +57,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-t10": [
     "Pass under pressure and safety support",
-    "In groups, a pin connects to a receiver pressed by a defender. The receiver decides to return face or connect with a side support. After the action, rotate positions. Active opposition in brief batches, without intense contact.",
+    "In groups, a passer connects to a receiver pressed by a defender. The receiver decides to return face or connect with a side support. After the action, rotate positions. Active opposition in brief sets, without intense contact.",
     "Scan before receiving; Use the secure support when you can't turn."
   ],
   "cp-p06": [
     "Store with rotating inner support",
-    "three or more possessors and an accompanying defender; One of the owners offers inner support. Score when connecting-interior-exterior. At each interruption change the defender and the inner support.",
+    "Three or more possessors and an accompanying defender; One of the owners offers inner support. Score when connecting-interior-exterior. At each interruption change the defender and the inner support.",
     "Do not force the inner pass; In low the defender only occupies lines."
   ],
   "cp-p07": [
@@ -72,67 +72,67 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-p08": [
     "Rondo with profile change",
-    "A defender accompanies and the others retain. After two consecutive passes on one side, look for a partner located on the opposite side if the line is free. Rotate defender every 45–60 s or robbery.",
+    "A defender accompanies and the others retain. After two consecutive passes on one side, look for a partner located on the opposite side if the line is free. Rotate defender every 45–60 s or winning possession.",
     "Open the body and do not demand play at a touch."
   ],
   "cp-p09": [
     "Three lanes with active pressure",
-    "Two small teams compete to conserve. The point is achieved by receiving in three different lanes in the same possession. After theft, immediately switch functions. In odd groups, a wild card plays with the ball.",
-    "press together without abrupt inputs; occupy free lanes."
+    "Two small teams compete to conserve. The point is achieved by receiving in three different lanes in the same possession. After winning possession, immediately switch functions. In odd groups, a wild card plays with the ball.",
+    "Press together without abrupt inputs; occupy free lanes."
   ],
   "cp-p10": [
-    "Keep and escape after robbery",
-    "Two teams retain active opposition. After recovering, the new owner looks for a security pass and a free partner outside the recovery side. point for completing both actions without loss. Quick reboots, pauses between batches.",
-    "Do not raffle the first ball; intensity adapted to the batch."
+    "Keep and escape after winning possession",
+    "Two teams retain active opposition. After recovering, the new owner looks for a security pass and a free partner outside the recovery side. Point for completing both actions without loss. Quick reboots, pauses between sets.",
+    "Do not raffle the first ball; intensity adapted to the set."
   ],
   "cp-p11": [
     "Rondo with relief defender",
-    "holders maintain amplitude; A defender actively presses. Every 20–30 s another defender enters and the previous one goes on to keep. If recovered, restart from outside. In groups of six, two defenders can enter during the demanding batches, maintaining superiority.",
-    "short pressure shifts; Do not chase without pause."
+    "Holders maintain amplitude; A defender actively presses. Every 20–30 s another defender enters and the previous one goes on to keep. If recovered, restart from outside. In groups of six, two defenders can enter during the demanding sets, maintaining superiority.",
+    "Short pressure shifts; Do not chase without pause."
   ],
   "cp-f07": [
-    "Precision targets after crossover",
-    "A partner serves a satin diagonal pass; The receiver directs and knocks towards a cone door at 6–10 m. A partner picks up when the lane is free. Change roles each attempt and use a single active ball per lane.",
-    "Controlled satin hit; No one behind the target."
+    "Accuracy targets after a cross-field pass",
+    "A partner plays a diagonal ground pass; the receiver takes an oriented first touch and strikes towards a cone gate 6–10 m away. A partner retrieves the ball when the lane is clear. Rotate roles after each attempt and use only one active ball per lane.",
+    "Keep the strike low and controlled; nobody stands behind the target."
   ],
   "cp-f08": [
-    "AUCTION WITH CHOICE OF DIANA",
-    "A support passes to the finisher, who chooses one of two doors according to the signal of the coach before control. Hit satin from a comfortable distance. Rotate pin, finisher and pickup.",
-    "look up before hitting; Maintain free lanes."
+    "Finishing with a choice of target",
+    "A support player passes to the finisher, who chooses one of two gates on the coach's signal before controlling the ball. Strike along the ground from a comfortable distance. Rotate the passer, finisher and ball retriever.",
+    "Look up before striking; keep lanes clear."
   ],
   "cp-f09": [
     "Arrival from second line",
-    "A support stands from behind near the area and returns a low pass to a teammate who arrives from behind. This ends in a controlled way. toggle start and rotate side; The doorman warns when he is ready.",
+    "A support stands from behind near the area and returns a low pass to a teammate who arrives from behind. This ends in a controlled way. Toggle start and rotate side; The goalkeeper warns when he is ready.",
     "Finish off when you arrive, do not wait static. One active shot at a time."
   ],
   "cp-f10": [
     "Attempt after beating side defender",
-    "An attacker receives a support with a defender who leaves laterally at two meters. Try to win a shooting angle and finish off in a short action of up to 8 s. If the defender recovers, the attempt ends. Alternate papers and sides; recover before repeating.",
-    "Do not collide with the doorman or sliding in; Wait signal."
+    "An attacker receives a support with a defender who leaves laterally at two meters. Try to win a shooting angle and finish off in a short action of up to 8 s. If the defender recovers, the attempt ends. Alternate roles and sides; recover before repeating.",
+    "Do not collide with the goalkeeper or sliding in; Wait signal."
   ],
   "cp-f11": [
     "DOS attack with defender who recovers",
     "Two attackers leave with a ball, a defender starts behind and recovers at an adapted pace. The attackers decide between pass and shot before 8–10 s. After each action, rotate the three roles and give time to goalkeeper and pick up.",
-    "avoid long chase; Finish without dangerous contact."
+    "Avoid long chase; Finish without dangerous contact."
   ],
   "cp-f12": [
     "Duel to two goals with support",
-    "A support serves the attacker, who tries to create space in front of a defender and hits satin towards one of two cones doors. The defender blocks lines without sliding inputs. finish after shot, robbery or 8 s; Change roles and recover.",
+    "A support serves the attacker, who tries to create space in front of a defender and hits along the ground towards one of two cone gates. The defender blocks lines without sliding inputs. Finish after shot, winning possession or 8 s; Change roles and recover.",
     "Prioritize precision, not power; Separate the lanes."
   ],
   "cp-b37-001": [
     "Pass and side step",
-    "a ball per pair; In trios, use third support. After passing, take two side steps and offer again.",
+    "A ball per pair; In trios, use third support. After passing, take two side steps and offer again.",
     "Smooth pass, progressive pace."
   ],
   "cp-b37-002": [
     "Reception with change of foot",
-    "a ball per pair; In trios, use third support. Alternate reception foot and walk to a new position.",
+    "A ball per pair; In trios, use third support. Alternate reception foot and walk to a new position.",
     "Smooth pass, progressive pace."
   ],
   "cp-b37-003": [
     "Pass and ankle mobility",
-    "a ball per pair; In trios, use third support. After controlling, lift heels comfortably before returning.",
+    "A ball per pair; In trios, use third support. After controlling, lift heels comfortably before returning.",
     "Smooth pass, progressive pace."
   ],
   "cp-b37-004": [
@@ -151,93 +151,93 @@ window.CP_EN_LIBRARY = {
     "No sprints or abrupt changes."
   ],
   "cp-b37-007": [
-    "Pass and return door",
-    "two wide doors per pair; receiver and pin alternate. After passing through the door, walk back to the starting mark.",
-    "look before passing; without competing."
+    "Pass and return gate",
+    "Two wide gates per pair; receiver and passer alternate. After passing through the gate, walk back to the starting mark.",
+    "Look before passing; without competing."
   ],
   "cp-b37-008": [
-    "Free door after reception",
-    "two wide doors per pair; receiver and pin alternate. Control and jog to the other door.",
-    "look before passing; without competing."
+    "Free gate after reception",
+    "Two wide gates per pair; receiver and passer alternate. Control and jog to the other gate.",
+    "Look before passing; without competing."
   ],
   "cp-b37-009": [
-    "door chosen by the receiver",
-    "two wide doors per pair; receiver and pin alternate. point to the free door before the pass; adjust the shipment.",
-    "look before passing; without competing."
+    "Gate chosen by the receiver",
+    "Two wide gates per pair; receiver and passer alternate. Point to the free gate before the pass; adjust the shipment.",
+    "Look before passing; without competing."
   ],
   "cp-b37-010": [
     "Pass square and orientation",
-    "four vertices, a ball; Alternate outside supports if there are more players. Drive in one direction, receive open and change direction to the signal.",
-    "pass comfortable."
+    "Four vertices, a ball; Alternate outside supports if there are more players. Drive in one direction, receive open and change direction to the signal.",
+    "Pass comfortable."
   ],
   "cp-b37-011": [
     "Square with support from behind",
-    "four vertices, a ball; Alternate outside supports if there are more players. After passing, offer support behind the vertex, without following the ball.",
-    "pass comfortable."
+    "Four vertices, a ball; Alternate outside supports if there are more players. After passing, offer support behind the vertex, without following the ball.",
+    "Pass comfortable."
   ],
   "cp-b37-012": [
-    "square with control pause",
-    "four vertices, a ball; Alternate outside supports if there are more players. Control, look up and move on to the next support.",
-    "pass comfortable."
+    "Square with control pause",
+    "Four vertices, a ball; Alternate outside supports if there are more players. Control, look up and move on to the next support.",
+    "Pass comfortable."
   ],
   "cp-b37-013": [
     "Driving with balance pause",
-    "One ball per player; Driving slowly in personal area. to the voice, stop the ball with the sole and maintain support for two seconds.",
-    "keep distances."
+    "One ball per player; Driving slowly in personal area. To the voice, stop the ball with the sole and maintain support for two seconds.",
+    "Keep distances."
   ],
   "cp-b37-014": [
     "Contour driving",
-    "One ball per player; Driving slowly in personal area. surround a free cone; toggle direction of rotation.",
-    "keep distances."
+    "One ball per player; Driving slowly in personal area. Surround a free cone; toggle direction of rotation.",
+    "Keep distances."
   ],
   "cp-b37-015": [
     "Driving and recognition",
     "One ball per player; Driving slowly in personal area. Look and name a free cone before driving towards it.",
-    "keep distances."
+    "Keep distances."
   ],
   "cp-b37-016": [
     "Reception and return to the center",
-    "two supports and mobile receiver; The others alternate supports. Rotate every 45 s. Approach a support, return and walk back.",
+    "Two supports and mobile receiver; The others alternate supports. Rotate every 45 s. Approach a support, return and walk back.",
     "Quiet first reception."
   ],
   "cp-b37-017": [
     "Alternate Orientation in Trio",
-    "two supports and mobile receiver; The others alternate supports. Rotate every 45 s. receive from one end and turn to connect to another.",
+    "Two supports and mobile receiver; The others alternate supports. Rotate every 45 s. Receive from one end and turn to connect to another.",
     "Quiet first reception."
   ],
   "cp-b37-018": [
     "Side support trio",
-    "two supports and mobile receiver; The others alternate supports. Rotate every 45 s. Scroll sideways to open line and return face.",
+    "Two supports and mobile receiver; The others alternate supports. Rotate every 45 s. Scroll sideways to open line and return face.",
     "Quiet first reception."
   ],
   "cp-b37-019": [
     "Coordinated walking lane",
-    "mark out and return separately; staggered exits. Walk raising knees to comfortable height and coordinating arms.",
+    "Mark out and return separately; staggered exits. Walk raising knees to comfortable height and coordinating arms.",
     "No maximum races."
   ],
   "cp-b37-020": [
-    "side step lane",
-    "mark out and return separately; staggered exits. Move sideways, change orientation calmly and walk back.",
+    "Side step lane",
+    "Mark out and return separately; staggered exits. Move sideways, change orientation calmly and walk back.",
     "No maximum races."
   ],
   "cp-b37-021": [
     "Progressive jogging lane",
-    "mark out and return separately; staggered exits. Start walking, progress to a conversational trot and reduce before the end.",
+    "Mark out and return separately; staggered exits. Start walking, progress to a conversational trot and reduce before the end.",
     "No maximum races."
   ],
   "cp-b37-022": [
     "Short-scroll passes",
-    "Passes in pairs with free space; Threesome if one is left over. After passing, walk to the side and wait for new guidance.",
+    "Passes in pairs with free space; trio if one is left over. After passing, walk to the side and wait for new guidance.",
     "Do not increase power."
   ],
   "cp-b37-023": [
     "Reception and step back",
-    "Passes in pairs with free space; Threesome if one is left over. Control, take a stable step back and return.",
+    "Passes in pairs with free space; trio if one is left over. Control, take a stable step back and return.",
     "Do not increase power."
   ],
   "cp-b37-024": [
     "Pass with change of distance",
-    "Passes in pairs with free space; Threesome if one is left over. approach two meters after an exchange and walk away after the next.",
+    "Passes in pairs with free space; trio if one is left over. Approach two meters after an exchange and walk away after the next.",
     "Do not increase power."
   ],
   "cp-b37-025": [
@@ -251,7 +251,7 @@ window.CP_EN_LIBRARY = {
     "Do not turn it into persecution."
   ],
   "cp-b37-027": [
-    "individual mobility with pause",
+    "Individual mobility with pause",
     "Each player moves with distance and attends voice slogans. Choose a comfortable ankle or hip movement for five seconds and continue.",
     "Do not turn it into persecution."
   ],
@@ -286,214 +286,214 @@ window.CP_EN_LIBRARY = {
     "No jumps or maximum runs."
   ],
   "cp-b37-034": [
-    "side step mirror",
+    "Side step mirror",
     "Guide and partner move together without contact. Change guide every 30 s. Imitate two side steps keeping distance.",
-    "comfortable distance and amplitude."
+    "Comfortable distance and amplitude."
   ],
   "cp-b37-035": [
-    "arm mobility mirror",
-    "Guide and partner move together without contact. Change guide every 30 s. Alternate march and smooth arm movements that the partner imitates.",
-    "comfortable distance and amplitude."
+    "Partner mirror drill: arm mobility",
+    "The leader and partner move together without contact. Change leader every 30 seconds. Alternate walking with gentle arm movements for the partner to mirror.",
+    "Keep a comfortable distance and range of movement."
   ],
   "cp-b37-036": [
-    "body orientation mirror",
+    "Body orientation mirror",
     "Guide and partner move together without contact. Change guide every 30 s. Imitate walking orientation changes.",
-    "comfortable distance and amplitude."
+    "Comfortable distance and amplitude."
   ],
   "cp-b37-037": [
     "Pass and outside support",
-    "Props around a rhombus, a ball. who passes seeks free space on the outside. After passing, occupy a free outside position.",
+    "Props around a rhombus, a ball. Who passes seeks free space on the outside. After passing, occupy a free outside position.",
     "Do not cross pass lines."
   ],
   "cp-b37-038": [
     "Reception with two comfortable touches",
-    "Props around a rhombus, a ball. who passes seeks free space on the outside. Propose two touches if the service is comfortable; allow more.",
+    "Props around a rhombus, a ball. Who passes seeks free space on the outside. Propose two touches if the service is comfortable; allow more.",
     "Do not cross pass lines."
   ],
   "cp-b37-039": [
     "Pass and twist of vision",
-    "Props around a rhombus, a ball. who passes seeks free space on the outside. Look at the following support before receiving.",
+    "Props around a rhombus, a ball. Who passes seeks free space on the outside. Look at the following support before receiving.",
     "Do not cross pass lines."
   ],
   "cp-b37-040": [
     "Remote leg control",
-    "central receiver and supports; Change receiver every three actions. Receive with the foot away from the pin and open towards the other support.",
-    "open profile."
+    "Central receiver and supports; Change receiver every three actions. Receive with the foot away from the passer and open towards the other support.",
+    "Open body position."
   ],
   "cp-b37-041": [
     "Face control and return",
-    "central receiver and supports; Change receiver every three actions. At closing signal, return to the pin instead of turning.",
-    "open profile."
+    "Central receiver and supports; Change receiver every three actions. At closing signal, return to the passer instead of turning.",
+    "Open body position."
   ],
   "cp-b37-042": [
     "Side space control",
-    "central receiver and supports; Change receiver every three actions. Orient the first touch to the free side and pass.",
-    "open profile."
+    "Central receiver and supports; Change receiver every three actions. Orient the first touch to the free side and pass.",
+    "Open body position."
   ],
   "cp-b37-043": [
     "Control with choice of support",
-    "central receiver and supports; Change receiver every three actions. The following support is offered late; decide before controlling.",
-    "open profile."
+    "Central receiver and supports; Change receiver every three actions. The following support is offered late; decide before controlling.",
+    "Open body position."
   ],
   "cp-b37-044": [
     "Pass with interior",
-    "couple by lane; a ball and a door. Threesome if one is left over. Connecting passes through the door.",
+    "Pair by lane; a ball and a gate. Trio if one is left over. Connecting passes through the gate.",
     "Prioritize precision."
   ],
   "cp-b37-045": [
     "Pass with inner instep",
-    "couple by lane; a ball and a door. Threesome if one is left over. Shipment firm but controlled with inner instep.",
+    "Pair by lane; a ball and a gate. Trio if one is left over. Shipment firm but controlled with inner instep.",
     "Prioritize precision."
   ],
   "cp-b37-046": [
     "Pass first if possible",
-    "couple by lane; a ball and a door. Threesome if one is left over. Return first only if you arrive comfortable; If not, control.",
+    "Pair by lane; a ball and a gate. Trio if one is left over. Return first only if you arrive comfortable; If not, control.",
     "Prioritize precision."
   ],
   "cp-b37-047": [
     "Pass with less skillful foot",
-    "couple by lane; a ball and a door. Threesome if one is left over. Alternate foot less common and usual without requiring power.",
+    "Pair by lane; a ball and a gate. Trio if one is left over. Alternate foot less common and usual without requiring power.",
     "Prioritize precision."
   ],
   "cp-b37-048": [
     "Triangle with face return",
-    "three main supports and fourth mobile support; exchange roles. A goes to B; B returns Y plays C.",
+    "Three main supports and fourth mobile support; exchange roles. A goes to B; B returns Y plays C.",
     "Do not hide behind the line."
   ],
   "cp-b37-049": [
     "Third space support",
-    "three main supports and fourth mobile support; exchange roles. A goes to B; B connects with C which separates from the mark.",
+    "Three main supports and fourth mobile support; exchange roles. A goes to B; B connects with C which separates from the mark.",
     "Do not hide behind the line."
   ],
   "cp-b37-050": [
     "Rotation of the receiver in the triangle",
-    "three main supports and fourth mobile support; exchange roles. B receives in profile and turns towards C with free space.",
+    "Three main supports and fourth mobile support; exchange roles. B receives in profile and turns towards C with free space.",
     "Do not hide behind the line."
   ],
   "cp-b37-051": [
     "Triangle with security support",
-    "three main supports and fourth mobile support; exchange roles. If C is not offered, B returns A to instead of forcing a pass.",
+    "Three main supports and fourth mobile support; exchange roles. If C is not offered, B returns A to instead of forcing a pass.",
     "Do not hide behind the line."
   ],
   "cp-b37-052": [
     "Driving with interior and exterior",
-    "One ball per player; Independent tours and return outside. Alternate contact surfaces in the rail.",
-    "look before the turn."
+    "One ball per player; Independent tours and return outside. Alternate contact surfaces in the lane.",
+    "Look before the turn."
   ],
   "cp-b37-053": [
     "FOOT TURN",
     "One ball per player; Independent tours and return outside. Stop, drag ball with plant and turn with control.",
-    "look before the turn."
+    "Look before the turn."
   ],
   "cp-b37-054": [
     "Change of foot in driving",
     "One ball per player; Independent tours and return outside. Change foot when reaching each cone.",
-    "look before the turn."
+    "Look before the turn."
   ],
   "cp-b37-055": [
     "Driving with protection and turning",
     "One ball per player; Independent tours and return outside. Surround mark locating body between cone and ball.",
-    "look before the turn."
+    "Look before the turn."
   ],
   "cp-b37-056": [
     "Control of the ball that boots",
-    "soft hand service at close range; return satin. No headings. Cushion with interior after a boat and return.",
+    "Soft hand service at close range; return along the ground. No heading. Cushion with interior after a boat and return.",
     "Adjust height."
   ],
   "cp-b37-057": [
     "Reception with thigh",
-    "soft hand service at close range; return satin. No headings. Low service to the thigh, cushion to the ground and pass.",
+    "Soft hand service at close range; return along the ground. No heading. Low service to the thigh, cushion to the ground and pass.",
     "Adjust height."
   ],
   "cp-b37-058": [
     "Reception with instep",
-    "soft hand service at close range; return satin. No headings. Smooth down service, cushioning with instep.",
+    "Soft hand service at close range; return along the ground. No heading. Smooth down service, cushioning with instep.",
     "Adjust height."
   ],
   "cp-b37-059": [
     "Control after pot with orientation",
-    "soft hand service at close range; return satin. No headings. Orient laterally after boat and return.",
+    "Soft hand service at close range; return along the ground. No heading. Orient laterally after boat and return.",
     "Adjust height."
   ],
   "cp-b37-060": [
     "Uncheck short support",
-    "supports and central receiver; Rotate after each sequence. Approach the pin, receive face and return.",
-    "move before the pass."
+    "Supports and central receiver; Rotate after each sequence. Approach the passer, receive face and return.",
+    "Move before the pass."
   ],
   "cp-b37-061": [
     "Side uncheck and pass",
-    "supports and central receiver; Rotate after each sequence. Separate sideways and connect with outside support.",
-    "move before the pass."
+    "Supports and central receiver; Rotate after each sequence. Separate sideways and connect with outside support.",
+    "Move before the pass."
   ],
   "cp-b37-062": [
-    "Support after change of orientation",
-    "supports and central receiver; Rotate after each sequence. Change profile to voice, receive and move to the free side.",
-    "move before the pass."
+    "Support after switch of play",
+    "Supports and central receiver; Rotate after each sequence. Change profile to voice, receive and move to the free side.",
+    "Move before the pass."
   ],
   "cp-b37-063": [
     "Uncheck with feint",
-    "supports and central receiver; Rotate after each sequence. Feeling to approach and separate to another line without sprint.",
-    "move before the pass."
+    "Supports and central receiver; Rotate after each sequence. Feeling to approach and separate to another line without sprint.",
+    "Move before the pass."
   ],
   "cp-b37-064": [
     "Protection and pass back",
-    "holder, opponent and support; Brief action and rotation. opponent accompanies; protect and return.",
+    "Holder, opponent and support; Brief action and rotation. Opponent accompanies; protect and return.",
     "No grips or strong entrances."
   ],
   "cp-b37-065": [
     "Side output protection",
-    "holder, opponent and support; Brief action and rotation. Moderate opposition, turn to the far side and pass.",
+    "Holder, opponent and support; Brief action and rotation. Moderate opposition, turn to the far side and pass.",
     "No grips or strong entrances."
   ],
   "cp-b37-066": [
-    "Active theft protection",
-    "holder, opponent and support; Brief action and rotation. defender tries to intercept up to 6 s; look for departure or return.",
+    "Active winning possession protection",
+    "Holder, opponent and support; Brief action and rotation. Defender tries to intercept up to 6 s; look for departure or return.",
     "No grips or strong entrances."
   ],
   "cp-b37-067": [
     "Protection with change of support",
-    "holder, opponent and support; Brief action and rotation. defender covers a line; Receiver chooses free return or support.",
+    "Holder, opponent and support; Brief action and rotation. Defender covers a line; Receiver chooses free return or support.",
     "No grips or strong entrances."
   ],
   "cp-b37-068": [
     "FACE AGAINST PASSIVE DEFENDER",
-    "attacker, defender and restart support; two doors; Rotation. defender points to an unstealing exit; Attacker threatens and uses another.",
-    "recover after brief actions."
+    "Attacker, defender and restart support; two gates; Rotation. Defender points to an unstealing exit; Attacker threatens and uses another.",
+    "Recover after brief actions."
   ],
   "cp-b37-069": [
     "Driving with moderate rhythm",
-    "attacker, defender and restart support; two doors; Rotation. change rhythm with control after feint; defender accompanies",
-    "recover after brief actions."
+    "Attacker, defender and restart support; two gates; Rotation. Change rhythm with control after feint; defender accompanies",
+    "Recover after brief actions."
   ],
   "cp-b37-070": [
-    "One on one with two doors",
-    "attacker, defender and restart support; two doors; Rotation. active defender; Choose door in maximum 8 s.",
-    "recover after brief actions."
+    "One on one with two gates",
+    "Attacker, defender and restart support; two gates; Rotation. Active defender; Choose gate in maximum 8 s.",
+    "Recover after brief actions."
   ],
   "cp-b37-071": [
-    "dribble and pass after overcoming rival",
-    "attacker, defender and restart support; two doors; Rotation. Overcome the defender's line and connect side support.",
-    "recover after brief actions."
+    "Dribble and pass after overcoming rival",
+    "Attacker, defender and restart support; two gates; Rotation. Overcome the defender's line and connect side support.",
+    "Recover after brief actions."
   ],
   "cp-b37-072": [
     "Remote Defender Reception",
-    "two supports, receiver and defender; actions of 6–8 s. defender accompanies from two meters; Orient to the free side.",
-    "scan; No dangerous contact."
+    "Two supports, receiver and defender; actions of 6–8 s. Defender accompanies from two meters; Orient to the free side.",
+    "Scan; No dangerous contact."
   ],
   "cp-b37-073": [
     "Face pass with front pressure",
-    "two supports, receiver and defender; actions of 6–8 s. If the defender closes the turn, return.",
-    "scan; No dangerous contact."
+    "Two supports, receiver and defender; actions of 6–8 s. If the defender closes the turn, return.",
+    "Scan; No dangerous contact."
   ],
   "cp-b37-074": [
     "Reception with active opposition",
-    "two supports, receiver and defender; actions of 6–8 s. side pressure; Choose twist or return with limited time.",
-    "scan; No dangerous contact."
+    "Two supports, receiver and defender; actions of 6–8 s. Side pressure; Choose twist or return with limited time.",
+    "Scan; No dangerous contact."
   ],
   "cp-b37-075": [
     "Pass between the lines with active defender",
-    "two supports, receiver and defender; actions of 6–8 s. defender closes a line; Seek opposite support or conserve.",
-    "scan; No dangerous contact."
+    "Two supports, receiver and defender; actions of 6–8 s. Defender closes a line; Seek opposite support or conserve.",
+    "Scan; No dangerous contact."
   ],
   "cp-b37-076": [
     "Vertical Pass diamond",
@@ -517,22 +517,22 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b38-001": [
     "Rondo Secure Return",
-    "a defender and foreign holders. Rotate defender after robbery or 45s. When the inner pass is closed, use return to the pin.",
+    "A defender and foreign holders. Rotate defender after winning possession or 45s. When the inner pass is closed, use return to the passer.",
     "Keep without forcing lines."
   ],
   "cp-b38-002": [
     "Rondo two profiles",
-    "a defender and foreign holders. Rotate defender after robbery or 45s. toggle left and right profile receiver; free touches.",
+    "A defender and foreign holders. Rotate defender after winning possession or 45s. Toggle left and right profile receiver; free touches.",
     "Keep without forcing lines."
   ],
   "cp-b38-003": [
     "Rondo Ball Rhythm Change",
-    "a defender and foreign holders. Rotate defender after robbery or 45s. Alternate a short pass and another towards a distant support if you are free.",
+    "A defender and foreign holders. Rotate defender after winning possession or 45s. Alternate a short pass and another towards a distant support if you are free.",
     "Keep without forcing lines."
   ],
   "cp-b38-004": [
     "Rondo with active recovery",
-    "a defender and foreign holders. Rotate defender after robbery or 45s. The defender tries to intercept; After robbery he leaves and changes with whom he lost.",
+    "A defender and foreign holders. Rotate defender after winning possession or 45s. The defender tries to intercept; After winning possession he leaves and changes with whom he lost.",
     "Keep without forcing lines."
   ],
   "cp-b38-005": [
@@ -547,7 +547,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b38-007": [
     "Rondo Interior guarded",
-    "One of the holders offers internal support and another defender occupies lines. Rotate inside and defender. defender can press inside; exteriors create security angles.",
+    "One of the holders offers internal support and another defender occupies lines. Rotate inside and defender. Defender can press inside; exteriors create security angles.",
     "Do not turn internal support into obligation."
   ],
   "cp-b38-008": [
@@ -557,102 +557,102 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b38-009": [
     "Rondo with two shadows",
-    "six or more players per group; two defenders and the others retain. Exchange the defending couple between batches. Defenders only cover lines; Holders seek support outside.",
-    "coordinated defenders; intensity according to batch."
+    "Six or more players per group; two defenders and the others retain. Exchange the defending pair between sets. Defenders only cover lines; Holders seek support outside.",
+    "Coordinated defenders; intensity according to set."
   ],
   "cp-b38-010": [
     "Rondo with passive coverage",
-    "six or more players per group; two defenders and the others retain. Exchange the defending couple between batches. One defender accompanies the carrier and the other closes without stealing.",
-    "coordinated defenders; intensity according to batch."
+    "Six or more players per group; two defenders and the others retain. Exchange the defending pair between sets. One defender accompanies the carrier and the other closes without stealing.",
+    "Coordinated defenders; intensity according to set."
   ],
   "cp-b38-011": [
     "Rondo of pressure and coverage",
-    "six or more players per group; two defenders and the others retain. Exchange the defending couple between batches. A defender presses and the partner covers inner pass; Brief rotation.",
-    "coordinated defenders; intensity according to batch."
+    "Six or more players per group; two defenders and the others retain. Exchange the defending pair between sets. A defender presses and the partner covers inner pass; Brief rotation.",
+    "Coordinated defenders; intensity according to set."
   ],
   "cp-b38-012": [
     "Rondo output after recovery",
-    "six or more players per group; two defenders and the others retain. Exchange the defending couple between batches. After robbery, defenders connect with each other before exchanging roles.",
-    "coordinated defenders; intensity according to batch."
+    "Six or more players per group; two defenders and the others retain. Exchange the defending pair between sets. After winning possession, defenders connect with each other before exchanging roles.",
+    "Coordinated defenders; intensity according to set."
   ],
   "cp-b38-013": [
     "Possession with reception in background",
     "Two teams and wildcard if odd. Two stripes of bottom without goals. Point when receiving a pass in the background zone, with an accompaniment opposition.",
-    "look before progressing; No abrupt contact."
+    "Look before progressing; No abrupt contact."
   ],
   "cp-b38-014": [
     "Possession with return from bottom",
     "Two teams and wildcard if odd. Two stripes of bottom without goals. After receiving the bottom, return to the external support to score.",
-    "look before progressing; No abrupt contact."
+    "Look before progressing; No abrupt contact."
   ],
   "cp-b38-015": [
     "Alternate Fund Possession",
     "Two teams and wildcard if odd. Two stripes of bottom without goals. With active opposition, score in background different from the last visited.",
-    "look before progressing; No abrupt contact."
+    "Look before progressing; No abrupt contact."
   ],
   "cp-b38-016": [
-    "Possession of depth after robbery",
+    "Possession of depth after winning possession",
     "Two teams and wildcard if odd. Two stripes of bottom without goals. When recovering, look for reception in free background if there is a line; If not keep.",
-    "look before progressing; No abrupt contact."
+    "Look before progressing; No abrupt contact."
   ],
   "cp-b38-017": [
     "Possession with band support",
-    "two teams and wildcard if odd; Delimited bands. Low, just accompany. point when a band player receives and connects to Interior.",
+    "Two teams and wildcard if odd; Delimited bands. Low, just accompany. Point when a band player receives and connects to Interior.",
     "Open amplitude without leaving supports away."
   ],
   "cp-b38-018": [
     "Assisted side change possession",
-    "two teams and wildcard if odd; Delimited bands. Low, just accompany. Connect both bands using a central support, without intense opposition.",
+    "Two teams and wildcard if odd; Delimited bands. Low, just accompany. Connect both bands using a central support, without intense opposition.",
     "Open amplitude without leaving supports away."
   ],
   "cp-b38-019": [
     "Possession of band under pressure",
-    "two teams and wildcard if odd; Delimited bands. Low, just accompany. defender can enter the band; Team in Possession Offers back exit.",
+    "Two teams and wildcard if odd; Delimited bands. Low, just accompany. Defender can enter the band; Team in Possession Offers back exit.",
     "Open amplitude without leaving supports away."
   ],
   "cp-b38-020": [
     "Possession with weak side",
-    "two teams and wildcard if odd; Delimited bands. Low, just accompany. Attract rivals to a gang and switch the opposite when you are free.",
+    "Two teams and wildcard if odd; Delimited bands. Low, just accompany. Attract rivals to a gang and switch the opposite when you are free.",
     "Open amplitude without leaving supports away."
   ],
   "cp-b38-021": [
     "Possession with central liaison lane",
-    "Divide into three longitudinal stripes. two teams; Wild if odd. Score when connecting one side with the other using central support; passive opposition.",
+    "Divide into three longitudinal stripes. Two teams; Wild if odd. Score when connecting one side with the other using central support; passive opposition.",
     "Stagger heights and avoid accumulating."
   ],
   "cp-b38-022": [
     "Possession with circulation outside",
-    "Divide into three longitudinal stripes. two teams; Wild if odd. If central lane is closed, keep on the sides and try again.",
+    "Divide into three longitudinal stripes. Two teams; Wild if odd. If central lane is closed, keep on the sides and try again.",
     "Stagger heights and avoid accumulating."
   ],
   "cp-b38-023": [
     "Possession with three-lane occupation",
-    "Divide into three longitudinal stripes. two teams; Wild if odd. point after receiving in three different lanes with active opposition.",
+    "Divide into three longitudinal stripes. Two teams; Wild if odd. Point after receiving in three different lanes with active opposition.",
     "Stagger heights and avoid accumulating."
   ],
   "cp-b38-024": [
     "Possession with lane break",
-    "Divide into three longitudinal stripes. two teams; Wild if odd. After attracting in a lane, one player stands out to another to receive.",
+    "Divide into three longitudinal stripes. Two teams; Wild if odd. After attracting in a lane, one player stands out to another to receive.",
     "Stagger heights and avoid accumulating."
   ],
   "cp-b38-025": [
     "Possession with security supports",
-    "two small teams and two external neutral supports; If there is one left over, third support. Switch neutrals between batches. Use outside support if there is no inner pass; Accompaniment opposition.",
+    "Two small teams and two external neutral supports; If there is one left over, third support. Switch neutrals between sets. Use outside support if there is no inner pass; Accompaniment opposition.",
     "Neutrals play with possessor."
   ],
   "cp-b38-026": [
     "Possession with fund support and return",
-    "two small teams and two external neutral supports; If there is one left over, third support. Switch neutrals between batches. point when connecting with external neutral and receiving your return.",
+    "Two small teams and two external neutral supports; If there is one left over, third support. Switch neutrals between sets. Point when connecting with external neutral and receiving your return.",
     "Neutrals play with possessor."
   ],
   "cp-b38-027": [
     "Possession of neutral to neutral",
-    "two small teams and two external neutral supports; If there is one left over, third support. Switch neutrals between batches. With active opposition, connect both neutrals in the same possession.",
+    "Two small teams and two external neutral supports; If there is one left over, third support. Switch neutrals between sets. With active opposition, connect both neutrals in the same possession.",
     "Neutrals play with possessor."
   ],
   "cp-b38-028": [
     "Possession with neutral changing side",
-    "two small teams and two external neutral supports; If there is one left over, third support. Switch neutrals between batches. After passing to Neutral, he can play the other side; Reorganize supports.",
+    "Two small teams and two external neutral supports; If there is one left over, third support. Switch neutrals between sets. After passing to Neutral, he can play the other side; Reorganize supports.",
     "Neutrals play with possessor."
   ],
   "cp-b38-029": [
@@ -677,47 +677,47 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b38-033": [
     "Possession with free half change",
-    "two adjoining halves; Two teams, flexible cast. Each team can move between halves. circulate to the other half when there is a free partner; defenders accompany.",
+    "Two adjoining halves; Two teams, flexible cast. Each team can move between halves. Circulate to the other half when there is a free partner; defenders accompany.",
     "Keep supports in the far half."
   ],
   "cp-b38-034": [
     "Possession with support that is advanced",
-    "two adjoining halves; Two teams, flexible cast. Each team can move between halves. A support occupies a distant half before receiving; Back to balance.",
+    "Two adjoining halves; Two teams, flexible cast. Each team can move between halves. A support occupies a distant half before receiving; Back to balance.",
     "Keep supports in the far half."
   ],
   "cp-b38-035": [
     "Possession with pressure of one half",
-    "two adjoining halves; Two teams, flexible cast. Each team can move between halves. Defenders try to lock in the ball zone; holders looking for a way out.",
+    "Two adjoining halves; Two teams, flexible cast. Each team can move between halves. Defenders try to lock in the ball zone; holders looking for a way out.",
     "Keep supports in the far half."
   ],
   "cp-b38-036": [
     "Possession with reception and continuity",
-    "two adjoining halves; Two teams, flexible cast. Each team can move between halves. Point by changing half and completing two passes without losing.",
+    "Two adjoining halves; Two teams, flexible cast. Each team can move between halves. Point by changing half and completing two passes without losing.",
     "Keep supports in the far half."
   ],
   "cp-b38-037": [
     "Possession with optional distant pass",
-    "Two teams and wildcard if odd. reserve ball on each side. If there is a long line, connect to the far support; If not, insure short.",
+    "Two teams and wildcard if odd. Reserve ball on each side. If there is a long line, connect to the far support; If not, insure short.",
     "Orient yourself to free space."
   ],
   "cp-b38-038": [
     "Possession with support back after change",
-    "Two teams and wildcard if odd. reserve ball on each side. After changing orientation, occupy a security support.",
+    "Two teams and wildcard if odd. Reserve ball on each side. After changing orientation, occupy a security support.",
     "Orient yourself to free space."
   ],
   "cp-b38-039": [
     "Possession with pressure after change",
-    "Two teams and wildcard if odd. reserve ball on each side. nearest defender presses after change; Team with the ball offers two lines.",
+    "Two teams and wildcard if odd. Reserve ball on each side. Nearest defender presses after change; Team with the ball offers two lines.",
     "Orient yourself to free space."
   ],
   "cp-b38-040": [
     "Possession with break pass",
-    "Two teams and wildcard if odd. reserve ball on each side. Score if a pass passes a defensive line and holds control.",
+    "Two teams and wildcard if odd. Reserve ball on each side. Score if a pass passes a defensive line and holds control.",
     "Orient yourself to free space."
   ],
   "cp-b38-041": [
     "Possession from corner to corner",
-    "Four marked corners, two teams and wildcard if odd. point when receiving in two different corners, with opposition of accompaniment.",
+    "Four marked corners, two teams and wildcard if odd. Point when receiving in two different corners, with opposition of accompaniment.",
     "Do not camp in a corner."
   ],
   "cp-b38-042": [
@@ -727,7 +727,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b38-043": [
     "Free corner possession",
-    "Four marked corners, two teams and wildcard if odd. defenders can close corners; Choose the one that is available.",
+    "Four marked corners, two teams and wildcard if odd. Defenders can close corners; Choose the one that is available.",
     "Do not camp in a corner."
   ],
   "cp-b38-044": [
@@ -737,148 +737,148 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b38-045": [
     "Rondo with control and pause",
-    "outside holders and a defender; rotate frequently. control and scan before passing; defender accompanies",
+    "Outside holders and a defender; rotate frequently. Control and scan before passing; defender accompanies",
     "Do not limit touches if low quality."
   ],
   "cp-b38-046": [
     "Rondo with optional one-touch return",
-    "outside holders and a defender; rotate frequently. Return first only if the pass arrives comfortable.",
+    "Outside holders and a defender; rotate frequently. Return first only if the pass arrives comfortable.",
     "Do not limit touches if low quality."
   ],
   "cp-b38-047": [
     "Rondo PASS BREAKING",
-    "outside holders and a defender; rotate frequently. active defender; Find a pass that changes sides without risking.",
+    "Outside holders and a defender; rotate frequently. Active defender; Find a pass that changes sides without risking.",
     "Do not limit touches if low quality."
   ],
   "cp-b38-048": [
     "Rondo of four passes and output",
-    "outside holders and a defender; rotate frequently. After four passes, maintain possession by changing orientation; active defender.",
+    "Outside holders and a defender; rotate frequently. After four passes, maintain possession by changing orientation; active defender.",
     "Do not limit touches if low quality."
   ],
   "cp-b38-049": [
     "Rondo with mobile interior",
-    "Possessors around and inner support, a defender. Rotate all papers. interior moves to receive without intense opposition.",
+    "Possessors around and inner support, a defender. Rotate all roles. Interior moves to receive without intense opposition.",
     "The inner support does not remain immobile."
   ],
   "cp-b38-050": [
     "Rondo with security interior",
-    "Possessors around and inner support, a defender. Rotate all papers. Inside returns to the pin if you don't see another line.",
+    "Possessors around and inner support, a defender. Rotate all roles. Inside returns to the passer if you don't see another line.",
     "The inner support does not remain immobile."
   ],
   "cp-b38-051": [
     "Rondo with interior input after pass",
-    "Possessors around and inner support, a defender. Rotate all papers. who passes can occupy interior; the previous one leaves; active defender.",
+    "Possessors around and inner support, a defender. Rotate all roles. Who passes can occupy interior; the previous one leaves; active defender.",
     "The inner support does not remain immobile."
   ],
   "cp-b38-052": [
     "Rondo with internal reception and change",
-    "Possessors around and inner support, a defender. Rotate all papers. Interior attracts defender and unloads to the opposite side.",
+    "Possessors around and inner support, a defender. Rotate all roles. Interior attracts defender and unloads to the opposite side.",
     "The inner support does not remain immobile."
   ],
   "cp-b38-053": [
     "Possession of support behind the ball",
-    "three transverse stripes; Two teams and wildcard if odd. keep a partner behind the possessor; passive opposition.",
+    "Three transverse stripes; Two teams and wildcard if odd. Keep a partner behind the possessor; passive opposition.",
     "Do not force progression if there is risk."
   ],
   "cp-b38-054": [
     "Possession of reception between stripes",
-    "three transverse stripes; Two teams and wildcard if odd. Search staggered and free receiver between two marked lines.",
+    "Three transverse stripes; Two teams and wildcard if odd. Search staggered and free receiver between two marked lines.",
     "Do not force progression if there is risk."
   ],
   "cp-b38-055": [
     "Possession with pressure from the front",
-    "three transverse stripes; Two teams and wildcard if odd. Defenders close forward pass; Find side or back support.",
+    "Three transverse stripes; Two teams and wildcard if odd. Defenders close forward pass; Find side or back support.",
     "Do not force progression if there is risk."
   ],
   "cp-b38-056": [
     "Possession with pause after recovery",
-    "three transverse stripes; Two teams and wildcard if odd. After theft, complete a safe pass before attempting to progress.",
+    "Three transverse stripes; Two teams and wildcard if odd. After winning possession, complete a safe pass before attempting to progress.",
     "Do not force progression if there is risk."
   ],
   "cp-b38-057": [
     "Possession with point for support behind",
-    "two teams, background stripes; Replacement balls out. point to reach thoroughly and keep by passing backwards.",
+    "Two teams, background stripes; Replacement balls out. Point to reach thoroughly and keep by passing backwards.",
     "Do not pursue without coordination."
   ],
   "cp-b38-058": [
     "Possession with change from meaning to signal",
-    "two teams, background stripes; Replacement balls out. coach indicates priority fund; decide without maximum race.",
+    "Two teams, background stripes; Replacement balls out. Coach indicates priority fund; decide without maximum race.",
     "Do not pursue without coordination."
   ],
   "cp-b38-059": [
     "Possession with zone transition",
-    "two teams, background stripes; Replacement balls out. After loss, new equipment is looking for a contrary fund.",
+    "Two teams, background stripes; Replacement balls out. After loss, new equipment is looking for a contrary fund.",
     "Do not pursue without coordination."
   ],
   "cp-b38-060": [
     "Possession with background defense",
-    "two teams, background stripes; Replacement balls out. Defenders protect the bottom without getting all in the strip; attack free space.",
+    "Two teams, background stripes; Replacement balls out. Defenders protect the bottom without getting all in the strip; attack free space.",
     "Do not pursue without coordination."
   ],
   "cp-b38-061": [
     "Possession with neutral back support",
-    "two teams and two neutral supports on opposite sides; rotate them. Neutral returns from face and relocates, with passive opposition.",
+    "Two teams and two neutral supports on opposite sides; rotate them. Neutral returns from face and relocates, with passive opposition.",
     "Find support at different heights."
   ],
   "cp-b38-062": [
     "Possession with side neutral support",
-    "two teams and two neutral supports on opposite sides; rotate them. Neutral moves along its side to offer an angle.",
+    "Two teams and two neutral supports on opposite sides; rotate them. Neutral moves along its side to offer an angle.",
     "Find support at different heights."
   ],
   "cp-b38-063": [
     "Possession with neutral and third man",
-    "two teams and two neutral supports on opposite sides; rotate them. With active opposition, combine with neutral and receive with third player.",
+    "Two teams and two neutral supports on opposite sides; rotate them. With active opposition, combine with neutral and receive with third player.",
     "Find support at different heights."
   ],
   "cp-b38-064": [
     "Possession with neutral under surveillance",
-    "two teams and two neutral supports on opposite sides; rotate them. rival can intercept line to neutral; Use inner support if closed.",
+    "Two teams and two neutral supports on opposite sides; rotate them. Rival can intercept line to neutral; Use inner support if closed.",
     "Find support at different heights."
   ],
   "cp-b38-065": [
-    "Diana after control with foot away",
-    "Pin, finisher and pickup. a door of cones in the background; Rotate every attempt. Receive diagonal pass with foot away and knock on the door.",
-    "Controlled satin hit; free lane."
+    "Target shooting after a far-foot first touch",
+    "Passer, finisher and pickup. A cone gate in the background; Rotate every attempt. Receive diagonal pass with foot away and knock on the gate.",
+    "Keep the strike low and controlled; keep the lane clear."
   ],
   "cp-b38-066": [
-    "Diana after inward control",
-    "Pin, finisher and pickup. a door of cones in the background; Rotate every attempt. Orient first touch to the center of the lane before hitting.",
-    "Controlled satin hit; free lane."
+    "Target after inward control",
+    "Passer, finisher and pickup. A cone gate in the background; Rotate every attempt. Orient first touch to the center of the lane before hitting.",
+    "Keep the strike low and controlled; keep the lane clear."
   ],
   "cp-b38-067": [
-    "Diana de Primera if it is comfortable",
-    "Pin, finisher and pickup. a door of cones in the background; Rotate every attempt. Hit first only when the service arrives clean; If not, control.",
-    "Controlled satin hit; free lane."
+    "First-time target shooting when comfortable",
+    "Passer, finisher and pickup. A cone gate in the background; Rotate every attempt. Hit first only when the service arrives clean; If not, control.",
+    "Keep the strike low and controlled; keep the lane clear."
   ],
   "cp-b38-068": [
-    "Diana chosen before the pass",
-    "Two doors of cones, support and finisher. One active ball per lane. Finisher indicates free door before service.",
-    "look before hitting."
+    "Target chosen before the pass",
+    "Two cone gates, support and finisher. One active ball per lane. Finisher indicates free gate before service.",
+    "Look before hitting."
   ],
   "cp-b38-069": [
-    "Diana chosen during the control",
-    "Two doors of cones, support and finisher. One active ball per lane. coach points the door when the ball arrives; Orient and hit.",
-    "look before hitting."
+    "Target chosen during the control",
+    "Two cone gates, support and finisher. One active ball per lane. Coach points the gate when the ball arrives; Orient and hit.",
+    "Look before hitting."
   ],
   "cp-b38-070": [
-    "Diana contrary after signal",
-    "Two doors of cones, support and finisher. One active ball per lane. Trainer points one door and the finisher uses the other without rushing.",
-    "look before hitting."
+    "Opposite target on the signal",
+    "Two cone gates, support and finisher. One active ball per lane. Trainer points one gate and the finisher uses the other without rushing.",
+    "Look before hitting."
   ],
   "cp-b38-071": [
     "Attack after front pass",
-    "central support and finisher, prepared doorman; Rotate every attempt. Receive from front to goal and finish satin.",
-    "precision before power."
+    "Central support and finisher, prepared goalkeeper; Rotate every attempt. Receive from front to goal and finish along the ground.",
+    "Precision before power."
   ],
   "cp-b38-072": [
     "Shot after side control",
-    "central support and finisher, prepared doorman; Rotate every attempt. Control to the side before the shot.",
-    "precision before power."
+    "Central support and finisher, prepared goalkeeper; Rotate every attempt. Control to the side before the shot.",
+    "Precision before power."
   ],
   "cp-b38-073": [
-    "Least profile shot",
-    "central support and finisher, prepared doorman; Rotate every attempt. Orient towards less common foot if the ball allows it.",
-    "precision before power."
+    "Weaker-foot finishing",
+    "Set up a central support player, a finisher and a goalkeeper ready in goal. Rotate after each attempt. Set the ball towards the weaker foot if the delivery allows.",
+    "Accuracy before power."
   ],
   "cp-b38-074": [
     "Attack after a low side pass",
@@ -887,7 +887,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b38-075": [
     "Attack after delayed side pass",
-    "Band support, finisher arrives from inner lane; a single active shot. receiver adjusts career to receive behind his career.",
+    "Band support, finisher arrives from inner lane; a single active shot. Receiver adjusts career to receive behind his career.",
     "Get coordinated to the pass."
   ],
   "cp-b38-076": [
@@ -911,7 +911,7 @@ window.CP_EN_LIBRARY = {
     "Do not invade goalkeeper's area."
   ],
   "cp-b38-080": [
-    "wall with arrival on the right",
+    "Wall with arrival on the right",
     "Attacker combines with side support and reaches the shot; Rotate. Combine and attack space to the right of the support.",
     "Return to space, not to the standing foot."
   ],
@@ -922,233 +922,233 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b38-082": [
     "Wall with pre-shoot control",
-    "Attacker combines with side support and reaches the shot; Rotate. After return, check if necessary and choose auction zone.",
+    "Attacker combines with side support and reaches the shot; Rotate. After return, check if necessary and choose finish zone.",
     "Return to space, not to the standing foot."
   ],
   "cp-b38-083": [
-    "Precision completion with interior",
-    "side support, finisher and two targets; Pick up after signal. Look for door with foot inside.",
+    "Precision finishing with interior",
+    "Side support, finisher and two targets; Pick up after signal. Look for gate with foot inside.",
     "Hit low and with free space."
   ],
   "cp-b38-084": [
     "Precision finish with instep",
-    "side support, finisher and two targets; Pick up after signal. Use a moderate power upper and direct to the hole.",
+    "Side support, finisher and two targets; Pick up after signal. Use a moderate power upper and direct to the hole.",
     "Hit low and with free space."
   ],
   "cp-b38-085": [
     "Finishing alternating surfaces",
-    "side support, finisher and two targets; Pick up after signal. Choose inside or instep according to position of the ball.",
+    "Side support, finisher and two targets; Pick up after signal. Choose inside or instep according to position of the ball.",
     "Hit low and with free space."
   ],
   "cp-b38-086": [
     "Finished duel against Sombra",
-    "attacker, defender and support; two doors. 6–8 s action and rotation. Defender accompanies and attacker chooses door.",
+    "Attacker, defender and support; two gates. 6–8 s action and rotation. Defender accompanies and attacker chooses gate.",
     "No sliding input."
   ],
   "cp-b38-087": [
-    "Completion duel with front closure",
-    "attacker, defender and support; two doors. 6–8 s action and rotation. Active defender closes center; Attacker creates hit angle.",
+    "Finishing duel with front closure",
+    "Attacker, defender and support; two gates. 6–8 s action and rotation. Active defender closes center; Attacker creates hit angle.",
     "No sliding input."
   ],
   "cp-b38-088": [
-    "Completion duel with side closure",
-    "attacker, defender and support; two doors. 6–8 s action and rotation. defender part aside; Attacker decides shot or change of direction.",
+    "Finishing duel with side closure",
+    "Attacker, defender and support; two gates. 6–8 s action and rotation. Defender part aside; Attacker decides shot or change of direction.",
     "No sliding input."
   ],
   "cp-b38-089": [
     "Accompaniment defender shot",
-    "supporter and defender with support; doorman ready; one action at a time. defender accompanies remotely; Attacker creates angle.",
+    "Supporter and defender with support; goalkeeper ready; one action at a time. Defender accompanies remotely; Attacker creates angle.",
     "No dangerous contact, recover."
   ],
   "cp-b38-090": [
     "Pressure shot from behind",
-    "supporter and defender with support; doorman ready; one action at a time. defender leaves two meters behind; action up to 8 s.",
+    "Supporter and defender with support; goalkeeper ready; one action at a time. Defender leaves two meters behind; action up to 8 s.",
     "No dangerous contact, recover."
   ],
   "cp-b38-091": [
     "Diagonal pressure shot",
-    "supporter and defender with support; doorman ready; one action at a time. defender part diagonal and closes line; Choose shot or protect.",
+    "Supporter and defender with support; goalkeeper ready; one action at a time. Defender part diagonal and closes line; Choose shot or protect.",
     "No dangerous contact, recover."
   ],
   "cp-b38-092": [
     "Two attackers with passive opposition",
-    "Two attackers in front of a defender, with goalkeeper; Rotate papers and rest. defender accompanies; Carrier decides pass or end.",
-    "decide pass or shot."
+    "Two attackers in front of a defender, with goalkeeper; Rotate roles and rest. Defender accompanies; Carrier decides pass or end.",
+    "Decide pass or shot."
   ],
   "cp-b38-093": [
-    "two against one with front defender",
-    "Two attackers in front of a defender, with goalkeeper; Rotate papers and rest. active defender; Finish only when there is free line.",
-    "decide pass or shot."
+    "Two against one with front defender",
+    "Two attackers in front of a defender, with goalkeeper; Rotate roles and rest. Active defender; Finish only when there is free line.",
+    "Decide pass or shot."
   ],
   "cp-b38-094": [
-    "two against one with side defender",
-    "Two attackers in front of a defender, with goalkeeper; Rotate papers and rest. defender part aside; Second attacker offers a safe pass.",
-    "decide pass or shot."
+    "Two against one with side defender",
+    "Two attackers in front of a defender, with goalkeeper; Rotate roles and rest. Defender part aside; Second attacker offers a safe pass.",
+    "Decide pass or shot."
   ],
   "cp-b38-095": [
-    "set pieces auction and pickup",
-    "Prepared doorman; A supporter and support partner wait outside the shooting lane. After shooting, waiting signal and picking up the ball; Do not attack reject.",
+    "Set-piece finishing and ball retrieval",
+    "Prepared goalkeeper; A supporter and support partner wait outside the shooting lane. After shooting, waiting signal and picking up the ball; Do not attack reject.",
     "Never chase the ball towards goalkeeper."
   ],
   "cp-b38-096": [
     "Second ball served by coach",
-    "Prepared doorman; A supporter and support partner wait outside the shooting lane. After finishing the first shot, coach serves the second player to the second.",
+    "Prepared goalkeeper; A supporter and support partner wait outside the shooting lane. After finishing the first shot, coach serves the second player to the second.",
     "Never chase the ball towards goalkeeper."
   ],
   "cp-b38-097": [
-    "Auction and second controlled action",
-    "Prepared doorman; A supporter and support partner wait outside the shooting lane. Only with free ball and prepared goalkeeper, coach serves a second ball to another finisher; toggle and retrieve.",
+    "Finishing and a controlled second action",
+    "Prepared goalkeeper; A supporter and support partner wait outside the shooting lane. Only with free ball and prepared goalkeeper, coach serves a second ball to another finisher; toggle and retrieve.",
     "Never chase the ball towards goalkeeper."
   ],
   "cp-b38-098": [
     "Third man and front end",
-    "three attackers, goalkeeper; One serves, another supports and third ends. A connects with B and B to the third party that arrives.",
+    "Three attackers, goalkeeper; One serves, another supports and third ends. A connects with B and B to the third party that arrives.",
     "No simultaneous shots."
   ],
   "cp-b38-099": [
     "Third man with side pass",
-    "three attackers, goalkeeper; One serves, another supports and third ends. Side support returns the corridor from the opposite side.",
+    "Three attackers, goalkeeper; One serves, another supports and third ends. Side support returns the corridor from the opposite side.",
     "No simultaneous shots."
   ],
   "cp-b38-100": [
     "Third man with pause option",
-    "three attackers, goalkeeper; One serves, another supports and third ends. If the third party does not arrive, insure return and restart.",
+    "Three attackers, goalkeeper; One serves, another supports and third ends. If the third party does not arrive, insure return and restart.",
     "No simultaneous shots."
   ],
   "cp-b38-101": [
     "Cross reception and shooting with interior",
-    "pin to the opposite side, receiver and pickup; Cone door. Orient sideways and hit with interior.",
+    "Passer to the opposite side, receiver and pickup; cone gate. Orient sideways and hit with interior.",
     "Control before power."
   ],
   "cp-b38-102": [
     "Cross reception and gaze pause",
-    "pin to the opposite side, receiver and pickup; Cone door. Control, look and finish.",
+    "Passer to the opposite side, receiver and pickup; cone gate. Control, look and finish.",
     "Control before power."
   ],
   "cp-b38-103": [
     "Cross reception with security support",
-    "pin to the opposite side, receiver and pickup; Cone door. If Control goes away, return to support before restarting.",
+    "Passer to the opposite side, receiver and pickup; cone gate. If Control goes away, return to support before restarting.",
     "Control before power."
   ],
   "cp-b38-104": [
     "Shot to the free side observed",
-    "pin serves to finisher, active doorman; Rotate with pause. Before receiving, observe the doorman's position and choose side.",
-    "one shot at a time."
+    "Passer serves to finisher, active goalkeeper; Rotate with pause. Before receiving, observe the goalkeeper's position and choose side.",
+    "One shot at a time."
   ],
   "cp-b38-105": [
-    "Medium distance satin shot",
-    "pin serves to finisher, active doorman; Rotate with pause. I hit from comfortable distance, avoiding excessive strength.",
-    "one shot at a time."
+    "Low shot from medium range",
+    "Passer serves to finisher, active goalkeeper; Rotate with pause. I hit from comfortable distance, avoiding excessive strength.",
+    "One shot at a time."
   ],
   "cp-b38-106": [
     "Trip after driving of three touches",
-    "pin serves to finisher, active doorman; Rotate with pause. Advance with three controlled touches and finish off when you reach the mark.",
-    "one shot at a time."
+    "Passer serves to finisher, active goalkeeper; Rotate with pause. Advance with three controlled touches and finish off when you reach the mark.",
+    "One shot at a time."
   ],
   "cp-b38-107": [
-    "SATIN CENTER TO THE FIRST SPACE",
-    "a low or low-height center per shift; Prepared finisher and doorman. Attacker arrives in the nearby space without crossing goalkeeper.",
-    "No pitches or dangerous high balls."
+    "Low cross into the near area",
+    "A low or low-height center per shift; Prepared finisher and goalkeeper. Attacker arrives in the nearby space without crossing goalkeeper.",
+    "No heading or dangerous high balls."
   ],
   "cp-b38-108": [
-    "SATIN CENTER TO FAR AREA",
-    "a low or low-height center per shift; Prepared finisher and doorman. Attacker reaches the opposite side and controls if necessary.",
-    "No pitches or dangerous high balls."
+    "Low cross into the far area",
+    "A low or low-height center per shift; Prepared finisher and goalkeeper. Attacker reaches the opposite side and controls if necessary.",
+    "No heading or dangerous high balls."
   ],
   "cp-b38-109": [
     "Low center with reception",
-    "a low or low-height center per shift; Prepared finisher and doorman. Smooth service at low height, check before finishing.",
-    "No pitches or dangerous high balls."
+    "A low or low-height center per shift; Prepared finisher and goalkeeper. Smooth service at low height, check before finishing.",
+    "No heading or dangerous high balls."
   ],
   "cp-b38-110": [
     "Driving and short back pass",
-    "Driving by band, return back and an active auction. Pin leads to mark and returns to close support.",
+    "Driving by band, return back and an active finish. Passer leads to mark and returns to close support.",
     "Do not speed towards goalkeeper."
   ],
   "cp-b38-111": [
     "Driving and far back pass",
-    "Driving by band, return back and an active auction. Pin looks and connects further front support.",
+    "Driving by band, return back and an active finish. Passer looks and connects further front support.",
     "Do not speed towards goalkeeper."
   ],
   "cp-b38-112": [
     "Pass back after hint of center",
-    "Driving by band, return back and an active auction. Throwing drop shipping and returning free partner.",
+    "Driving by band, return back and an active finish. Throwing drop shipping and returning free partner.",
     "Do not speed towards goalkeeper."
   ],
   "cp-b38-113": [
     "Defender shot side by side",
-    "an attacker, defender and passer; Brief actions with goalkeeper prepared. Defender indicates free exit and attacker orients control.",
-    "close without crashing."
+    "An attacker, defender and passer; Brief actions with goalkeeper prepared. Defender indicates free exit and attacker orients control.",
+    "Close without crashing."
   ],
   "cp-b38-114": [
     "Defender blocking line",
-    "an attacker, defender and passer; Brief actions with goalkeeper prepared. Active defender blocks one side; Attacker creates another angle.",
-    "close without crashing."
+    "An attacker, defender and passer; Brief actions with goalkeeper prepared. Active defender blocks one side; Attacker creates another angle.",
+    "Close without crashing."
   ],
   "cp-b38-115": [
-    "Attraction after short change of orientation",
-    "an attacker, defender and passer; Brief actions with goalkeeper prepared. Active defender allows turning decision; maximum 8 s.",
-    "close without crashing."
+    "Attraction after short switch of play",
+    "An attacker, defender and passer; Brief actions with goalkeeper prepared. Active defender allows turning decision; maximum 8 s.",
+    "Close without crashing."
   ],
   "cp-b38-116": [
     "Finishing the stopped ball",
-    "Two targets, support and receiver. one action per turn. Place the ball after pass and hit with precision.",
-    "No one behind the door."
+    "Two targets, support and receiver. One action per turn. Place the ball after pass and hit with precision.",
+    "No one behind the gate."
   ],
   "cp-b38-117": [
     "Finishing the ball in motion",
-    "Two targets, support and receiver. one action per turn. Hit after short driving without stopping the ball completely.",
-    "No one behind the door."
+    "Two targets, support and receiver. One action per turn. Hit after short driving without stopping the ball completely.",
+    "No one behind the gate."
   ],
   "cp-b38-118": [
-    "Completion with control and return",
-    "Two targets, support and receiver. one action per turn. If there is no firing profile, return the support and repeat reception.",
-    "No one behind the door."
+    "Finishing with control and return",
+    "Two targets, support and receiver. One action per turn. If there is no firing profile, return the support and repeat reception.",
+    "No one behind the gate."
   ],
   "cp-b38-119": [
     "DOS attack with security pass",
-    "two attackers and defender, a goalkeeper; shift departure. defender accompanies; If there is no shot, connect partner.",
+    "Two attackers and defender, a goalkeeper; shift departure. Defender accompanies; If there is no shot, connect partner.",
     "Do not repeat without recovery."
   ],
   "cp-b38-120": [
     "DOS attack with external uncheck",
-    "two attackers and defender, a goalkeeper; shift departure. active defender; Second attacker offers outside support.",
+    "Two attackers and defender, a goalkeeper; shift departure. Active defender; Second attacker offers outside support.",
     "Do not repeat without recovery."
   ],
   "cp-b38-121": [
     "DOS attack with internal uncheck",
-    "two attackers and defender, a goalkeeper; shift departure. active defender; Second attacker looks for inner line without crossing.",
+    "Two attackers and defender, a goalkeeper; shift departure. Active defender; Second attacker looks for inner line without crossing.",
     "Do not repeat without recovery."
   ],
   "cp-b38-122": [
     "RETURN AND FINISHING WITH NEXT FOOT",
-    "support, pin and finisher; Prepared doorman. Receive return to next foot and finish.",
+    "Support, passer and finisher; Prepared goalkeeper. Receive return to next foot and finish.",
     "Control return and shooting."
   ],
   "cp-b38-123": [
     "Return and change of profile",
-    "support, pin and finisher; Prepared doorman. Control to guide the other foot before the shot.",
+    "Support, passer and finisher; Prepared goalkeeper. Control to guide the other foot before the shot.",
     "Control return and shooting."
   ],
   "cp-b38-124": [
     "Return with support on the move",
-    "support, pin and finisher; Prepared doorman. Support moves laterally and adjusts return to the corridor.",
+    "Support, passer and finisher; Prepared goalkeeper. Support moves laterally and adjusts return to the corridor.",
     "Control return and shooting."
   ],
   "cp-b38-125": [
-    "Diana after reception from behind",
-    "a target of cones, pin and receiver; Rotate every attempt. pin serves from behind; Receive in profile and hit.",
-    "I hit satin and clear rail."
+    "Target shooting after a pass from behind",
+    "Set up a cone target, a passer and a receiver. Rotate after each attempt. The passer serves from behind; receive side-on and strike the ball.",
+    "Keep the shot low and the lane clear."
   ],
   "cp-b38-126": [
-    "Diana after reception from the front",
-    "a target of cones, pin and receiver; Rotate every attempt. pin stands face; Receiver controls and rotates comfortably.",
-    "I hit satin and clear rail."
+    "Target shooting after a pass from the front",
+    "A target of cones, passer and receiver; Rotate every attempt. Passer stands face; Receiver controls and rotates comfortably.",
+    "Keep the shot low and the lane clear."
   ],
   "cp-b38-127": [
-    "Diana after security pass",
-    "a target of cones, pin and receiver; Rotate every attempt. Return first pass and receive the second with the best profile.",
-    "I hit satin and clear rail."
+    "Target shooting after a safe pass",
+    "A target of cones, passer and receiver; Rotate every attempt. Return first pass and receive the second with the best profile.",
+    "Keep the shot low and the lane clear."
   ],
   "cp-b40-001": [
     "Nearest player reaction",
@@ -1162,7 +1162,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-003": [
     "Reaction with blocked output",
-    "Two teams balanced, wild if odd. After loss, change roles immediately. After loss, close supports close for five seconds; If there is no robbery, rearrange.",
+    "Two teams balanced, wild if odd. After loss, change roles immediately. After loss, close supports close for five seconds; If there is no winning possession, rearrange.",
     "Coordinated pressure, no sliding inputs."
   ],
   "cp-b40-004": [
@@ -1171,83 +1171,83 @@ window.CP_EN_LIBRARY = {
     "Coordinated pressure, no sliding inputs."
   ],
   "cp-b40-005": [
-    "Exit by free door after robbery",
-    "two teams; Two doors of cones in each background. After robbery, attack the opposite fund. Accompaniment Opposition: Recover symbolically and drive by free door.",
-    "look before running; Avoid crashing on doors."
+    "Exit by free gate after winning possession",
+    "Two teams; Two cone gates in each background. After winning possession, attack the opposite fund. Accompaniment Opposition: Recover symbolically and drive by free gate.",
+    "Look before running; Avoid crashing on gates."
   ],
   "cp-b40-006": [
-    "robbery and pass on door",
-    "two teams; Two doors of cones in each background. After robbery, attack the opposite fund. After recovering, look for a partner who receives beyond a door.",
-    "look before running; Avoid crashing on doors."
+    "Winning possession and pass on gate",
+    "Two teams; Two cone gates in each background. After winning possession, attack the opposite fund. After recovering, look for a partner who receives beyond a gate.",
+    "Look before running; Avoid crashing on gates."
   ],
   "cp-b40-007": [
-    "Theft and exit driving",
-    "two teams; Two doors of cones in each background. After robbery, attack the opposite fund. The new carrier leads through a door if it is free; If not, keep.",
-    "look before running; Avoid crashing on doors."
+    "Winning possession and exit driving",
+    "Two teams; Two cone gates in each background. After winning possession, attack the opposite fund. The new carrier leads through a gate if it is free; If not, keep.",
+    "Look before running; Avoid crashing on gates."
   ],
   "cp-b40-008": [
-    "Robbery with security support",
-    "two teams; Two doors of cones in each background. After robbery, attack the opposite fund. first pass to close support and then progress to Puerta Libre.",
-    "look before running; Avoid crashing on doors."
+    "Winning possession with security support",
+    "Two teams; Two cone gates in each background. After winning possession, attack the opposite fund. First pass to close support and then progress to Puerta Libre.",
+    "Look before running; Avoid crashing on gates."
   ],
   "cp-b40-009": [
     "Change of zone after recovery",
-    "Two halves, balanced teams. reserve ball at the limit. Simulate theft of the notice and circulate in the free half, without sprint.",
+    "Two halves, balanced teams. Reserve ball at the limit. Simulate winning possession of the notice and circulate in the free half, without sprint.",
     "Keep a way out in the far half."
   ],
   "cp-b40-010": [
     "Retrieve and change orientation",
-    "Two halves, balanced teams. reserve ball at the limit. After real robbery, look for a low half pass if available.",
+    "Two halves, balanced teams. Reserve ball at the limit. After real winning possession, look for a low half pass if available.",
     "Keep a way out in the far half."
   ],
   "cp-b40-011": [
     "Recover and secure two passes",
-    "Two halves, balanced teams. reserve ball at the limit. Complete two safe passes before trying to change half.",
+    "Two halves, balanced teams. Reserve ball at the limit. Complete two safe passes before trying to change half.",
     "Keep a way out in the far half."
   ],
   "cp-b40-012": [
     "Recover under return pressure",
-    "Two halves, balanced teams. reserve ball at the limit. The team that loses presses again; The new owner seeks support behind.",
+    "Two halves, balanced teams. Reserve ball at the limit. The team that loses presses again; The new owner seeks support behind.",
     "Keep a way out in the far half."
   ],
   "cp-b40-013": [
     "Transition through Near Neutral",
-    "two external neutral supports and two teams; Change neutrals every batch. When retrieving to signal, connect with Near Near at a moderate pace.",
+    "Two external neutral supports and two teams; Change neutrals every set. When retrieving to signal, connect with Near Near at a moderate pace.",
     "Use the safe support, do not force pass."
   ],
   "cp-b40-014": [
     "Neutral to partner transition",
-    "two external neutral supports and two teams; Change neutrals every batch. After theft, Neutral returns the free player and continues.",
+    "Two external neutral supports and two teams; Change neutrals every set. After winning possession, Neutral returns the free player and continues.",
     "Use the safe support, do not force pass."
   ],
   "cp-b40-015": [
     "Transition with far neutral",
-    "two external neutral supports and two teams; Change neutrals every batch. Seek neutral support from the opposite side if the line is open.",
+    "Two external neutral supports and two teams; Change neutrals every set. Seek neutral support from the opposite side if the line is open.",
     "Use the safe support, do not force pass."
   ],
   "cp-b40-016": [
     "Transition with closed neutral",
-    "two external neutral supports and two teams; Change neutrals every batch. If defender cap neutral, choose internal support or keep.",
+    "Two external neutral supports and two teams; Change neutrals every set. If defender cap neutral, choose internal support or keep.",
     "Use the safe support, do not force pass."
   ],
   "cp-b40-017": [
     "Transition with security reception",
-    "Two teams and stripes in the background. Change roles after theft. On warning, new team returns a teammate behind the ball before advancing.",
+    "Two teams and stripes in the background. Change roles after winning possession. On warning, new team returns a teammate behind the ball before advancing.",
     "Avoid long runs if the ball is lost."
   ],
   "cp-b40-018": [
     "Transition with uncheck to the bottom",
-    "Two teams and stripes in the background. Change roles after theft. After robbery, a partner attacks background space; Another offers short support.",
+    "Two teams and stripes in the background. Change roles after winning possession. After winning possession, a partner attacks background space; Another offers short support.",
     "Avoid long runs if the ball is lost."
   ],
   "cp-b40-019": [
     "Transition with reception and continuity",
-    "Two teams and stripes in the background. Change roles after theft. point if received in background and returned to another partner.",
+    "Two teams and stripes in the background. Change roles after winning possession. Point if received in background and returned to another partner.",
     "Avoid long runs if the ball is lost."
   ],
   "cp-b40-020": [
     "Transition with fund protection",
-    "Two teams and stripes in the background. Change roles after theft. Losing, defenders occupy the central lane and protect the bottom strip.",
+    "Two teams and stripes in the background. Change roles after winning possession. Losing, defenders occupy the central lane and protect the bottom strip.",
     "Avoid long runs if the ball is lost."
   ],
   "cp-b40-021": [
@@ -1261,7 +1261,7 @@ window.CP_EN_LIBRARY = {
     "Coordinate first defender and coverage."
   ],
   "cp-b40-023": [
-    "Theft and second-line support",
+    "Winning possession and second-line support",
     "Two teams, brief attack and defense actions. Restart from coach. The remote player approaches to offer a safe pass to the recoverer.",
     "Coordinate first defender and coverage."
   ],
@@ -1273,106 +1273,106 @@ window.CP_EN_LIBRARY = {
   "cp-b40-025": [
     "Side transition tested",
     "Two teams, marked bands. Change function when losing. Simulate band loss and occupy internal and external support to the notice.",
-    "Open space after theft and protect interior when losing."
+    "Open space after winning possession and protect interior when losing."
   ],
   "cp-b40-026": [
-    "Band robbery and internal exit",
-    "Two teams, marked bands. Change function when losing. After robbery in the side lane, seek support inside if you are free.",
-    "Open space after theft and protect interior when losing."
+    "Band winning possession and internal exit",
+    "Two teams, marked bands. Change function when losing. After winning possession in the side lane, seek support inside if you are free.",
+    "Open space after winning possession and protect interior when losing."
   ],
   "cp-b40-027": [
-    "Interior robbery and outing by band",
+    "Interior winning possession and outing by band",
     "Two teams, marked bands. Change function when losing. After recovering from the inside, take advantage of available amplitude.",
-    "Open space after theft and protect interior when losing."
+    "Open space after winning possession and protect interior when losing."
   ],
   "cp-b40-028": [
     "Loss in band with closure of the center",
-    "Two teams, marked bands. Change function when losing. first defender orients out; Others close inner pass.",
-    "Open space after theft and protect interior when losing."
+    "Two teams, marked bands. Change function when losing. First defender orients out; Others close inner pass.",
+    "Open space after winning possession and protect interior when losing."
   ],
   "cp-b40-029": [
     "Transition with staggered support",
-    "three transverse stripes. two teams; Each change of possession resets decision. A signal, reorganize supports to three heights without maximum race.",
+    "Three transverse stripes. Two teams; Each change of possession resets decision. A signal, reorganize supports to three heights without maximum race.",
     "Do not force counterattack without line."
   ],
   "cp-b40-030": [
     "Transition with pass that exceeds line",
-    "three transverse stripes. two teams; Each change of possession resets decision. After recovering, progress by pass if there is a free receiver between strips.",
+    "Three transverse stripes. Two teams; Each change of possession resets decision. After recovering, progress by pass if there is a free receiver between strips.",
     "Do not force counterattack without line."
   ],
   "cp-b40-031": [
     "Transition with stripes by stripes",
-    "three transverse stripes. two teams; Each change of possession resets decision. After loss, retrieve your own strip before pressing again.",
+    "Three transverse stripes. Two teams; Each change of possession resets decision. After loss, retrieve your own strip before pressing again.",
     "Do not force counterattack without line."
   ],
   "cp-b40-032": [
-    "transition with a decision to conserve",
-    "three transverse stripes. two teams; Each change of possession resets decision. After theft, assess depth; Score also to ensure if there is no progress.",
+    "Transition with a decision to conserve",
+    "Three transverse stripes. Two teams; Each change of possession resets decision. After winning possession, assess depth; Score also to ensure if there is no progress.",
     "Do not force counterattack without line."
   ],
   "cp-b40-033": [
     "Accompaniment pressure and coverage",
-    "two teams. The defending block adjusts the distances between the first and second defenders. close defender accompanies; Partner covers pass without intense theft.",
+    "Two teams. The defending block adjusts the distances between the first and second defenders. Close defender accompanies; Partner covers pass without intense winning possession.",
     "Don't jump alone."
   ],
   "cp-b40-034": [
     "Two player coordinated pressure",
-    "two teams. The defending block adjusts the distances between the first and second defenders. the first presses the carrier; The second nearest receiver cap.",
+    "Two teams. The defending block adjusts the distances between the first and second defenders. The first presses the carrier; The second nearest receiver cap.",
     "Don't jump alone."
   ],
   "cp-b40-035": [
     "Pressure relief from the first defender",
-    "two teams. The defending block adjusts the distances between the first and second defenders. If the carrier changes sides, the next defender assumes pressure and covers.",
+    "Two teams. The defending block adjusts the distances between the first and second defenders. If the carrier changes sides, the next defender assumes pressure and covers.",
     "Don't jump alone."
   ],
   "cp-b40-036": [
     "Defensive orientation towards the band",
-    "Marked bands, two teams. defenders try to guide outside. Rehearse shadow displacements to the rhythm of the ball.",
+    "Marked bands, two teams. Defenders try to guide outside. Rehearse shadow displacements to the rhythm of the ball.",
     "Close interior before jumping."
   ],
   "cp-b40-037": [
     "Pressure to the band receiver",
-    "Marked bands, two teams. defenders try to guide outside. Jump when side pass arrives; Partner closes return.",
+    "Marked bands, two teams. Defenders try to guide outside. Jump when side pass arrives; Partner closes return.",
     "Close interior before jumping."
   ],
   "cp-b40-038": [
     "Side trap pressure",
-    "Marked bands, two teams. defenders try to guide outside. Block Close interior exit and support the first defender; Do not physically corner.",
+    "Marked bands, two teams. Defenders try to guide outside. Block Close interior exit and support the first defender; Do not physically corner.",
     "Close interior before jumping."
   ],
   "cp-b40-039": [
-    "Lane pressure without theft",
-    "three lanes; Possessing equipment circulates. defenders tilt. Block accompanies and indicates when it would jump.",
+    "Lane pressure without winning possession",
+    "Three lanes; Possessing equipment circulates. Defenders tilt. Block accompanies and indicates when it would jump.",
     "Maintain balance between lines."
   ],
   "cp-b40-040": [
     "Pressure after lane change",
-    "three lanes; Possessing equipment circulates. defenders tilt. Salta Reception Lane Defender; Others shrink nearby lines.",
+    "Three lanes; Possessing equipment circulates. Defenders tilt. Salta Reception Lane Defender; Others shrink nearby lines.",
     "Maintain balance between lines."
   ],
   "cp-b40-041": [
-    "Pressure with central rail lock",
-    "three lanes; Possessing equipment circulates. defenders tilt. Defending team grants an outer pass and protects inner line.",
+    "Pressure with central lane lock",
+    "Three lanes; Possessing equipment circulates. Defenders tilt. Defending team grants an outer pass and protects inner line.",
     "Maintain balance between lines."
   ],
   "cp-b40-042": [
     "Rondo Shadow Defensive",
-    "two defenders and rest possessors; Change partner in each batch. Defender couple covers lines without looking for intense robbery.",
+    "Two defenders and rest possessors; Change partner in each set. Defender pair covers lines without looking for intense winning possession.",
     "Short shifts, close coverage."
   ],
   "cp-b40-043": [
     "Rondo with alternating jump",
-    "two defenders and rest possessors; Change partner in each batch. a defender presses; When changing the ball, teammate takes over.",
+    "Two defenders and rest possessors; Change partner in each set. A defender presses; When changing the ball, teammate takes over.",
     "Short shifts, close coverage."
   ],
   "cp-b40-044": [
     "Rondo with vertical pass closure",
-    "two defenders and rest possessors; Change partner in each batch. Couple coordinates to close pass through the group.",
+    "Two defenders and rest possessors; Change partner in each set. Pair coordinates to close pass through the group.",
     "Short shifts, close coverage."
   ],
   "cp-b40-045": [
     "Pressure to the rehearsal pass",
-    "Two teams in lines, the ball circulates from the rival defender. To pass backwards, advance block walking or jogging without robbery.",
+    "Two teams in lines, the ball circulates from the rival defender. To pass backwards, advance block walking or jogging without winning possession.",
     "Activate pressure by a recognizable signal."
   ],
   "cp-b40-046": [
@@ -1382,32 +1382,32 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-047": [
     "Pressure after receiving your back",
-    "Two teams in lines, the ball circulates from the rival defender. the first shortens contactless distance; colleagues close support.",
+    "Two teams in lines, the ball circulates from the rival defender. The first shortens contactless distance; colleagues close support.",
     "Activate pressure by a recognizable signal."
   ],
   "cp-b40-048": [
     "Pressure with medium block",
-    "attacking team tries to get to the bottom; Defender protects line and decides when to press. Accompany circulation in front of the block, close inner pass.",
+    "Attacking team tries to get to the bottom; Defender protects line and decides when to press. Accompany circulation in front of the block, close inner pass.",
     "Do not chase the wearer until they lose depth."
   ],
   "cp-b40-049": [
-    "pressure when entering the strip",
-    "attacking team tries to get to the bottom; Defender protects line and decides when to press. jump when the rival enters a marked strip; Coverage behind.",
+    "Pressure when entering the strip",
+    "Attacking team tries to get to the bottom; Defender protects line and decides when to press. Jump when the rival enters a marked strip; Coverage behind.",
     "Do not chase the wearer until they lose depth."
   ],
   "cp-b40-050": [
     "Pressure with return to block",
-    "attacking team tries to get to the bottom; Defender protects line and decides when to press. If they beat the first defender, return to the defensive strip and compact.",
+    "Attacking team tries to get to the bottom; Defender protects line and decides when to press. If they beat the first defender, return to the defensive strip and compact.",
     "Do not chase the wearer until they lose depth."
   ],
   "cp-b40-051": [
-    "neutral oriented pressure",
+    "Neutral oriented pressure",
     "Two teams and two external neutrals. Defenders protect lines towards supports. Accompany circulation and close the line towards neutral.",
     "Do not leave a free center for pursuing neutral."
   ],
   "cp-b40-052": [
     "Pressure to pass to neutral",
-    "Two teams and two external neutrals. Defenders protect lines towards supports. Press the pin and anticipate neutral return.",
+    "Two teams and two external neutrals. Defenders protect lines towards supports. Press the passer and anticipate neutral return.",
     "Do not leave a free center for pursuing neutral."
   ],
   "cp-b40-053": [
@@ -1416,48 +1416,48 @@ window.CP_EN_LIBRARY = {
     "Do not leave a free center for pursuing neutral."
   ],
   "cp-b40-054": [
-    "pressure protecting two outlets",
-    "two teams; exit doors at the bottom. defenders try to prevent progression. With soft opposition, defend the line to doors.",
+    "Pressure protecting two outlets",
+    "Two teams; exit gates at the bottom. Defenders try to prevent progression. With soft opposition, defend the line to gates.",
     "Coordinate distances and do not commit faults."
   ],
   "cp-b40-055": [
     "Pressure directed at less favorable output",
-    "two teams; exit doors at the bottom. defenders try to prevent progression. Orient the holder to the door with less support.",
+    "Two teams; exit gates at the bottom. Defenders try to prevent progression. Orient the holder to the gate with less support.",
     "Coordinate distances and do not commit faults."
   ],
   "cp-b40-056": [
-    "Pressure and theft before door",
-    "two teams; exit doors at the bottom. defenders try to prevent progression. If there is theft, secure a pass before changing function.",
+    "Pressure and winning possession before gate",
+    "Two teams; exit gates at the bottom. Defenders try to prevent progression. If there is winning possession, secure a pass before changing function.",
     "Coordinate distances and do not commit faults."
   ],
   "cp-b40-057": [
-    "tilting pressure in halves",
-    "two halves of possession. defending block moves together. move from one half to another without theft.",
+    "Tilting pressure in halves",
+    "Two halves of possession. Defending block moves together. Move from one half to another without winning possession.",
     "React to the ball, not to chase individually."
   ],
   "cp-b40-058": [
     "Pressure to the first change pass",
-    "two halves of possession. defending block moves together. Jump to the receiver of the half change and cover the return pass.",
+    "Two halves of possession. Defending block moves together. Jump to the receiver of the half change and cover the return pass.",
     "React to the ball, not to chase individually."
   ],
   "cp-b40-059": [
     "Pressure with active half closure",
-    "two halves of possession. defending block moves together. Compact zone of the ball and leave a reference for the far side.",
+    "Two halves of possession. Defending block moves together. Compact zone of the ball and leave a reference for the far side.",
     "React to the ball, not to chase individually."
   ],
   "cp-b40-060": [
     "Block defense with slow circulation",
-    "two teams; Defender is organized in two lines adapted to attendance. attacker moves the ball without looking for a break; defenders tilt.",
+    "Two teams; Defender is organized in two lines adapted to attendance. Attacker moves the ball without looking for a break; defenders tilt.",
     "Maintain distances and protect center."
   ],
   "cp-b40-061": [
     "Pass between the lines",
-    "two teams; Defender is organized in two lines adapted to attendance. Defenders close inside reception and time if the pass arrives.",
+    "Two teams; Defender is organized in two lines adapted to attendance. Defenders close inside reception and time if the pass arrives.",
     "Maintain distances and protect center."
   ],
   "cp-b40-062": [
     "Orientation Change Defense",
-    "two teams; Defender is organized in two lines adapted to attendance. Block changes side without losing depth reference.",
+    "Two teams; Defender is organized in two lines adapted to attendance. Block changes side without losing depth reference.",
     "Maintain distances and protect center."
   ],
   "cp-b40-063": [
@@ -1466,7 +1466,7 @@ window.CP_EN_LIBRARY = {
     "Do not precipitate entrance."
   ],
   "cp-b40-064": [
-    "coverage when they exceed the first",
+    "Coverage when they exceed the first",
     "Two teams, short actions. Close defender and coverage adjust distance. Second defender delays advance, first recovers position.",
     "Do not precipitate entrance."
   ],
@@ -1477,17 +1477,17 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-066": [
     "Depth defense without intense opposition",
-    "two teams; Delimited deep strip. attack seeks to receive in it. Accompany attacker movements and adjust line to their position.",
+    "Two teams; Delimited deep strip. Attack seeks to receive in it. Accompany attacker movements and adjust line to their position.",
     "Do not lose reference of ball and space."
   ],
   "cp-b40-067": [
-    "back defense",
-    "two teams; Delimited deep strip. attack seeks to receive in it. Time so that the line has time to go back.",
+    "Back defense",
+    "Two teams; Delimited deep strip. Attack seeks to receive in it. Time so that the line has time to go back.",
     "Do not lose reference of ball and space."
   ],
   "cp-b40-068": [
     "Deep uncheck defense",
-    "two teams; Delimited deep strip. attack seeks to receive in it. One defender follows reference and another protects free space.",
+    "Two teams; Delimited deep strip. Attack seeks to receive in it. One defender follows reference and another protects free space.",
     "Do not lose reference of ball and space."
   ],
   "cp-b40-069": [
@@ -1507,52 +1507,52 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-072": [
     "Lane defense at a comfortable pace",
-    "three lanes; Defense protects center and adjusts to circulation. Move block according to location of the ball.",
+    "Three lanes; Defense protects center and adjusts to circulation. Move block according to location of the ball.",
     "Joint tilt."
   ],
   "cp-b40-073": [
     "Inner lane change defense",
-    "three lanes; Defense protects center and adjusts to circulation. Close the pass line to the center and rearrange after change.",
+    "Three lanes; Defense protects center and adjusts to circulation. Close the pass line to the center and rearrange after change.",
     "Joint tilt."
   ],
   "cp-b40-074": [
     "Weak side defense",
-    "three lanes; Defense protects center and adjusts to circulation. remote player retains reference from the possible counter receiver.",
+    "Three lanes; Defense protects center and adjusts to circulation. Remote player retains reference from the possible counter receiver.",
     "Joint tilt."
   ],
   "cp-b40-075": [
-    "Door defense with accompaniment",
-    "two teams; Cone doors in the background. attacker seeks to cross them. Protect passage lines without heavy theft.",
+    "Gate defense with accompaniment",
+    "Two teams; cone gates in the background. Attacker seeks to cross them. Protect passage lines without heavy winning possession.",
     "Maintain body orientation and distances."
   ],
   "cp-b40-076": [
-    "Two-door defense against active attack",
-    "two teams; Cone doors in the background. attacker seeks to cross them. Choose who leaves and who covers the opposite door.",
+    "Two-gate defense against active attack",
+    "Two teams; cone gates in the background. Attacker seeks to cross them. Choose who leaves and who covers the opposite gate.",
     "Maintain body orientation and distances."
   ],
   "cp-b40-077": [
-    "Door defense after overcoming line",
-    "two teams; Cone doors in the background. attacker seeks to cross them. Retract to the door and timer, not to chase behind.",
+    "Gate defense after overcoming line",
+    "Two teams; cone gates in the background. Attacker seeks to cross them. Retract to the gate and timer, not to chase behind.",
     "Maintain body orientation and distances."
   ],
   "cp-b40-078": [
     "Shadow Individual Defense",
-    "attacker, defender and support; Two exit doors, actions up to 8 s. Accompany the attacker keeping distance and closing inside.",
+    "Attacker, defender and support; Two exit gates, actions up to 8 s. Accompany the attacker keeping distance and closing inside.",
     "No strong contact or slippage."
   ],
   "cp-b40-079": [
-    "Individual defense with door choice",
-    "attacker, defender and support; Two exit doors, actions up to 8 s. Attacker chooses door, defends defender and can intercept.",
+    "Individual defense with gate choice",
+    "Attacker, defender and support; Two exit gates, actions up to 8 s. Attacker chooses gate, defends defender and can intercept.",
     "No strong contact or slippage."
   ],
   "cp-b40-080": [
     "Individual defense after turn",
-    "attacker, defender and support; Two exit doors, actions up to 8 s. attacker receives from behind; Defender timed and prevents him from turning freely.",
+    "Attacker, defender and support; Two exit gates, actions up to 8 s. Attacker receives from behind; Defender timed and prevents him from turning freely.",
     "No strong contact or slippage."
   ],
   "cp-b40-081": [
     "Defender of background zone rehearsed",
-    "Two teams and background area. Defender protects reception, does not come into sudden contact. attackers circulate slowly; defenders maintain references.",
+    "Two teams and background area. Defender protects reception, does not come into sudden contact. Attackers circulate slowly; defenders maintain references.",
     "Coordinate line and coverage."
   ],
   "cp-b40-082": [
@@ -1567,17 +1567,17 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-084": [
     "Defense in the middle of the ball",
-    "two halves. attacker can change zone; Scale defender. Accompany circulation and adjust block to the ball.",
+    "Two halves. Attacker can change zone; Scale defender. Accompany circulation and adjust block to the ball.",
     "Maintain a distant coverage."
   ],
   "cp-b40-085": [
     "Defense against quick half change",
-    "two halves. attacker can change zone; Scale defender. Rearrange positions without all running to the same receiver.",
+    "Two halves. Attacker can change zone; Scale defender. Rearrange positions without all running to the same receiver.",
     "Maintain a distant coverage."
   ],
   "cp-b40-086": [
     "Defense with exit after recovery",
-    "two halves. attacker can change zone; Scale defender. After intercepting, secure the first pass to a partner.",
+    "Two halves. Attacker can change zone; Scale defender. After intercepting, secure the first pass to a partner.",
     "Maintain a distant coverage."
   ],
   "cp-b40-087": [
@@ -1587,12 +1587,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-088": [
     "Exit from power station to internal support",
-    "Goalkeeper starts from goalkeeper. Construction team offers two low and other staggered supports; pressure defenders. Central receives and connects inside if it is free; If you don't return to the doorman.",
+    "Goalkeeper starts from goalkeeper. Construction team offers two low and other staggered supports; pressure defenders. Central receives and connects inside if it is free; If you don't return to the goalkeeper.",
     "Do not force a long pass if there is a short output."
   ],
   "cp-b40-089": [
     "Output under first pressure line",
-    "Goalkeeper starts from goalkeeper. Construction team offers two low and other staggered supports; pressure defenders. defenders actively press; Seek superiority with goalkeeper.",
+    "Goalkeeper starts from goalkeeper. Construction team offers two low and other staggered supports; pressure defenders. Defenders actively press; Seek superiority with goalkeeper.",
     "Do not force a long pass if there is a short output."
   ],
   "cp-b40-090": [
@@ -1602,42 +1602,42 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-091": [
     "Open side exit",
-    "Goalkeeper, open supports and receivers in band and interior. Defenders close lines. Doorman serves Central and this one finds free side.",
-    "spaciousness and security support."
+    "Goalkeeper, open supports and receivers in band and interior. Defenders close lines. Goalkeeper serves Central and this one finds free side.",
+    "Spaciousness and security support."
   ],
   "cp-b40-092": [
     "Outside from side to interior",
     "Goalkeeper, open supports and receivers in band and interior. Defenders close lines. Side receives in profile and connects inner support or returns.",
-    "spaciousness and security support."
+    "Spaciousness and security support."
   ],
   "cp-b40-093": [
     "Pressure band output",
-    "Goalkeeper, open supports and receivers in band and interior. Defenders close lines. defenders press side lane; Seek support back or inside.",
-    "spaciousness and security support."
+    "Goalkeeper, open supports and receivers in band and interior. Defenders close lines. Defenders press side lane; Seek support back or inside.",
+    "Spaciousness and security support."
   ],
   "cp-b40-094": [
     "Weak side band output",
     "Goalkeeper, open supports and receivers in band and interior. Defenders close lines. Attract pressure and change orientation with safe passes.",
-    "spaciousness and security support."
+    "Spaciousness and security support."
   ],
   "cp-b40-095": [
     "Departure from first to second strip",
-    "Three strips, two teams. Restart from bottom with satin ball. Smooth opposition, receive in the second strip with an open profile.",
+    "Three strips, two teams. Restart from bottom with ball along the ground. Smooth opposition, receive in the second strip with an open body position.",
     "Do not pass line if the receiver is closed."
   ],
   "cp-b40-096": [
     "Output with support behind the line",
-    "Three strips, two teams. Restart from bottom with satin ball. A support is placed behind the ball and gives continuity.",
+    "Three strips, two teams. Restart from bottom with ball along the ground. A support is placed behind the ball and gives continuity.",
     "Do not pass line if the receiver is closed."
   ],
   "cp-b40-097": [
-    "outlet with pressure in the first strip",
-    "Three strips, two teams. Restart from bottom with satin ball. Exceed first line by passing or safe driving.",
+    "Outlet with pressure in the first strip",
+    "Three strips, two teams. Restart from bottom with ball along the ground. Exceed first line by passing or safe driving.",
     "Do not pass line if the receiver is closed."
   ],
   "cp-b40-098": [
     "Exit with third support strip",
-    "Three strips, two teams. Restart from bottom with satin ball. Connect stepped receiver and keep an output back.",
+    "Three strips, two teams. Restart from bottom with ball along the ground. Connect stepped receiver and keep an output back.",
     "Do not pass line if the receiver is closed."
   ],
   "cp-b40-099": [
@@ -1652,7 +1652,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-101": [
     "Neutral output with active opposition",
-    "Two teams and two neutral supports in the background. Restart from a neutral. defender tries to block initial pass; Choose another receiver.",
+    "Two teams and two neutral supports in the background. Restart from a neutral. Defender tries to block initial pass; Choose another receiver.",
     "Create angles and stagger supports."
   ],
   "cp-b40-102": [
@@ -1682,33 +1682,33 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-107": [
     "Output with stepped center and pivot",
-    "doorman starts; Staggered builders and pressure equipment. Rotate roles between batches. Rehearsal pass to central and reception of the pivot at different heights.",
+    "Goalkeeper starts; Staggered builders and pressure equipment. Rotate roles between sets. Rehearsal pass to central and reception of the pivot at different heights.",
     "Evaluate a safe pass according to pressure."
   ],
   "cp-b40-108": [
     "Exit with decision to restart",
-    "doorman starts; Staggered builders and pressure equipment. Rotate roles between batches. If there is no Secure Short option, return to the gatekeeper and reopen props.",
+    "Goalkeeper starts; Staggered builders and pressure equipment. Rotate roles between sets. If there is no Secure Short option, return to the gatekeeper and reopen props.",
     "Evaluate a safe pass according to pressure."
   ],
   "cp-b40-109": [
     "Short corner with return",
-    "A pitcher, close props, staggered receivers and reference defense; a doorman Rehearse one action at a time. Launcher plays short, receives return and looks for a Raso pass to the front.",
-    "low or low service; No blockages or dangerous contacts."
+    "A pitcher, close props, staggered receivers and reference defense; a goalkeeper Rehearse one action at a time. Launcher plays short, receives return and looks for a Raso pass to the front.",
+    "Low or low service; No blockages or dangerous contacts."
   ],
   "cp-b40-110": [
     "Short corner and interior arrival",
-    "A pitcher, close props, staggered receivers and reference defense; a doorman Rehearse one action at a time. Support Receives and connects a partner's arrival to the Inner Free Zone.",
-    "low or low service; No blockages or dangerous contacts."
+    "A pitcher, close props, staggered receivers and reference defense; a goalkeeper Rehearse one action at a time. Support Receives and connects a partner's arrival to the Inner Free Zone.",
+    "Low or low service; No blockages or dangerous contacts."
   ],
   "cp-b40-111": [
     "Corner towards front support",
-    "A pitcher, close props, staggered receivers and reference defense; a doorman Rehearse one action at a time. pitcher seeks support outside the area; Control and completion only if free lane.",
-    "low or low service; No blockages or dangerous contacts."
+    "A pitcher, close props, staggered receivers and reference defense; a goalkeeper Rehearse one action at a time. Pitcher seeks support outside the area; Control and finishing only if free lane.",
+    "Low or low service; No blockages or dangerous contacts."
   ],
   "cp-b40-112": [
     "Corner of two supports and pass back",
-    "A pitcher, close props, staggered receivers and reference defense; a doorman Rehearse one action at a time. combine short with two supports; Reach bottom line and return satin.",
-    "low or low service; No blockages or dangerous contacts."
+    "A pitcher, close props, staggered receivers and reference defense; a goalkeeper Rehearse one action at a time. Combine short with two supports; Reach bottom line and return along the ground.",
+    "Low or low service; No blockages or dangerous contacts."
   ],
   "cp-b40-113": [
     "Zonal Protection Defensive Corner",
@@ -1732,37 +1732,37 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-117": [
     "Side foul with low to front pass",
-    "a side launcher, props and receivers; Reference defense and goalkeeper. Launcher connects free support outside the finishing zone.",
+    "A side launcher, props and receivers; Reference defense and goalkeeper. Launcher connects free support outside the finishing zone.",
     "Low service, respect offside and avoid loads."
   ],
   "cp-b40-118": [
     "Side foul with delayed arrival",
-    "a side launcher, props and receivers; Reference defense and goalkeeper. Receiver enters from the second line to receive Raso service.",
+    "A side launcher, props and receivers; Reference defense and goalkeeper. Receiver enters from the second line to receive Raso service.",
     "Low service, respect offside and avoid loads."
   ],
   "cp-b40-119": [
     "Side foul with short return",
-    "a side launcher, props and receivers; Reference defense and goalkeeper. Combine with close support and seek a pass to free space.",
+    "A side launcher, props and receivers; Reference defense and goalkeeper. Combine with close support and seek a pass to free space.",
     "Low service, respect offside and avoid loads."
   ],
   "cp-b40-120": [
-    "direct lack of precision",
-    "launcher, reference barrier with regulatory separation and prepared doorman; The others recover out of the lane. Practice controlled hitting to the free space, with a goalkeeper prepared.",
+    "Direct lack of precision",
+    "Launcher, reference barrier with regulatory separation and prepared goalkeeper; The others recover out of the lane. Practice controlled hitting to the free space, with a goalkeeper prepared.",
     "Controlled shots, one action at a time."
   ],
   "cp-b40-121": [
     "Direct foul with change of launcher",
-    "launcher, reference barrier with regulatory separation and prepared doorman; The others recover out of the lane. Toggle profiles of two launchers; One executes per turn.",
+    "Launcher, reference barrier with regulatory separation and prepared goalkeeper; The others recover out of the lane. Toggle profiles of two launchers; One executes per turn.",
     "Controlled shots, one action at a time."
   ],
   "cp-b40-122": [
     "Direct foul with pass option",
-    "launcher, reference barrier with regulatory separation and prepared doorman; The others recover out of the lane. Launcher decides to pass short to support when the firing line is closed.",
+    "Launcher, reference barrier with regulatory separation and prepared goalkeeper; The others recover out of the lane. Launcher decides to pass short to support when the firing line is closed.",
     "Controlled shots, one action at a time."
   ],
   "cp-b40-123": [
     "Throw-in with return",
-    "A band punch, two small teams and props. Restart from the sideline. receiver approaches and returns to the punch that enters the field.",
+    "A band punch, two small teams and props. Restart from the sideline. Receiver approaches and returns to the punch that enters the field.",
     "Regulatory serve, without pushing."
   ],
   "cp-b40-124": [
@@ -1777,57 +1777,57 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b40-126": [
     "Soft jog return mobility",
-    "separate players in free space; All at a comfortable pace. Alternate walk, hip and ankle mobility and jog very smooth.",
+    "Separate players in free space; All at a comfortable pace. Alternate walk, hip and ankle mobility and jog very smooth.",
     "No pain or maximum effort."
   ],
   "cp-b40-127": [
     "Recovery with gait and breathing",
-    "separate players in free space; All at a comfortable pace. Walk, stop for quiet breathing and continue.",
+    "Separate players in free space; All at a comfortable pace. Walk, stop for quiet breathing and continue.",
     "No pain or maximum effort."
   ],
   "cp-b40-128": [
     "Soft recovery passes",
-    "A ball per couple, threesome if there is one left. No opposition. Passes at close range while walking.",
-    "conversational pace; breaks as needed."
+    "A ball per pair, trio if there is one left. No opposition. Passes at close range while walking.",
+    "Conversational pace; breaks as needed."
   ],
   "cp-b40-129": [
     "Soft reception and mobility",
-    "A ball per couple, threesome if there is one left. No opposition. After returning the ball, make comfortable ankle mobility and return to position.",
-    "conversational pace; breaks as needed."
+    "A ball per pair, trio if there is one left. No opposition. After returning the ball, make comfortable ankle mobility and return to position.",
+    "Conversational pace; breaks as needed."
   ],
   "cp-b40-130": [
     "Reception game on assisted background",
-    "two teams; two stripes in the background. Game with free touches. Point for receiving in a fringe with an accompaniment opposition.",
+    "Two teams; two stripes in the background. Game with free touches. Point for receiving in a fringe with an accompaniment opposition.",
     "Let play, no dangerous contact."
   ],
   "cp-b40-131": [
     "Support game after point",
-    "two teams; two stripes in the background. Game with free touches. After point, return the partner to maintain continuity.",
+    "Two teams; two stripes in the background. Game with free touches. After point, return the partner to maintain continuity.",
     "Let play, no dangerous contact."
   ],
   "cp-b40-132": [
     "Two-way progression game",
-    "two teams; two stripes in the background. Game with free touches. Active attack, alternate background according to who recovers.",
+    "Two teams; two stripes in the background. Game with free touches. Active attack, alternate background according to who recovers.",
     "Let play, no dangerous contact."
   ],
   "cp-b40-133": [
     "Transition game and background",
-    "two teams; two stripes in the background. Game with free touches. After theft, decide whether to progress or secure; point when receiving deep.",
+    "Two teams; two stripes in the background. Game with free touches. After winning possession, decide whether to progress or secure; point when receiving deep.",
     "Let play, no dangerous contact."
   ],
   "cp-b40-134": [
-    "Door set at a moderate pace",
-    "Two teams, cones doors to each bottom. Role changes when losing. Point if driven by free door, without maximum runs.",
+    "Gate set at a moderate pace",
+    "Two teams, cone gates to each bottom. Role changes when losing. Point if driven by free gate, without maximum runs.",
     "Encourage decisions and fair play."
   ],
   "cp-b40-135": [
-    "Two-door set with choice",
-    "Two teams, cones doors to each bottom. Role changes when losing. two progression options; defend one without abandoning the other.",
+    "Two-gate set with choice",
+    "Two teams, cone gates to each bottom. Role changes when losing. Two progression options; defend one without abandoning the other.",
     "Encourage decisions and fair play."
   ],
   "cp-b40-136": [
-    "Door support and goal game",
-    "Two teams, cones doors to each bottom. Role changes when losing. Point for pass to partner beyond the door, with active opposition.",
+    "Gate support and goal game",
+    "Two teams, cone gates to each bottom. Role changes when losing. Point for pass to partner beyond the gate, with active opposition.",
     "Encourage decisions and fair play."
   ],
   "cp-b42-001": [
@@ -1836,9 +1836,9 @@ window.CP_EN_LIBRARY = {
     "Look up and stop the ball before balancing."
   ],
   "cp-b42-002": [
-    "the snake of the balls",
+    "The snake of the balls",
     "In an open row, each player with the ball follows the guide through a curved path between three cones. It maintains two meters apart; Upon completing one round, the last one goes on to guide walking outside.",
-    "soft rhythm; Do not advance within the route."
+    "Soft rhythm; Do not advance within the route."
   ],
   "cp-b42-003": [
     "Animals and sleeping ball",
@@ -1846,24 +1846,24 @@ window.CP_EN_LIBRARY = {
     "Comfortable gestures, no mandatory jumps or racing."
   ],
   "cp-b42-004": [
-    "the clock of the feet",
+    "The clock of the feet",
     "Each player has the ball and three cones of their own in front and on both sides. The coach indicates an address; The child moves the ball to that cone with short touches and returns to the center, alternating feet.",
-    "look at the signal before leaving; Nobody competes for time."
+    "Look at the signal before leaving; Nobody competes for time."
   ],
   "cp-b42-005": [
-    "passing train",
-    "In groups, form an open row with two balls at most. move on to the next player and advance to the free mark of the end; The last one leads on one side to the beginning. In small groups use a ball.",
+    "Passing train",
+    "In groups, form an open row with two balls at most. Move on to the next player and advance to the free mark of the end; The last one leads on one side to the beginning. In small groups use a ball.",
     "Smooth passes and back outside the row."
   ],
   "cp-b42-006": [
     "Pick up and deliver the bib",
-    "In pairs, a player drives to a mark and leaves the set pieces. The partner walks to pick up a breastplate from the ground and hands it to him; They exchange the ball and bib. In trio, the papers alternate.",
+    "In pairs, a player drives to a mark and leaves the set pieces. The partner walks to pick up a breastplate from the ground and hands it to him; They exchange the ball and bib. In trio, the roles alternate.",
     "Do not crouch while the ball is in motion."
   ],
   "cp-b42-007": [
-    "two-way road",
+    "Two-way road",
     "Two separate lanes: one to drive towards the finish line and another to return walking with the ball. Each child enters his turn and changes the driving foot when he reaches the bottom.",
-    "keep distances; No crossings between the lanes."
+    "Keep distances; No crossings between the lanes."
   ],
   "cp-b42-008": [
     "Draw numbers with the ball",
@@ -1871,169 +1871,169 @@ window.CP_EN_LIBRARY = {
     "Touch soft and avoid sudden turns."
   ],
   "cp-b42-009": [
-    "reversing garage",
-    "Each player drives to a door, brakes with the plant, and drags the ball two steps back looking over his shoulder. then turns and exits from one side; The next one enters when it is free.",
-    "ball always close; Check that no one is behind."
+    "Reversing garage",
+    "Each player drives to a gate, brakes with the plant, and drags the ball two steps back looking over his shoulder. Then turns and exits from one side; The next one enters when it is free.",
+    "Ball always close; Check that no one is behind."
   ],
   "cp-b42-010": [
-    "the pass ladder",
-    "Two companions start at three meters. When they complete three controlled satins, each step back one step to the next mark. If they lose precision they come back. In trio, alternate receiver.",
+    "The pass ladder",
+    "Two companions start at three meters. When they complete three controlled ground passes, each step back one step to the next mark. If they lose precision they come back. In trio, alternate receiver.",
     "Prioritize precision and control, not power."
   ],
   "cp-b42-011": [
-    "the curve of the band",
-    "Each child drives following a curved line of cones, without touching it, and exits through the final door. Repeat from the opposite side on the next turn; Come back outside.",
+    "The curve of the band",
+    "Each child drives following a curved line of cones, without touching it, and exits through the final gate. Repeat from the opposite side on the next turn; Come back outside.",
     "Use the outside of the foot at the curve and slow down if the ball moves away."
   ],
   "cp-b42-012": [
     "Pass to the foot that asks",
-    "The receiver points with his hand which foot he wants to use. The partner tries to pass to the requested side and the receiver controls and returns. every three passes change distance; In trio alternates the receiver.",
+    "The receiver points with his hand which foot he wants to use. The partner tries to pass to the requested side and the receiver controls and returns. Every three passes change distance; In trio alternates the receiver.",
     "Give time to point and not hit hard."
   ],
   "cp-b42-013": [
     "The bridge and the tunnel of cones",
-    "Drive up to a wide door, push the low ball through a narrow door and surround a cone on the outside to retrieve it. Come back on a free lane. One participant in action per lane.",
-    "Adjust door width to level; Do not run after a foreign ball."
+    "Drive up to a wide gate, push the low ball through a narrow gate and surround a cone on the outside to retrieve it. Come back on a free lane. One participant in action per lane.",
+    "Adjust gate width to level; Do not run after a foreign ball."
   ],
   "cp-b42-014": [
-    "receipt inside the square",
-    "Mark a square of two meters for the receiver. The pin sends the ball from outside; The receiver tries to buffer it without leaving the square, and returns. Change roles every four attempts.",
+    "Receipt inside the square",
+    "Mark a square of two meters for the receiver. The passer sends the ball from outside; The receiver tries to buffer it without leaving the square, and returns. Change roles every four attempts.",
     "Relaxed foot when receiving; Expand the square if necessary."
   ],
   "cp-b42-015": [
     "Go under the line",
-    "Two pins are located at the ends of the lane and a partner in the center. The central defender opens his legs without jumping and lets a low ball pass; Turn to receive the next pass directed to one foot. They change roles after three sequences; The others wait outside the lane.",
-    "slow and satin ball; without dispute or hit the partner."
+    "Two passers are located at the ends of the lane and a partner in the center. The central defender opens his legs without jumping and lets a low ball pass; Turn to receive the next pass directed to one foot. They change roles after three sequences; The others wait outside the lane.",
+    "Slow and ball along the ground; without dispute or hit the partner."
   ],
   "cp-b42-016": [
     "The protected suitcase",
-    "A child keeps the ball inside his small square with the body between the ball and a partner who walks around without touching it. After five seconds, he goes from one side and delivers the ball. Alternate papers.",
+    "A child keeps the ball inside his small square with the body between the ball and a partner who walks around without touching it. After five seconds, he goes from one side and delivers the ball. Alternate roles.",
     "No pushing or contact; rotate in a controlled way."
   ],
   "cp-b42-017": [
     "Feint in the shadow of the cone",
-    "He leads a cone facing a cone, threatens with his body to one side and carries the ball on the other before crossing the door. On the next try, try the opposite side; go back outside.",
-    "small and controlled feint; Do not demand speed."
+    "He leads a cone facing a cone, threatens with his body to one side and carries the ball on the other before crossing the gate. On the next try, try the opposite side; go back outside.",
+    "Small and controlled feint; Do not demand speed."
   ],
   "cp-b42-018": [
-    "Change of ball in couple",
+    "Change of ball in pair",
     "Each pair starts with two separate balls. At the signal both stop their ball, walk on different sides towards the partner's and lead him back to his mark. In trio, triangle rotation.",
-    "changes walking; separate routes, not to chase the ball."
+    "Changes walking; separate routes, not to chase the ball."
   ],
   "cp-b42-019": [
-    "Wall with return door",
-    "A pin plays a side support and crosses a cone door without a ball. The support returns when the partner has passed the door. In each action they change initiator and support; The others wait outside or prepare the next ball.",
+    "Wall with return gate",
+    "A passer plays a side support and crosses a cone gate without a ball. The support returns when the partner has passed the gate. In each action they change initiator and support; The others wait outside or prepare the next ball.",
     "Wait that the partner has crossed before returning."
   ],
   "cp-b42-020": [
     "Go to a walking partner",
-    "A child walks parallel to a line of cones and his partner sends a low pass a step ahead. The receiver controls, stops and returns. change after crossing the line; In trio the mobile alternates.",
+    "A child walks parallel to a line of cones and his partner sends a low pass a step ahead. The receiver controls, stops and returns. Change after crossing the line; In trio the mobile alternates.",
     "Go on the tour and not to the place you have already left."
   ],
   "cp-b42-021": [
     "The ball leaves the maze",
     "Place four separate cone obstacles. Each participant drives from one corner to the opposite by choosing a different route each shift. Enter when the area is free; Prepare parallel tours if there are many.",
-    "look at the route before starting; Don't shoot cones."
+    "Look at the route before starting; Don't shoot cones."
   ],
   "cp-b42-022": [
     "Reception after rolling by hand",
-    "A partner rolls the ball with his hand on the ground from two or three meters. The receiver stops it with interior or plant and returns it with the foot. toggle after five attempts; In trio, two receivers per turn.",
-    "roll slowly; Avoid air balls."
+    "A partner rolls the ball with his hand on the ground from two or three meters. The receiver stops it with interior or plant and returns it with the foot. Toggle after five attempts; In trio, two receivers per turn.",
+    "Roll slowly; Avoid air balls."
   ],
   "cp-b42-023": [
     "Three friends and a watchman",
     "In groups of four to six, a defender walks inside the area and the others keep with free touches. They add a point if all holders receive during the same round; They change vigilant every 45 seconds.",
-    "contactless defender and short passes; Do not eliminate anyone."
+    "Contactless defender and short passes; Do not eliminate anyone."
   ],
   "cp-b42-024": [
     "The empty house of the rondo",
-    "An advocate and the other holders occupy exterior marks; There is one more brand than owners. After passing, the player moves to the free house. If there is robbery, recover the ball and rotate defender.",
+    "An advocate and the other holders occupy exterior marks; There is one more brand than owners. After passing, the player moves to the free house. If there is winning possession, recover the ball and rotate defender.",
     "Move after the pass, never before receiving."
   ],
   "cp-b42-025": [
-    "preserve with corner shelter",
+    "Preserve with corner shelter",
     "Two small teams (who are odd) keep at ground level. Any possessor can enter three seconds in a shelter marked in a corner, where he is not disputed; You must go out with a pass. You cannot repeat shelter in a row.",
-    "interception defense, no tickets; change shelters."
+    "Interception defense, no tickets; change shelters."
   ],
   "cp-b42-026": [
     "The ball visits the sides",
     "Two teams balanced and wild if odd. Each team adds a point when they receive a pass in one of the two side corridors and then connect a partner outside that hallway. The rival can intercept, without contact.",
-    "open to offer help and avoid accumulating."
+    "Open to offer help and avoid accumulating."
   ],
   "cp-b42-027": [
-    "The guardian of the central door",
-    "A defender keeps a wide door in the center and the holders are offered on the outside. They can keep from the sides or pass through the door if it is free. Each pass that passes through the door scores; Rotate defender.",
+    "The guardian of the central gate",
+    "A defender keeps a wide gate in the center and the holders are offered on the outside. They can keep from the sides or pass through the gate if it is free. Each pass that passes through the gate scores; Rotate defender.",
     "Do not force the inner pass; defender only intercepts."
   ],
   "cp-b42-028": [
     "Two balls, one quiet round",
     "In groups of four to six, a low ball circulates between separate players; Enter a second only when everyone dominates the first journey. Do not send a partner who will already receive. No defense.",
-    "speak and look before passing; Remove the second ball if there is confusion."
+    "Speak and look before passing; Remove the second ball if there is confusion."
   ],
   "cp-b42-029": [
     "The pass returns by another way",
     "Two small teams retain. After a pass, the receiver looks for a partner different from the one who gave it to him if he has an option; The return is allowed when there is no line. In 2 against 2 use the free return.",
-    "offer support on both sides; Do not impose a risky pass."
+    "Offer support on both sides; Do not impose a risky pass."
   ],
   "cp-b42-030": [
     "The shared treasure",
     "Two small teams retain a ball and count passes out loud. Every three passes, who receives leaves the set pieces within a free treasure zone to add a point; Restart the opposite from outside. Wild if odd.",
-    "without removing the ball when it is stopped in the area."
+    "Without removing the ball when it is stopped in the area."
   ],
   "cp-b42-031": [
     "Bring down the target cone",
-    "Each group places three cones-targets at the bottom of their lane. A player hits satin from a mark trying to knock down one; Pick up when the lane is free and change with the next one. Separate lanes.",
-    "smooth and precision shot; No one stays next to the targets."
+    "Each group places three cones-targets at the bottom of their lane. A player hits along the ground from a mark trying to knock down one; Pick up when the lane is free and change with the next one. Separate lanes.",
+    "Smooth and precision shot; No one stays next to the targets."
   ],
   "cp-b42-032": [
     "Goal after the ball stopped by teammate",
-    "A partner drives, for the ball in a mark and moves sideways. The finisher enters from another mark and knocks towards a cone door. The others prepare turns; Rotate both roles.",
-    "The pin must be off the line before hitting."
+    "A partner drives, for the ball in a mark and moves sideways. The finisher enters from another mark and knocks towards a cone gate. The others prepare turns; Rotate both roles.",
+    "The passer must be off the line before hitting."
   ],
   "cp-b42-033": [
     "First ball to the ball",
-    "The pin gently rolls the ball with the hand from the side. The auctioneer tries to hit first towards a wide door; You can control if you need. They change after three attempts.",
-    "ball at ground level and no one in front of the target."
+    "The passer gently rolls the ball with the hand from the side. The auctioneer tries to hit first towards a wide gate; You can control if you need. They change after three attempts.",
+    "Ball at ground level and no one in front of the target."
   ],
   "cp-b42-034": [
-    "Two Dianas, a chosen shot",
-    "A finisher leads to the firing zone and chooses one of two cone doors depending on the free space. The partner picks up only after the shot. They change roles; Each lane has its own targets.",
-    "raise head before shooting; Don't hit hard."
+    "Two targets, one chosen shot",
+    "A finisher leads to the firing zone and chooses one of two cone gates depending on the free space. The partner picks up only after the shot. They change roles; Each lane has its own targets.",
+    "Raise head before shooting; Don't hit hard."
   ],
   "cp-b42-035": [
     "The goal goes through a window",
-    "It marks a wide intermediate door and another at the bottom, aligned. The player must pass the level hit through both. Then change the angle of output; The next waits outside the lane.",
+    "It marks a wide intermediate gate and another at the bottom, aligned. The player must pass the level hit through both. Then change the angle of output; The next waits outside the lane.",
     "Prioritize address, not strength; Recover with lane stopped."
   ],
   "cp-b42-036": [
     "Pass and second arrival rebound",
-    "A goes to B; B returns smooth to a space other than the initial one. a Adjusts his career and finishes at the door of cones; B stands apart before the shot. The others wait outside and rotate.",
+    "A goes to B; B returns smooth to a space other than the initial one. A Adjusts his career and finishes at the cone gate; B stands apart before the shot. The others wait outside and rotate.",
     "Do not finish if the support continues on the path."
   ],
   "cp-b42-037": [
     "Goal behind the mark",
-    "The player receives a line of cones in front of him that he cannot cross before controlling. Decide how to orient the ball to the side of the mark and hit the door from that space. Rotate pin and finisher.",
+    "The player receives a line of cones in front of him that he cannot cross before controlling. Decide how to orient the ball to the side of the mark and hit the gate from that space. Rotate passer and finisher.",
     "Short control and choose the side with space."
   ],
   "cp-b42-038": [
-    "The doorman chooses his side",
-    "Each lane has two cone doors; A partner acts as a guardian of one of them without using hands and without approaching the shooter. The finisher controls and directs the ball to the other. Change Guardian and Shooter every attempt; Doormen available can participate as guardians with their feet.",
+    "The goalkeeper chooses his side",
+    "Each lane has two cone gates; A partner acts as a guardian of one of them without using hands and without approaching the shooter. The finisher controls and directs the ball to the other. Change Guardian and Shooter every attempt; goalkeepers available can participate as guardians with their feet.",
     "No strong balls or shots at the guardian."
   ],
   "cp-b42-039": [
     "Messengers from the Four Corners",
-    "Four corner houses. Each player with the ball delivers a symbolic message through a free house door; You must visit four different houses. If the input is busy, choose another. Everyone keeps playing until the signal.",
-    "without competing to arrive first; Respect sense of entry and exit."
+    "Four corner houses. Each player with the ball delivers a symbolic message through a free house gate; You must visit four different houses. If the input is busy, choose another. Everyone keeps playing until the signal.",
+    "Without competing to arrive first; Respect sense of entry and exit."
   ],
   "cp-b42-040": [
     "The postman and the mailboxes",
-    "Place several cone mailboxes in the field. In pairs, the postman drives to a mailbox and passes his partner outside; They exchange papers and look for another mailbox. If a child is left over, alternates as the third receiver.",
+    "Place several cone mailboxes in the field. In pairs, the postman drives to a mailbox and passes his partner outside; They exchange roles and look for another mailbox. If a child is left over, alternates as the third receiver.",
     "Do not enter busy mailbox; The pass counts if it reaches the partner."
   ],
   "cp-b42-041": [
-    "cross the river over the bridges",
-    "Two lines of cones simulate the banks; Three doors are bridges. Each player carries his ball from one shore to another by a free bridge, alternating the direction through the outer door reserved when returning. It cannot be crossed outside the bridge.",
-    "a child by bridge; Wait or choose another without pushing."
+    "Cross the river over the bridges",
+    "Two lines of cones simulate the banks; Three gates are bridges. Each player carries his ball from one shore to another by a free bridge, alternating the direction through the outer gate reserved when returning. It cannot be crossed outside the bridge.",
+    "A child by bridge; Wait or choose another without pushing."
   ],
   "cp-b42-042": [
     "Steal the tail without the ball",
@@ -2041,13 +2041,13 @@ window.CP_EN_LIBRARY = {
     "Only the breastplate is touched, never the body; Do not grab clothes or push."
   ],
   "cp-b42-043": [
-    "guardians of the islands",
+    "Guardians of the islands",
     "Two players are guardians who remain within marked islands. The others lead from side to side avoiding entering the islands; After two crosses two guardians change. Guardians only point to if someone invades.",
     "Do not physically block or remove the ball; Change all roles."
   ],
   "cp-b42-044": [
     "Party with two reserve balls",
-    "Two small teams play to score on cone doors. There are two reserve balls off the field, one per bottom; When the ball comes out, the replenishing team takes one and waits for signal from the coach. There are never two active balls.",
+    "Two small teams play to score on cone gates. There are two reserve balls off the field, one per bottom; When the ball comes out, the replenishing team takes one and waits for signal from the coach. There are never two active balls.",
     "Replenish calmly and without looking for a shock; Wild if odd."
   ],
   "cp-b42-045": [
@@ -2057,12 +2057,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b42-046": [
     "The semicircle of colors",
-    "Place doors with cones identified by names or colors. The coach says a color; Players lead to such a free door and return on the outside. Repeat colors in each area to avoid agglomeration.",
+    "Place gates with cones identified by names or colors. The coach says a color; Players lead to such a free gate and return on the outside. Repeat colors in each area to avoid agglomeration.",
     "Give time to decide; Do not penalize the one who is wrong."
   ],
   "cp-b42-047": [
     "Two teams build a tower",
-    "Two small teams play with a ball. After two consecutive passes, they can cross leading the rival door; They add a symbolic piece to their tower. restart of the other computer. Wild if odd.",
+    "Two small teams play with a ball. After two consecutive passes, they can cross leading the rival gate; They add a symbolic piece to their tower. Restart of the other computer. Wild if odd.",
     "Celebrate the pass and help, not just the point."
   ],
   "cp-b42-048": [
@@ -2071,69 +2071,69 @@ window.CP_EN_LIBRARY = {
     "Do not remove balls from others or run down the return lane."
   ],
   "cp-b42-049": [
-    "double door football",
-    "Each team defends two wide doors of cones at their bottom. It is marked through one with a controlled ball. If one side is closed, look for another; Restart the opposite. Wild if odd.",
-    "avoid door crashes; Sliding is not allowed."
+    "Double gate football",
+    "Each team defends two wide cone gates at their bottom. It is marked through one with a controlled ball. If one side is closed, look for another; Restart the opposite. Wild if odd.",
+    "Avoid gate crashes; Sliding is not allowed."
   ],
   "cp-b42-050": [
     "PARTNER PASS AND RESCUE",
-    "Two small teams and a rescue zone in each bottom. Each team has a partner in their own area, who leaves when they receive a low pass and joins; The pin takes its place. They add one point for each exchange. In groups of four, play two couples with a ball per couple without opposition.",
-    "no one is eliminated; Defend intercepting, not entering the area."
+    "Two small teams and a rescue zone in each bottom. Each team has a partner in their own area, who leaves when they receive a low pass and joins; The passer takes its place. They add one point for each exchange. In groups of four, play two pairs with a ball per pair without opposition.",
+    "No one is eliminated; Defend intercepting, not entering the area."
   ],
   "cp-b43-001": [
     "Duel of the still ball",
-    "Two children start on the sides of a set pieces. At the signal, the designated attacker leads to one door and the other tries to intercept without contact; The exit is not disputed.",
-    "change attacker every turn; The defender begins at two meters."
+    "Two children start on the sides of a set pieces. At the signal, the designated attacker leads to one gate and the other tries to intercept without contact; The exit is not disputed.",
+    "Change attacker every turn; The defender begins at two meters."
   ],
   "cp-b43-002": [
-    "Escape through the back door",
-    "The attacker receives from a partner, with his back to a door. A defender accompanies him from behind to a meter. You can turn to one side or the other and cross one of the exits; The defender only intercepts.",
+    "Escape through the back gate",
+    "The attacker receives from a partner, with his back to a gate. A defender accompanies him from behind to a meter. You can turn to one side or the other and cross one of the exits; The defender only intercepts.",
     "Do not grab or push; Leave time for the turn."
   ],
   "cp-b43-003": [
     "Defender's draw",
     "An attacker drives and the defender starts out of the lane. The coach points to one of two entry marks for the defender, who joins walking. The attacker decides to change path or brake to conserve.",
-    "no tickets; Restart when the ball comes out."
+    "No tickets; Restart when the ball comes out."
   ],
   "cp-b43-004": [
-    "dribbling with security output",
-    "The attacker receives before a defender and can pass a front door or return to the pin to start again. The point is worth crossing controlling the ball; The passer never faces the defender.",
+    "Dribbling with security output",
+    "The attacker receives before a defender and can pass a front gate or return to the passer to start again. The point is worth crossing controlling the ball; The passer never faces the defender.",
     "Teach to conserve if the path is closed."
   ],
   "cp-b43-005": [
     "Pass and chase of one's own shadow",
-    "As a couple, A goes to B and walks towards a side mark. B controls, drives two meters diagonally and returns to the new place of A. Alternate side; In trio, the third rotates as a receiver.",
+    "As a pair, A goes to B and walks towards a side mark. B controls, drives two meters diagonally and returns to the new place of A. Alternate side; In trio, the third rotates as a receiver.",
     "Do not follow the ball with the body before receiving."
   ],
   "cp-b43-006": [
-    "The partner's mobile door",
+    "The partner's mobile gate",
     "The receiver moves laterally a cone that marks the point of arrival, moves away and asks for the pass towards that reference. Pick up control before the mark passes. Alternate to the four attempts.",
     "The cone moves with set pieces; Precision and little strength."
   ],
   "cp-b43-007": [
     "Control with two paths",
-    "A pin sends to a central receiver. The receiver can orientate towards the support from above or below, which opens a line with one step. Then choose which support to go through and rotate with it.",
-    "look before control; free touches."
+    "A passer sends to a central receiver. The receiver can orientate towards the support from above or below, which opens a line with one step. Then choose which support to go through and rotate with it.",
+    "Look before control; free touches."
   ],
   "cp-b43-008": [
     "Pass to the free corridor",
-    "Two runners walk out from separate marks; The pin delivers to one of them when it goes through its door. The other waits in his lane and receives the next turn. Rotate positions.",
+    "Two runners walk out from separate marks; The passer delivers to one of them when it goes through its gate. The other waits in his lane and receives the next turn. Rotate positions.",
     "Do not cross the routes; Use a single ball per action."
   ],
   "cp-b43-009": [
     "The duel of the two corners",
     "An attacker with the ball starts from the center and a defender stands in front. The attacker tries to reach a two corners with controlled ball; If the defender intercepts, they exchange roles. The rest alternate after each action.",
-    "grant space at the beginning; No corner crashes."
+    "Grant space at the beginning; No corner crashes."
   ],
   "cp-b43-010": [
     "Thread of passing and driving",
-    "An attacker has side support and an accompanying defender. You can threaten the pass and drive to a door, or actually go to support if the defender closes the tour. Rotate after every attempt.",
+    "An attacker has side support and an accompanying defender. You can threaten the pass and drive to a gate, or actually go to support if the defender closes the tour. Rotate after every attempt.",
     "The feint must help to decide, not be mandatory."
   ],
   "cp-b43-011": [
     "Two supports against a guardian",
     "Two possessors cooperate against a defender to take the ball to a bottom zone. If the defender intercepts, restart from the other side and change roles. The remaining players rotate in support pairs.",
-    "that the possessor sees the partner; Do not contact."
+    "That the possessor sees the partner; Do not contact."
   ],
   "cp-b43-012": [
     "Triangle with emergency exit",
@@ -2147,18 +2147,18 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b43-014": [
     "Rondo with defender's house",
-    "The defender initially remains in one half of the square. After two consecutive passes, you can switch to the other half; The holders decide whether to play free or return. Change defender after theft or 45 seconds.",
-    "defender at a moderate pace; Do not force to go through the center."
+    "The defender initially remains in one half of the square. After two consecutive passes, you can switch to the other half; The holders decide whether to play free or return. Change defender after winning possession or 45 seconds.",
+    "Defender at a moderate pace; Do not force to go through the center."
   ],
   "cp-b43-015": [
     "Extra partner in the band",
     "Two small teams retain with a neutral outside support that always helps those who have the ball. Support cannot drive within the area. Rotate every minute; If the number is even, a player rests active and alternates with the support.",
-    "seek support only when helping; satin passes."
+    "Seek support only when helping; ground passes."
   ],
   "cp-b43-016": [
     "Keep the ball across the bridge",
-    "Two small teams retain and add a point if a pass passes through a cone door and reaches a partner on the other side. There are two doors, with no touch limit. defend by intercepting; Wild if odd.",
-    "Do not pile up in front of the doors."
+    "Two small teams retain and add a point if a pass passes through a cone gate and reaches a partner on the other side. There are two gates, with no touch limit. Defend by intercepting; Wild if odd.",
+    "Do not pile up in front of the gates."
   ],
   "cp-b43-017": [
     "Three passes to the light",
@@ -2167,7 +2167,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b43-018": [
     "The guardian only follows the ball",
-    "holders occupy the contour. The defender can only move to the ball sector, without following the passer after the pass. It seeks to pass the partner who is free. Change defender frequently.",
+    "Holders occupy the contour. The defender can only move to the ball sector, without following the passer after the pass. It seeks to pass the partner who is free. Change defender frequently.",
     "Let the child discover the free side."
   ],
   "cp-b43-019": [
@@ -2177,12 +2177,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b43-020": [
     "The pass that frees a friend",
-    "Two teams retain. A player from each team starts in an outside zone and can enter when a teammate passes the ball. The pin goes out to that area. Wild if odd.",
+    "Two teams retain. A player from each team starts in an outside zone and can enter when a teammate passes the ball. The passer goes out to that area. Wild if odd.",
     "Quick exchange but without running towards a partner."
   ],
   "cp-b43-021": [
     "Change of owner, change of goal",
-    "Two attackers progress towards a door and a defender tries to intercept. If you recover, you drive to the opposite door; The closest attacker accompanies without contact. The papers are rotated when the ball comes out.",
+    "Two attackers progress towards a gate and a defender tries to intercept. If you recover, you drive to the opposite gate; The closest attacker accompanies without contact. The roles are rotated when the ball comes out.",
     "React calmly and look for a free space first."
   ],
   "cp-b43-022": [
@@ -2192,26 +2192,26 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b43-023": [
     "From defender to messenger",
-    "An attacker tries to cross a door. If the defender intercepts, he goes to a support located outside and moves to receive the return; The other child becomes a defender. Rotate the support after each sequence.",
-    "stop if the two players get together; No tickets."
+    "An attacker tries to cross a gate. If the defender intercepts, he goes to a support located outside and moves to receive the return; The other child becomes a defender. Rotate the support after each sequence.",
+    "Stop if the two players get together; No tickets."
   ],
   "cp-b43-024": [
-    "The departure partner after robbery",
+    "The departure partner after winning possession",
     "Two small teams play to conserve. Every time they recover, they can find a partner in a side lane before returning to the center. If it is not free, they keep. Wild if odd.",
     "First action with controlled ball, without rushing."
   ],
   "cp-b43-025": [
     "Attack turn by signal",
-    "Two couples are located on both sides of a central area. The coach passes to a couple; She tries to connect two passes and cross a door. The other accompanies and intercepts. If you recover, change the direction. Rotate support children.",
+    "Two pairs are located on both sides of a central area. The coach passes to a pair; She tries to connect two passes and cross a gate. The other accompanies and intercepts. If you recover, change the direction. Rotate support children.",
     "A single ball, clear roles before you start."
   ],
   "cp-b43-026": [
     "After goal, look for the new teammate",
-    "Cone door game. After a goal, the team he scored moves towards his half and the rival restarts with a pass from his bottom. It is allowed to intercept when the ball leaves the starting zone.",
+    "Cone gate game. After a goal, the team he scored moves towards his half and the rival restarts with a pass from his bottom. It is allowed to intercept when the ball leaves the starting zone.",
     "Give time to reorganize and avoid pressure on reboot."
   ],
   "cp-b43-027": [
-    "Theft opens a new lane",
+    "Winning possession opens a new lane",
     "Two attackers try to pass through a lane and a defender accompanies. Upon intercepting, the defender leaves driving down the other lane, while the attackers return walking out. Change roles in each action.",
     "Clearly separate the round trips."
   ],
@@ -2221,28 +2221,28 @@ window.CP_EN_LIBRARY = {
     "Do not force races: look for the house near and safe."
   ],
   "cp-b43-029": [
-    "The guardian of a door",
-    "A defender protects a door and the attacker leads towards it. The defender moves laterally to close the step and only intercepts when the ball is left free. Rotate after each attempt.",
+    "The guardian of a gate",
+    "A defender protects a gate and the attacker leads towards it. The defender moves laterally to close the step and only intercepts when the ball is left free. Rotate after each attempt.",
     "Keep distance and avoid putting your foot between your legs."
   ],
   "cp-b43-030": [
-    "accompanies without removing the ball",
-    "The attacker drives at a smooth pace down a lane and the defender moves to his side without dispute. In the last third he can intercept a loose ball. Change papers when you get to the bottom.",
+    "Accompanies without removing the ball",
+    "The attacker drives at a smooth pace down a lane and the defender moves to his side without dispute. In the last third he can intercept a loose ball. Change roles when you get to the bottom.",
     "Learn to accompany without pushing or crossing the race."
   ],
   "cp-b43-031": [
     "Protect the way home",
-    "Two attackers advance towards a home zone and a defender is placed between the ball and destiny. You can change your position to the pass, without chasing both of you at the same time. After a point or theft is rotated.",
-    "look at the ball and destiny; Short steps, not launch."
+    "Two attackers advance towards a home zone and a defender is placed between the ball and destiny. You can change your position to the pass, without chasing both of you at the same time. After a point or winning possession is rotated.",
+    "Look at the ball and destiny; Short steps, not launch."
   ],
   "cp-b43-032": [
     "Two guardians help each other",
-    "Two attackers try to cross a door; Two defenders protect the passage. The closest accompanies the ball, the other is between the door and partner. If there are more players, they alternate turns or serve as support outside.",
-    "not go both behind the same ball; No contact."
+    "Two attackers try to cross a gate; Two defenders protect the passage. The closest accompanies the ball, the other is between the gate and partner. If there are more players, they alternate turns or serve as support outside.",
+    "Not go both behind the same ball; No contact."
   ],
   "cp-b43-033": [
-    "Close the door with the ball",
-    "Two teams play on two doors per background. When defending, the close player stands in front of the door closest to the ball and the others protect the other. Changed when retrieving or dialing.",
+    "Close the gate with the ball",
+    "Two teams play on two gates per background. When defending, the close player stands in front of the gate closest to the ball and the others protect the other. Changed when retrieving or dialing.",
     "Avoid sticking to the cones; defend with space."
   ],
   "cp-b43-034": [
@@ -2251,59 +2251,59 @@ window.CP_EN_LIBRARY = {
     "Anticipate the pass, not chase the partner's foot."
   ],
   "cp-b43-035": [
-    "two against one with a shot of choice",
-    "Two attackers advance towards two cone doors and an accompanying defender. The holder chooses to pass or throw a satin when a door is released. Rotate after every action; The others wait outside the lane.",
+    "Two against one with a shot of choice",
+    "Two attackers advance towards two cone gates and an accompanying defender. The holder chooses to pass or throw a ground pass when a gate is released. Rotate after every action; The others wait outside the lane.",
     "Do not shoot towards the defender; Wait free line."
   ],
   "cp-b43-036": [
     "Late partner shot",
-    "The pin drives on one side and expects a partner to reach a finishing mark. Send a satin pass backwards; The partner controls and knocks on the cone door. Rotate and toggle band.",
-    "The pin stays out of the shooting lane."
+    "The passer drives on one side and expects a partner to reach a finishing mark. Send a ground pass backwards; The partner controls and knocks on the cone gate. Rotate and toggle band.",
+    "The passer stays out of the shooting lane."
   ],
   "cp-b43-037": [
     "Shooting on goal after overcoming the rival cone",
-    "The player receives, surrounds a cone located in front of the shooting zone and finishes off a door. You can surround it on any side; The next one starts when the previous one moves away.",
-    "Check before turning and hitting satin."
+    "The player receives, surrounds a cone located in front of the shooting zone and finishes off a gate. You can surround it on any side; The next one starts when the previous one moves away.",
+    "Check before turning and hitting along the ground."
   ],
   "cp-b43-038": [
     "The pass from the bottom to the free partner",
-    "Two possible auctioneers wait on separate marks. A pin from the bottom chooses one and moves away; The chosen one controls and knocks on the door of cones. The other remains out of the shooting path. Rotate.",
+    "Two possible auctioneers wait on separate marks. A passer from the bottom chooses one and moves away; The chosen one controls and knocks on the cone gate. The other remains out of the shooting path. Rotate.",
     "They should not start both at the same time; identify the receiver."
   ],
   "cp-b43-039": [
-    "Pass to the side of the closed door",
+    "Pass to the side of the closed gate",
     "Two attackers have a shooting gate and a passing gate to the support. A defender accompanies the possessor: if he covers the shot, he passes the partner, who controls and finishes off from the side. Change roles each attempt.",
     "Without shooting the defender or running behind the shot."
   ],
   "cp-b43-040": [
     "Control and shooting from the side island",
-    "The receiver enters a side zone to control the pass; He comes out driving through the front mark and pulls satin to door. toggle left and right zones; The others rotate off the path.",
+    "The receiver enters a side zone to control the pass; He comes out driving through the front mark and pulls along the ground to gate. Toggle left and right zones; The others rotate off the path.",
     "First short touch and shoot only if the lane is clear."
   ],
   "cp-b43-041": [
     "Duel with a shot to a cone goal",
-    "The attacker receives a support and the defender leaves at two meters. Try to create space to hit a wide door; The defender can only intercept the loose ball. rotate in every action.",
-    "not finish off with the rival in front; Stop if there is contact."
+    "The attacker receives a support and the defender leaves at two meters. Try to create space to hit a wide gate; The defender can only intercept the loose ball. Rotate in every action.",
+    "Not finish off with the rival in front; Stop if there is contact."
   ],
   "cp-b43-042": [
     "Goal after pass back to the start",
-    "A plays towards B, which returns A to its starting mark. a Change the angle with a control and finish off the door. B moves away from the lane. Alternate side and roles.",
-    "The return does not have to be first class; satin shot."
+    "A plays towards B, which returns A to its starting mark. A Change the angle with a control and finish off the gate. B moves away from the lane. Alternate side and roles.",
+    "The return does not have to be first class; low shot."
   ],
   "cp-b43-043": [
     "The Friends' goal",
     "Two small teams play at the gates of cones. The goal is worth if the marker had received a pass from a teammate during that possession; A fixed number of passes is not required. Wild if odd.",
-    "encourage sharing; Restart without discussion."
+    "Encourage sharing; Restart without discussion."
   ],
   "cp-b43-044": [
     "Party with welcome areas",
-    "Two teams play on doors. Each has a side shelter where the receiver can control for two seconds without opposition. You must return to the field after passing. It is not allowed to store the ball there.",
+    "Two teams play on gates. Each has a side shelter where the receiver can control for two seconds without opposition. You must return to the field after passing. It is not allowed to store the ball there.",
     "Respect the area and do not block your departure."
   ],
   "cp-b43-045": [
     "Soccer with color referee",
-    "Two teams play on two doors per background; The trainer shows a sign indicating which of the two doors is currently worth. The equipment can keep if the road is closed. Change signal only with set pieces.",
-    "explain with demonstration; Do not punish mistakes of choice."
+    "Two teams play on two gates per background; The trainer shows a sign indicating which of the two gates is currently worth. The equipment can keep if the road is closed. Change signal only with set pieces.",
+    "Explain with demonstration; Do not punish mistakes of choice."
   ],
   "cp-b43-046": [
     "The row of traveling countries",
@@ -2312,7 +2312,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b43-047": [
     "The great journey through seasons",
-    "Each zone has three challenges: driving through a curve, passing a partner and knocking on a door. Groups of four to seven alternate in turns; All complete all three challenges before starting another round.",
+    "Each zone has three challenges: driving through a curve, passing a partner and knocking on a gate. Groups of four to seven alternate in turns; All complete all three challenges before starting another round.",
     "Keep shot and step between stations."
   ],
   "cp-b43-048": [
@@ -2322,12 +2322,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b43-049": [
     "Challenge of the three friends",
-    "Two attackers and a defender play at crossing a door. At the end, the defender becomes an attacker, one of the attackers goes on to defend and another rests an action or help as a passer. They add collective points for each role completed.",
+    "Two attackers and a defender play at crossing a gate. At the end, the defender becomes an attacker, one of the attackers goes on to defend and another rests an action or help as a passer. They add collective points for each role completed.",
     "They all test all the roles, without classifying winners."
   ],
   "cp-b43-050": [
     "The square of passes and duels",
-    "Two small teams play on doors. When the ball comes out, it restarts from one of two marks; An attacker and a defender start a brief duel and the others join after the first pass. Change starters at each reboot.",
+    "Two small teams play on gates. When the ball comes out, it restarts from one of two marks; An attacker and a defender start a brief duel and the others join after the first pass. Change starters at each reboot.",
     "Defender separated party; Everyone participates again."
   ],
   "cp-b44-001": [
@@ -2351,7 +2351,7 @@ window.CP_EN_LIBRARY = {
     "Very smooth rhythm, breaks as needed and without adding fatigue."
   ],
   "cp-b44-005": [
-    "the ankle round",
+    "The ankle round",
     "Each child is placed in a brand with personal space. Alternate three comfortable heel lifts, three slow steps and stop the ball with the plant. Rest freely and change your feet.",
     "Very smooth rhythm, breaks as needed and without adding fatigue."
   ],
@@ -2372,12 +2372,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b44-009": [
     "Arm mobility with ball delivery",
-    "With set pieces next to a cone, each couple makes two comfortable movements of arms. One picks up the ball with his hands and gives it to the other walking. Alternate delivery and mobility without launching it.",
+    "With set pieces next to a cone, each pair makes two comfortable movements of arms. One picks up the ball with his hands and gives it to the other walking. Alternate delivery and mobility without launching it.",
     "Very smooth rhythm, breaks as needed and without adding fatigue."
   ],
   "cp-b44-010": [
     "Pass and pause in the imaginary bank",
-    "In groups, make a low pass to a partner and walk to an outside rest mark. re-participate when you are comfortable; There is always a free receiver. There is no defender.",
+    "In groups, make a low pass to a partner and walk to an outside rest mark. Re-participate when you are comfortable; There is always a free receiver. There is no defender.",
     "Very smooth rhythm, breaks as needed and without adding fatigue."
   ],
   "cp-b44-011": [
@@ -2387,12 +2387,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b44-012": [
     "Final delivery without opposition",
-    "form separate groups. Each child receives the set pieces, walks towards the next partner and leaves it at his feet. Go back on the outside. Repeat with breaks as needed.",
+    "Form separate groups. Each child receives the set pieces, walks towards the next partner and leaves it at his feet. Go back on the outside. Repeat with breaks as needed.",
     "Very smooth rhythm, breaks as needed and without adding fatigue."
   ],
   "cp-b44-013": [
     "The start from the house in the background",
-    "A starter located in a bottom zone delivers a satin to one of two open supports. The receiver controls and leads to a free door. No defense at first; Rotate starter and supports.",
+    "A starter located in a bottom zone delivers a ground pass to one of two open supports. The receiver controls and leads to a free gate. No defense at first; Rotate starter and supports.",
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-014": [
@@ -2402,7 +2402,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b44-015": [
     "The support moves away from the cone",
-    "A cone represents a rival. The receiver starts near him, moves to the side and receives from the initiator located in the background. Then drive to an advanced mark. Change papers each action.",
+    "A cone represents a rival. The receiver starts near him, moves to the side and receives from the initiator located in the background. Then drive to an advanced mark. Change roles each action.",
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-016": [
@@ -2411,8 +2411,8 @@ window.CP_EN_LIBRARY = {
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-017": [
-    "The defender chooses a door",
-    "Two attackers and a defender. The initiator passes to his partner and both advance towards one of two doors. The defender occupies a door at the beginning and only intercepts after the first control. Rotate.",
+    "The defender chooses a gate",
+    "Two attackers and a defender. The initiator passes to his partner and both advance towards one of two gates. The defender occupies a gate at the beginning and only intercepts after the first control. Rotate.",
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-018": [
@@ -2421,13 +2421,13 @@ window.CP_EN_LIBRARY = {
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-019": [
-    "The doorman has a friend on each side",
-    "A player acts as a starter with his feet from a background zone; Two companions open and a room is offered in front. The initiator chooses a support and the team reaches the room with passes. Doormen available can assume the start.",
+    "The goalkeeper has a friend on each side",
+    "A player acts as a starter with his feet from a background zone; Two companions open and a room is offered in front. The initiator chooses a support and the team reaches the room with passes. Goalkeepers available can assume the start.",
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-020": [
-    "Exit door after a side pass",
-    "The initiator passes to a partner in a side lane. This can drive through a nearby door or pass to a central support that advances through another door. Practice both paths, with rotation.",
+    "Exit gate after a side pass",
+    "The initiator passes to a partner in a side lane. This can drive through a nearby gate or pass to a central support that advances through another gate. Practice both paths, with rotation.",
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-021": [
@@ -2437,12 +2437,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b44-022": [
     "Restart with support that changes sides",
-    "A starter waits with set pieces. A partner walks from one side to the other ahead of him and asks for the pass when he reaches the free mark. connect with a third more advanced support. alternate sense.",
+    "A starter waits with set pieces. A partner walks from one side to the other ahead of him and asks for the pass when he reaches the free mark. Connect with a third more advanced support. Alternate sense.",
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-023": [
     "Get out of the area without chasing the ball",
-    "Two small teams and a start zone per bottom. When rebooting, the possessor's companions must separate and offer two lines if possible. The rival waits outside the area until the first pass. point when receiving in the other half.",
+    "Two small teams and a start zone per bottom. When rebooting, the possessor's companions must separate and offer two lines if possible. The rival waits outside the area until the first pass. Point when receiving in the other half.",
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-024": [
@@ -2451,8 +2451,8 @@ window.CP_EN_LIBRARY = {
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-025": [
-    "Three start doors",
-    "Place three doors in the middle strip. The initiator passes to a colleague who offers himself near a free door; The receiver crosses leading and delivers to the support of the fund. Change door and roles.",
+    "Three start gates",
+    "Place three gates in the middle strip. The initiator passes to a colleague who offers himself near a free gate; The receiver crosses leading and delivers to the support of the fund. Change gate and roles.",
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-026": [
@@ -2461,64 +2461,64 @@ window.CP_EN_LIBRARY = {
     "Give time to look and offer support; Rasos and contactless passes."
   ],
   "cp-b44-027": [
-    "get closer and stop in two steps",
-    "A holder has set pieces. The defender approaches walking from a mark, stops at two steps and accompanies when the attacker begins to drive. There is no robbery during the first attempts. Rotate.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Get closer and stop in two steps",
+    "A holder has set pieces. The defender approaches walking from a mark, stops at two steps and accompanies when the attacker begins to drive. There is no winning possession during the first attempts. Rotate.",
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-028": [
     "The guardian arrives when the ball rolls",
     "The owners go outside. The defender only approaches the receiver while the ball is rolling and stops within a meter. You can intercept slow passes without contact; change every 45 seconds.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-029": [
-    "accompanies towards the outer line",
-    "The attacker drives to a door. The defender starts inside and accompanies with side steps to invite him to go outside. The attacker can change direction; No input or contact.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Accompanies towards the outer line",
+    "The attacker drives to a gate. The defender starts inside and accompanies with side steps to invite him to go outside. The attacker can change direction; No input or contact.",
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-030": [
     "A friend presses and another waits",
-    "An attacker receives in front of two defenders; The closest accompanies and the second protects the door. If the attacker switches sides, they exchange functions. It is rotated after every action, no inputs.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "An attacker receives in front of two defenders; The closest accompanies and the second protects the gate. If the attacker switches sides, they exchange functions. It is rotated after every action, no inputs.",
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-031": [
-    "to sound, approach without touching",
+    "To sound, approach without touching",
     "In each zone two possessors and a defender wait apart. When the coach gives a signal, the defender approaches the one who has the ball; The second sound returns to its mark. Holders can go over at a smooth pace.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-032": [
     "Follow the line of the pass",
     "A defender stands in the middle of the holders. Every time a pass comes out, try to move towards its path to intercept. If you are late, go back to the center; It does not run to the receiver.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-033": [
     "The first defender changes when receiving",
     "Two small teams play to conserve. As the ball passes, the closest defender to the new receiver takes the reference and the previous one separates. When you recover, they change roles. Wild if odd.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-034": [
     "Protects the center and accompanies outside",
-    "Two attackers look for a door in the background. The defender begins between both exits and is oriented towards the possessor to make it difficult to pass to the center. If it is left behind, let the action finish. Rotate.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Two attackers look for a gate in the background. The defender begins between both exits and is oriented towards the possessor to make it difficult to pass to the center. If it is left behind, let the action finish. Rotate.",
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-035": [
-    "step forward when the ball moves away",
-    "The attacker drives down a lane; If he lets the ball move away, the defender can intercept it from his mark without entering the body. If it is controlled, accompany. change after each journey.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Step forward when the ball moves away",
+    "The attacker drives down a lane; If he lets the ball move away, the defender can intercept it from his mark without entering the body. If it is controlled, accompany. Change after each journey.",
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-036": [
     "Two defenders protect a house",
-    "Two attackers try to receive in a house area. Two defenders share the ball and home; When the holder changes, they communicate to exchange. the rest rotate as support or in subsequent actions.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Two attackers try to receive in a house area. Two defenders share the ball and home; When the holder changes, they communicate to exchange. The rest rotate as support or in subsequent actions.",
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-037": [
     "The ball signal in band",
-    "Two teams retain. If the ball reaches the outer lane, the close defender accompanies and a teammate remains inside protecting the center. After theft, the paper is changed; Wild if odd.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "Two teams retain. If the ball reaches the outer lane, the close defender accompanies and a teammate remains inside protecting the center. After winning possession, the paper is changed; Wild if odd.",
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-038": [
     "Rondo with defender's rest",
-    "The holders retain with free touches. The defender works for 30 seconds trying to intercept and then rests outside while another occupies his role. The defense is not prolonged for not getting robbery.",
-    "accompany and intercept without contact; Brief efforts and extensive pauses."
+    "The holders retain with free touches. The defender works for 30 seconds trying to intercept and then rests outside while another occupies his role. The defense is not prolonged for not getting winning possession.",
+    "Accompany and intercept without contact; Brief efforts and extensive pauses."
   ],
   "cp-b44-039": [
     "Throw-in towards the feet",
@@ -2532,22 +2532,22 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b44-041": [
     "Corner for pass to close partner",
-    "From a corner of cones, the pitcher passes to the close partner. This controls and leads to a cone side door, without first finishing. Change corner and papers. No opposition to the beginning.",
+    "From a corner of cones, the pitcher passes to the close partner. This controls and leads to a cone side gate, without first finishing. Change corner and roles. No opposition to the beginning.",
     "Respect the rules of the category, use passes and avoid contact or hits with children in front of you."
   ],
   "cp-b44-042": [
     "Raso corner to the partner from outside",
-    "The pitcher plays low from the corner to a support outside the shooting zone. The support stops the ball and passes it to a cone door. The others wait outside the lane; Rotate.",
+    "The pitcher plays low from the corner to a support outside the shooting zone. The support stops the ball and passes it to a cone gate. The others wait outside the lane; Rotate.",
     "Respect the rules of the category, use passes and avoid contact or hits with children in front of you."
   ],
   "cp-b44-043": [
     "Lack of precision without barrier",
-    "With set pieces at a comfortable distance, each player attempts to hit a satin door towards a cone door. recover only with the free lane. Alternate side and distance according to level. Children are not placed in front.",
+    "With set pieces at a comfortable distance, each player attempts to hit a ground pass gate towards a cone gate. Recover only with the free lane. Alternate side and distance according to level. Children are not placed in front.",
     "Respect the rules of the category, use passes and avoid contact or hits with children in front of you."
   ],
   "cp-b44-044": [
     "Short foul and receiver control",
-    "A pitcher passes a partner located three or four meters away; It controls and leads to a door. Repeat with support on both sides. The others alternate as punches.",
+    "A pitcher passes a partner located three or four meters away; It controls and leads to a gate. Repeat with support on both sides. The others alternate as punches.",
     "Respect the rules of the category, use passes and avoid contact or hits with children in front of you."
   ],
   "cp-b44-045": [
@@ -2561,18 +2561,18 @@ window.CP_EN_LIBRARY = {
     "Respect the rules of the category, use passes and avoid contact or hits with children in front of you."
   ],
   "cp-b44-047": [
-    "Defend the corner by looking at the ball and door",
-    "A pitcher rehearses a low pass from the corner to a support. Two defenders stand between the ball and the cone door, look at the pitcher and accompany the movement of the ball without playing it. Change roles.",
+    "Defend the corner by looking at the ball and gate",
+    "A pitcher rehearses a low pass from the corner to a support. Two defenders stand between the ball and the cone gate, look at the pitcher and accompany the movement of the ball without playing it. Change roles.",
     "Respect the rules of the category, use passes and avoid contact or hits with children in front of you."
   ],
   "cp-b44-048": [
     "Throw-in and security return",
-    "A player restarts from the band according to their rules. The receiver controls, waits for the punch to return to the field and returns satin. The two advance together to a mark; Rotate.",
+    "A player restarts from the band according to their rules. The receiver controls, waits for the punch to return to the field and returns along the ground. The two advance together to a mark; Rotate.",
     "Respect the rules of the category, use passes and avoid contact or hits with children in front of you."
   ],
   "cp-b44-049": [
-    "Restart from missing with two doors",
-    "With set pieces, the pitcher decides to move on to a support or knock on a two-door free door. Support waits outside of the shooting paths. Alternate roles without a human barrier.",
+    "Restart from missing with two gates",
+    "With set pieces, the pitcher decides to move on to a support or knock on a two-gate free gate. Support waits outside of the shooting paths. Alternate roles without a human barrier.",
     "Respect the rules of the category, use passes and avoid contact or hits with children in front of you."
   ],
   "cp-b44-050": [
@@ -2583,266 +2583,266 @@ window.CP_EN_LIBRARY = {
   "cp-b45-001": [
     "Five-step statues and exits",
     "In separate lanes, depart from standing to a signal and performing five agile steps up to a mark; Brake progressively and walk back. Up to six attempts per child, with at least 60 seconds of recovery.",
-    "short progressions, no maximum sprints; Full recovery, free braking and no competition."
+    "Short progressions, no maximum sprints; Full recovery, free braking and no competition."
   ],
   "cp-b45-002": [
     "The coach's arrow",
     "Respond to a gesture left or right traveling 4–5 m at agile and controlled pace. Brake before the limit and walk back. One person per zone, up to six attempts, with a minute off.",
-    "short progressions, no maximum sprints; Full recovery, free braking and no competition."
+    "Short progressions, no maximum sprints; Full recovery, free braking and no competition."
   ],
   "cp-b45-003": [
     "Animal traffic light exit",
-    "walk like a chosen animal; At the signal, take four or five quick steps forward and decelerate. Own lanes, up to six attempts per child, resting at least 60 seconds.",
-    "short progressions, no maximum sprints; Full recovery, free braking and no competition."
+    "Walk like a chosen animal; At the signal, take four or five quick steps forward and decelerate. Own lanes, up to six attempts per child, resting at least 60 seconds.",
+    "Short progressions, no maximum sprints; Full recovery, free braking and no competition."
   ],
   "cp-b45-004": [
     "The hand that gives the exit",
-    "A child shows an open hand when his partner is ready; This makes an agile exit of 5 m to a cone and brakes afterwards. change roles; Up to six outings per child with a minute off.",
-    "short progressions, no maximum sprints; Full recovery, free braking and no competition."
+    "A child shows an open hand when his partner is ready; This makes an agile exit of 5 m to a cone and brakes afterwards. Change roles; Up to six outings per child with a minute off.",
+    "Short progressions, no maximum sprints; Full recovery, free braking and no competition."
   ],
   "cp-b45-005": [
     "Agile steps between three stripes",
-    "Three separate marks one meter. Go through them with natural agile steps, continue three meters and brake with free space. one per lane, without stopwatch or jumps; Walking back, up to six attempts and 60 seconds of recovery.",
-    "short progressions, no maximum sprints; Full recovery, free braking and no competition."
+    "Three separate marks one meter. Go through them with natural agile steps, continue three meters and brake with free space. One per lane, without stopwatch or jumps; Walking back, up to six attempts and 60 seconds of recovery.",
+    "Short progressions, no maximum sprints; Full recovery, free braking and no competition."
   ],
   "cp-b45-006": [
     "Departure to the chosen number",
-    "Two doors numbered. At the voice of the coach, travel 5 m towards the indicated door, decelerate and exit outside. one person per zone; up to six attempts and 60 seconds between them.",
-    "short progressions, no maximum sprints; Full recovery, free braking and no competition."
+    "Two gates numbered. At the voice of the coach, travel 5 m towards the indicated gate, decelerate and exit outside. One person per zone; up to six attempts and 60 seconds between them.",
+    "Short progressions, no maximum sprints; Full recovery, free braking and no competition."
   ],
   "cp-b45-007": [
     "Reaction to the coach's ball",
     "The coach or a support rolls a ball slowly down a free lane. The child leaves from a mark to one side and reaches it after 4–6 m of progression, stops it and returns on foot. One child per turn, up to six attempts, 60–90 seconds of recovery.",
-    "short progressions, no maximum sprints; Full recovery, free braking and no competition."
+    "Short progressions, no maximum sprints; Full recovery, free braking and no competition."
   ],
   "cp-b45-008": [
     "The crane picks up the ball",
-    "Each child has a ball on the floor. He flexes hips and knees comfortably, picks it up with both hands, and leaves it again. Perform 4–6 quiet repetitions in each batch, up to three batches with one minute of rest.",
-    "technique and control, without external loads or failing; Stop if pain appears."
+    "Each child has a ball on the floor. He flexes hips and knees comfortably, picks it up with both hands, and leaves it again. Perform 4–6 quiet repetitions in each set, up to three sets with one minute of rest.",
+    "Technique and control, without external loads or failing; Stop if pain appears."
   ],
   "cp-b45-009": [
-    "explorers bridge",
-    "On a clean and comfortable surface, each child lying on their backs with bent knees gently raises the hip and lowers. Do 4–6 reps without pain, up to three batches with a minute off. No loads or competition.",
-    "technique and control, without external loads or failing; Stop if pain appears."
+    "Explorers bridge",
+    "On a clean and comfortable surface, each child lying on their backs with bent knees gently raises the hip and lowers. Do 4–6 reps without pain, up to three sets with a minute off. No loads or competition.",
+    "Technique and control, without external loads or failing; Stop if pain appears."
   ],
   "cp-b45-010": [
-    "own palm pushes",
-    "Each child gathers their own palms in front of the chest and gently presses for 3 seconds while breathing; Relax your arms. The partner supervises and then changes. Four repetitions per batch, up to three batches and a minute's pause.",
-    "technique and control, without external loads or failing; Stop if pain appears."
+    "Own palm pushes",
+    "Each child gathers their own palms in front of the chest and gently presses for 3 seconds while breathing; Relax your arms. The partner supervises and then changes. Four repetitions per set, up to three sets and a minute's pause.",
+    "Technique and control, without external loads or failing; Stop if pain appears."
   ],
   "cp-b45-011": [
     "Flamenco balance with delivery",
-    "A child maintains balance on one leg for 3–5 seconds and gently receives a ball from his partner. Support both feet before returning it. three attempts per leg, alternating roles; up to three batches and a minute pause.",
-    "technique and control, without external loads or failing; Stop if pain appears."
+    "A child maintains balance on one leg for 3–5 seconds and gently receives a ball from his partner. Support both feet before returning it. Three attempts per leg, alternating roles; up to three sets and a minute pause.",
+    "Technique and control, without external loads or failing; Stop if pain appears."
   ],
   "cp-b45-012": [
-    "small steps without stairs",
-    "On flat ground, step forward, flex both knees slightly and return. Alternate legs, four repetitions per side; Up to three batches with a minute of rest. The marks indicate where to support, without jumping or using weights.",
-    "technique and control, without external loads or failing; Stop if pain appears."
+    "Small steps without stairs",
+    "On flat ground, step forward, flex both knees slightly and return. Alternate legs, four repetitions per side; Up to three sets with a minute of rest. The marks indicate where to support, without jumping or using weights.",
+    "Technique and control, without external loads or failing; Stop if pain appears."
   ],
   "cp-b45-013": [
     "The stable table with four supports",
-    "On comfortable surface, adopt four props and raise one hand for two seconds; support and change. Make four per side, up to three batches with a minute's pause. Facilitate by keeping both hands supported if you lose stability.",
-    "technique and control, without external loads or failing; Stop if pain appears."
+    "On comfortable surface, adopt four props and raise one hand for two seconds; support and change. Make four per side, up to three sets with a minute's pause. Facilitate by keeping both hands supported if you lose stability.",
+    "Technique and control, without external loads or failing; Stop if pain appears."
   ],
   "cp-b45-014": [
     "Standing tips to reach the sky",
-    "Stand with personal space, gently raise heels and return to the ground; Six repetitions with stable close support if necessary. Up to three batches with a minute of rest. No rebounds or races.",
-    "technique and control, without external loads or failing; Stop if pain appears."
+    "Stand with personal space, gently raise heels and return to the ground; Six repetitions with stable close support if necessary. Up to three sets with a minute of rest. No rebounds or races.",
+    "Technique and control, without external loads or failing; Stop if pain appears."
   ],
   "cp-b45-015": [
     "Soccer walk on the circuit",
-    "Driving at a comfortable pace around a wide circuit. After 60 seconds, walk for 60 seconds. Alternate up to six batches according to response; Being able to always speak and stop when you need.",
-    "conversational pace; Free rest, water available and no added fatigue."
+    "Driving at a comfortable pace around a wide circuit. After 60 seconds, walk for 60 seconds. Alternate up to six sets according to response; Being able to always speak and stop when you need.",
+    "Conversational pace; Free rest, water available and no added fatigue."
   ],
   "cp-b45-016": [
     "Street passes without races",
-    "Move in pairs walking or jogging very softly while passing the ball. 60-second batches with 60 seconds of walking; up to six batches adjusted to the child. No competition.",
-    "conversational pace; Free rest, water available and no added fatigue."
+    "Move in pairs walking or jogging very softly while passing the ball. 60-second sets with 60 seconds of walking; up to six sets adjusted to the child. No competition.",
+    "Conversational pace; Free rest, water available and no added fatigue."
   ],
   "cp-b45-017": [
     "Tranquil Explorers Route",
-    "Go through three stations walking or jogging gently: driving, going to a support and surrounding a cone. Keep conversational pace 60 seconds and walk a minute before repeating, up to six batches.",
-    "conversational pace; Free rest, water available and no added fatigue."
+    "Go through three stations walking or jogging gently: driving, going to a support and surrounding a cone. Keep conversational pace 60 seconds and walk a minute before repeating, up to six sets.",
+    "Conversational pace; Free rest, water available and no added fatigue."
   ],
   "cp-b45-018": [
     "The relay without a marker",
     "In pairs in a group, one gently drives 45–60 seconds down a lane back and forth; The other walks outside and then exchanges. Up to six shifts per child, without measuring speed and with extra free rest.",
-    "conversational pace; Free rest, water available and no added fatigue."
+    "Conversational pace; Free rest, water available and no added fatigue."
   ],
   "cp-b45-019": [
     "Return of the four signals",
-    "circulate in the same direction by four marks; In two sections walk and in two jog very soft without the ball. batches of 60 seconds and one minute pause, up to six repetitions. Adjust to heat and fatigue.",
-    "conversational pace; Free rest, water available and no added fatigue."
+    "Circulate in the same direction by four marks; In two sections walk and in two jog very soft without the ball. Sets of 60 seconds and one minute pause, up to six repetitions. Adjust to heat and fatigue.",
+    "Conversational pace; Free rest, water available and no added fatigue."
   ],
   "cp-b45-020": [
     "Support and conversation circuit",
-    "in groups, pass and move to free support at a soft pace; Continue 60 seconds, then walk and drink if necessary for a minute. up to six batches; Do not increase speed to fill the block.",
-    "conversational pace; Free rest, water available and no added fatigue."
+    "In groups, pass and move to free support at a soft pace; Continue 60 seconds, then walk and drink if necessary for a minute. Up to six sets; Do not increase speed to fill the block.",
+    "Conversational pace; Free rest, water available and no added fatigue."
   ],
   "cp-b45-021": [
     "Orientation triangle before pass",
-    "In trios, the receiver looks before receiving, directs control towards the third player and passes. rotate following his pass. Start walking and progress to a gentle jog; With four or five, double one position.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "In trios, the receiver looks before receiving, directs control towards the third player and passes. Rotate following his pass. Start walking and progress to a gentle jog; With four or five, double one position.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-022": [
     "Mobility with lane and pass changes",
     "Advance in parallel lanes with smooth passes. At the signal, stop the ball and change lanes walking through opposite ends. Add comfortable ankle and hip movements on your way back.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-023": [
     "Progressive rhombus without opposition",
     "Four players occupy a rhombus, pass to their neighbor and move to the position that leaves free. If there is fifth, wait as an alternate receiver. Change direction every minute; progressive rate.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-024": [
     "Reactive mobility with the ball in pairs",
     "A drives gently and B moves in his lane. When A stops the ball, B performs two lateral steps and offers to receive. They exchange roles; No maximum races.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-025": [
     "Controlled with support that is hidden",
     "The receiver separates from a cone that represents a rival. It receives from A and orients towards B, which can move through two marks. Choose the free line and go. Rotate A, receiver and B.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-026": [
     "Pass and uncheck crossless without ball",
     "A goes to B and stands out from the outside; C occupies the space left by A. B Choose to return A or connect to C depending on availability. Rotate without crossing paths.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-027": [
-    "first touch to overcome a line",
-    "The receiver waits behind a line of cones. Receive satin, directs the first touch towards a side door and delivers to the background support. Change side and rotate positions.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "First touch to overcome a line",
+    "The receiver waits behind a line of cones. Receive satin, directs the first touch towards a side gate and delivers to the background support. Change side and rotate positions.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-028": [
     "Wall with defender closing the return",
-    "A plays towards B; A defender accompanies and tries to close the return. A can be unchecked at another height or B retain and seek outer support. Rotate papers every action.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "A plays towards B; A defender accompanies and tries to close the return. A can be unchecked at another height or B retain and seek outer support. Rotate roles every action.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-029": [
     "Rondo with internal receiver and relay",
     "Three or more holders retain with a defender; One is offered inside. When it receives, it goes to an outside and occupies its position, while it enters the center. Defend by interception and rotate.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-030": [
-    "conservation with superiority of fixed support",
-    "Two small teams and a fixed neutral support in a band. The possessing team can use it to get out of pressure, but the next pass enters the field. rotate neutral; With four players use three holders and one defender.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Conservation with superiority of fixed support",
+    "Two small teams and a fixed neutral support in a band. The possessing team can use it to get out of pressure, but the next pass enters the field. Rotate neutral; With four players use three holders and one defender.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-031": [
-    "three sectors with support step",
+    "Three sectors with support step",
     "Divide the land into three stripes. The teams retain freely; To add a point they must receive in two different strips in consecutive passes. After passing, offer support in a neighboring strip. Wild if odd.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-032": [
-    "Change of orientation with two external supports",
-    "Two small teams retain with two neutral supports, one in each band. score by connecting both within a possession. With four or five players use a defender and the rest holders; Rotate supports.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Switch of play with two external supports",
+    "Two small teams retain with two neutral supports, one in each band. Score by connecting both within a possession. With four or five players use a defender and the rest holders; Rotate supports.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-033": [
     "Attempt after rupture at the cone's back",
-    "A support receives from A. The auctioneer starts at the height of a cone, stands out diagonally and receives a low pass to space. Controls and ends at the door of cones. Rotate, without shooting with anyone in front.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "A support receives from A. The auctioneer starts at the height of a cone, stands out diagonally and receives a low pass to space. Controls and ends at the cone gate. Rotate, without shooting with anyone in front.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-034": [
-    "two against one with delayed support",
-    "Two attackers advance before a defender; Additional support can return the ball if the shot is closed. Finish at the door of cones when there is space. If there are four players, everyone participates; With more, rotate.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Two against one with delayed support",
+    "Two attackers advance before a defender; Additional support can return the ball if the shot is closed. Finish at the cone gate when there is space. If there are four players, everyone participates; With more, rotate.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-035": [
     "Cross pass and arrival from second lane",
-    "The pin leads on the side and sends a side to a partner who enters from the opposite lane. The receiver controls and finishes off a free door. Alternate bands and separate pickup.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "The passer leads on the side and sends a side to a partner who enters from the opposite lane. The receiver controls and finishes off a free gate. Alternate bands and separate pickup.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-036": [
     "Finish after a face support",
-    "A goes to B located with his back to a door. B returns C, which comes from another height and controls to finish off. B stands apart before the shot. Rotate the three papers and alternate profile.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "A goes to B located with his back to a gate. B returns C, which comes from another height and controls to finish off. B stands apart before the shot. Rotate the three roles and alternate profile.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-037": [
     "Start with triangle and reference rival",
-    "The initiator plays with two staggered supports against an accompanying defender. look for the free receiver to overcome the center line; If it closes, return and change side. Rotate all.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "The initiator plays with two staggered supports against an accompanying defender. Look for the free receiver to overcome the center line; If it closes, return and change side. Rotate all.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-038": [
-    "exit with a support that fixes the defender",
-    "two builders and a defender; One offers himself inside and attracts the defender while the other decides to drive or move into free space. Add background support if there is a fourth player. Rotate.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Exit with a support that fixes the defender",
+    "Two builders and a defender; One offers himself inside and attracts the defender while the other decides to drive or move into free space. Add background support if there is a fourth player. Rotate.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-039": [
     "Output of three zones with profile change",
     "Two small teams alternate start from the bottom. The possessor seeks support in the second zone and another in the third; It is allowed to return if there is no line. With four players, three builders and one defender. Rotate.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-040": [
     "Reboot with inner support and spaciousness",
     "Four builders: initiator, central support and two open. The initiator looks for the central if it is free; This connects with one of the sides. A reference defender can join if there are five players. Rotate.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-041": [
-    "Free side robbery and attack",
-    "Two small teams retain. After recovering, the new owner looks at which of the two back doors is free and decides to pass or drive. If there is no option, keep. Restart after crossing.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Free side winning possession and attack",
+    "Two small teams retain. After recovering, the new owner looks at which of the two back gates is free and decides to pass or drive. If there is no option, keep. Restart after crossing.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-042": [
-    "from loss to protection of the central zone",
+    "From loss to protection of the central zone",
     "Conservation game with central stripe. By losing the ball, the closest player accompanies the possessor and the others relocate between the ball and his own goal. After recovering, seek free support.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-043": [
     "Recovery and first pass backwards",
-    "After theft in conservation, the new team has a security support located behind the ball. You can use it to escape pressure and progress afterwards. with even number alternate support and short rest; With four, play two against two and allow a pass between teammates.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "After winning possession in conservation, the new team has a security support located behind the ball. You can use it to escape pressure and progress afterwards. With even number alternate support and short rest; With four, play two against two and allow a pass between teammates.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-044": [
     "Pressure oriented by the receiver profile",
-    "Two small teams retain. The next defender observes where the receiver orients him and accompanies him to the side, without entry. Another partner protects the pass to the center. Change roles after theft.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Two small teams retain. The next defender observes where the receiver orients him and accompanies him to the side, without entry. Another partner protects the pass to the center. Change roles after winning possession.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-045": [
     "Two pressure supports before reset",
-    "The attacking team starts from the bottom. Two defenders wait outside: one accompanies the first receiver and the other protects the inner pass. others maintain coverage distance. Rotate after each exit.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "The attacking team starts from the bottom. Two defenders wait outside: one accompanies the first receiver and the other protects the inner pass. Others maintain coverage distance. Rotate after each exit.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-046": [
     "Diagonal coverage in duel of two against two",
-    "Two attackers try to go through a door. One defender accompanies the possessor and the other is slightly behind and towards the center. If you change the side of the ball, they exchange references. Rotate without contact.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Two attackers try to go through a gate. One defender accompanies the possessor and the other is slightly behind and towards the center. If you change the side of the ball, they exchange references. Rotate without contact.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-047": [
     "Protection of two goals with tilt",
-    "Two teams play on two doors per background. By moving the ball to a band, the defenders adjust their position together without leaving the opposing door. The team that steals progresses to the other fund.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Two teams play on two gates per background. By moving the ball to a band, the defenders adjust their position together without leaving the opposing gate. The team that steals progresses to the other fund.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-048": [
-    "Satin corner with external security support",
+    "Low corner with external security support",
     "The pitcher plays short to a support that can return or pass a third player out of the shooting zone. This ends only with clear path. Rotate, respecting the rules of the category.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-049": [
     "Match with extra point for support behind",
-    "Two small teams play at the gates of cones. The goal always counts; A point is added if they used a security support behind and then progressed. wild if odd; Do not impose a pass back.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Two small teams play at the gates of cones. The goal always counts; A point is added if they used a security support behind and then progressed. Wild if odd; Do not impose a pass back.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b45-050": [
     "Match with change of attack zone",
-    "two longitudinal lanes. Two teams play on two doors per background; They can mark on anyone. If a lane is closed, you are encouraged to switch sides. No touch limit.",
-    "promote decision and support; Adapt opposition and avoid dangerous contacts."
+    "Two longitudinal lanes. Two teams play on two gates per background; They can mark on anyone. If a lane is closed, you are encouraged to switch sides. No touch limit.",
+    "Promote decision and support; Adapt opposition and avoid dangerous contacts."
   ],
   "cp-b46-001": [
     "Attack to near post after outside driving",
-    "An attacker drives by band to a mark and trims in to finish Satin to the near post. the goalkeeper centered part; Alternate bands and roles. One active shot at a time.",
+    "An attacker drives by band to a mark and trims in to finish along the ground to the near post. The goalkeeper centered part; Alternate bands and roles. One active shot at a time.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-002": [
-    "AUCTION TO THE far post WITH GOALKEEPER",
-    "The pin plays from the side to the finisher, which he controls away from the defending cone and chooses the far post if he is free. toggle side; pin out of the shot.",
+    "Far-post finishing with a goalkeeper",
+    "The passer plays from the side to the finisher, which he controls away from the defending cone and chooses the far post if he is free. Toggle side; passer out of the shot.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-003": [
     "Diagonal pass and shot with delayed opposition",
-    "A pin connects with a profiled attacker. The defender starts two meters behind and can intercept after the first touch. The attacker finishes off only with free line. Rotate after each attempt.",
+    "A passer connects with a profiled attacker. The defender starts two meters behind and can intercept after the first touch. The attacker finishes off only with free line. Rotate after each attempt.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-004": [
@@ -2857,42 +2857,42 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b46-006": [
     "Shot after third man with goal",
-    "A goes to B; b Discharge to C coming from another height. C controls and finishes before the goalkeeper. A and B leave the lane before hitting. Rotate the three papers.",
+    "A goes to B; b Discharge to C coming from another height. C controls and finishes before the goalkeeper. A and B leave the lane before hitting. Rotate the three roles.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-007": [
     "Attacker decides against goalkeeper who adjusts angle",
-    "The attacker drives from one of two marks and the doorman relocates to his area without leaving at his feet. The attacker observes and finishes free space. Rotate by turns and recover the ball with signal.",
+    "The attacker drives from one of two marks and the goalkeeper relocates to his area without leaving at his feet. The attacker observes and finishes free space. Rotate by turns and recover the ball with signal.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-008": [
     "Attack after pass with alternate arrival",
-    "The pin reaches the bottom line and goes back to one of two turn-pointers, never together. The chosen one controls and throws into goal. Alternate side and roles.",
+    "The passer reaches the bottom line and goes back to one of two turn-pointers, never together. The chosen one controls and throws into goal. Alternate side and roles.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-009": [
-    "Three attackers and two doors against two",
-    "Three attackers try to finish in a two-door cone against two defenders. If there are four players, make 2 against 1 plus rotary support. low shot only with free trajectory; Rotate after each action.",
+    "Three attackers and two gates against two",
+    "Three attackers try to finish in a two-gate cone against two defenders. If there are four players, make 2 against 1 plus rotary support. Low shot only with free trajectory; Rotate after each action.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-010": [
     "Band pass with two finishing zones",
-    "The pin drives on the outside and the finisher chooses a near or far mark according to the reference cone. He receives satin and knocks towards a door. change roles; No one picks up during the shooting.",
+    "The passer drives on the outside and the finisher chooses a near or far mark according to the reference cone. He receives satin and knocks towards a gate. Change roles; No one picks up during the shooting.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-011": [
-    "Defender's robbery and counter-door shot",
-    "An attacker seeks to score on a cone door before a defender. If the defender intercepts, he can end up at the opposite door after controlling. The others wait outside the lane; Rotate.",
+    "Defender's winning possession and counter-gate shot",
+    "An attacker seeks to score on a cone gate before a defender. If the defender intercepts, he can end up at the opposite gate after controlling. The others wait outside the lane; Rotate.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-012": [
     "Side control and finish with less skillful foot",
-    "A partner passes from the side. The receiver controls towards the other and tests a low-skillful foot to a wide door, without obligation if he loses stability. Alternate pin and finisher.",
+    "A partner passes from the side. The receiver controls towards the other and tests a low-skillful foot to a wide gate, without obligation if he loses stability. Alternate passer and finisher.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-013": [
     "Rondo with recovery defender change",
-    "a defender and foreign holders. Upon intercepting, the defender delivers the closest partner and takes the place of the one who lost. The new defender waits for the next pass before acting. also rotate for time.",
+    "A defender and foreign holders. Upon intercepting, the defender delivers the closest partner and takes the place of the one who lost. The new defender waits for the next pass before acting. Also rotate for time.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-014": [
@@ -2902,22 +2902,22 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b46-015": [
     "The third support is offered after pass",
-    "three or more possessors and one defender. After a pass, the partner who did not intervene slightly changes his position to offer another line. It is scored by three consecutive receptions from different players. Rotate defender.",
+    "Three or more possessors and one defender. After a pass, the partner who did not intervene slightly changes his position to offer another line. It is scored by three consecutive receptions from different players. Rotate defender.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-016": [
-    "preserve with two resting zones",
+    "Preserve with two resting zones",
     "Two teams retain. Each team can use an outside area where the receiver has two seconds to pass without opposition. Only one receiver per zone and do not repeat zone in consecutive passes. Wild if odd.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-017": [
     "Point to beat the defender with diagonal pass",
-    "Holders on four sides and central defender. keep free; A diagonal pass that exceeds its line and arrives controlled adds a point. The pass outside is still allowed. Change defender after theft or 45 seconds.",
+    "Holders on four sides and central defender. Keep free; A diagonal pass that exceeds its line and arrives controlled adds a point. The pass outside is still allowed. Change defender after winning possession or 45 seconds.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-018": [
     "Possession with exit for rotating outside support",
-    "An external neutral helps the possessing team and, after receiving, exchanges place with the pin. With four players use three holders and one defender, with one of the holders outside. with larger even number toggle a short pause. Rotate.",
+    "An external neutral helps the possessing team and, after receiving, exchanges place with the passer. With four players use three holders and one defender, with one of the holders outside. With larger even number toggle a short pause. Rotate.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-019": [
@@ -2932,17 +2932,17 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b46-021": [
     "Start from goalkeeper with two open defenders",
-    "In a goal, the goalkeeper starts with the ball at his feet towards one of two open supports, which connects with a third advanced support. Progress is progressing towards doors with opposite cones. No opposition first; Rotate supports.",
+    "In a goal, the goalkeeper starts with the ball at his feet towards one of two open supports, which connects with a third advanced support. Progress is progressing towards gates with opposite cones. No opposition first; Rotate supports.",
     "Secure pass and safe decision; Do not press the goalkeeper in your area."
   ],
   "cp-b46-022": [
-    "doorman as return support",
+    "Goalkeeper as return support",
     "The goalkeeper starts towards open support; A reference defender covers the pass forward and the receiver returns the goalkeeper to switch to the other support. No pressure inside the finish line. Rotate defender and supports.",
     "Secure pass and safe decision; Do not press the goalkeeper in your area."
   ],
   "cp-b46-023": [
     "Exit on the side after fixing the inner rival",
-    "two builders and a defender. The initiator draws the defender towards the center before moving on to the open partner; This leads by side door. With more players add background receiver. Rotate papers.",
+    "Two builders and a defender. The initiator draws the defender towards the center before moving on to the open partner; This leads by side gate. With more players add background receiver. Rotate roles.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-024": [
@@ -2967,32 +2967,32 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b46-028": [
     "Departure from Band with return to the center",
-    "start with the ball in the side lane; The central support moves away from the defending cone and receives to switch to the other side. If the pass is closed, return to the launcher. Rotate after each sequence.",
+    "Start with the ball in the side lane; The central support moves away from the defending cone and receives to switch to the other side. If the pass is closed, return to the launcher. Rotate after each sequence.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-029": [
-    "Robbery with close support and later advance",
-    "Two teams retain. After robbery, the new owner looks for a safe short pass before moving if the pressure makes it difficult. If you have freeway you can drive directly. point when receiving deep.",
+    "Winning possession with close support and later advance",
+    "Two teams retain. After winning possession, the new owner looks for a safe short pass before moving if the pressure makes it difficult. If you have freeway you can drive directly. Point when receiving deep.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-030": [
     "Counterattack of two with returning defender",
-    "Two attackers receive the ball and advance to two doors; An advocate sets aside and returns to protect the goal. The attackers decide whether to pass or drive. rotate; No contact and no maximum runs.",
+    "Two attackers receive the ball and advance to two gates; An advocate sets aside and returns to protect the goal. The attackers decide whether to pass or drive. Rotate; No contact and no maximum runs.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-031": [
     "After loss, first protect the nearest goal",
-    "Two teams play on two doors per background. When the ball loses, the closest player accompanies the possessor and the others are placed between the ball and the next door. Recover without entries and change roles.",
+    "Two teams play on two gates per background. When the ball loses, the closest player accompanies the possessor and the others are placed between the ball and the next gate. Recover without entries and change roles.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-032": [
-    "immediate change of orientation after recovering",
+    "Immediate switch of play after recovering",
     "Conservation game in two lanes. When recovering in one, seek support in the other if you are free; If not, protect and keep. Wild if odd. Do not impose a maximum time.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-033": [
     "Restart ball attack and defense",
-    "Two teams play on doors. If the ball comes out, the coach delivers another to the team he defended to start from his bottom. The other team returns to their half before intervening. Never two active balls.",
+    "Two teams play on gates. If the ball comes out, the coach delivers another to the team he defended to start from his bottom. The other team returns to their half before intervening. Never two active balls.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-034": [
@@ -3007,42 +3007,42 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b46-036": [
     "Pressure in side area with support outlet",
-    "The possessing team can leave a side stripe by passing to an inside partner. The defenders accompany the receiver and protect that exit without physically enclosing it. After theft, reversed roles.",
+    "The possessing team can leave a side stripe by passing to an inside partner. The defenders accompany the receiver and protect that exit without physically enclosing it. After winning possession, reversed roles.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-037": [
     "Rondo with defender who changes pace to pass",
-    "a defender accompanies the possessors; When the pass comes out, make two or three agile steps towards its path and brake before the receiver. Rotate after 30 seconds, with breaks as needed.",
+    "A defender accompanies the possessors; When the pass comes out, make two or three agile steps towards its path and brake before the receiver. Rotate after 30 seconds, with breaks as needed.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-038": [
-    "two against two with cover door",
-    "Two attackers and two defenders. The first defender accompanies the possessor, the second protects the back door and can intercept passes. If there are more players, alternate props and turns. Change papers when finished.",
+    "Two against two with cover gate",
+    "Two attackers and two defenders. The first defender accompanies the possessor, the second protects the back gate and can intercept passes. If there are more players, alternate props and turns. Change roles when finished.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-039": [
     "Defend spaciousness without losing the center",
-    "Two teams play on two doors per background. The close defender moves towards the band and the others maintain a central reference. Don't chase all of the ball. Wild if odd.",
+    "Two teams play on two gates per background. The close defender moves towards the band and the others maintain a central reference. Don't chase all of the ball. Wild if odd.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-040": [
-    "time while the partner returns",
+    "Time while the partner returns",
     "Two attackers advance before a defender and a second that starts behind the first. The close defender accompanies to buy time; The other recovers position by walking fast. Rotate at the end. No contact.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-041": [
-    "Interception and protection of the second door",
-    "Two teams try to go through opposite doors. The intercept defender controls before progressing; Your partner maintains protection from the second door until the ball is secured. Change roles.",
+    "Interception and protection of the second gate",
+    "Two teams try to go through opposite gates. The intercept defender controls before progressing; Your partner maintains protection from the second gate until the ball is secured. Change roles.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-042": [
     "Corner with pass back to front and goalkeeper",
-    "The pitcher plays low towards a close support that he returns to the front. The receiver controls and finishes before the goalkeeper when everyone is out of the path. rotate; No barrier or aerial shots.",
+    "The pitcher plays low towards a close support that he returns to the front. The receiver controls and finishes before the goalkeeper when everyone is out of the path. Rotate; No barrier or aerial shots.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-043": [
     "Indirect foul tested with side support",
-    "Rehearse an indirect reset according to the rules of the competition. The first player goes to a support that controls and plays towards a third partner to finish satin at the door of cones. Rotate and respect distances.",
+    "Rehearse an indirect reset according to the rules of the competition. The first player goes to a support that controls and plays towards a third partner to finish along the ground at the cone gate. Rotate and respect distances.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-044": [
@@ -3051,8 +3051,8 @@ window.CP_EN_LIBRARY = {
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b46-045": [
-    "Gate to goal and exit doors",
-    "A team attacks the goalkeeper with a goalkeeper; The other, when recovering, seeks to cross one of two doors from the opposite back. In small groups do 2 against 2; Change meaning and equipment for batches. an active goalkeeper; the second alternates.",
+    "Gate to goal and exit gates",
+    "A team attacks the goalkeeper with a goalkeeper; The other, when recovering, seeks to cross one of two gates from the opposite back. In small groups do 2 against 2; Change meaning and equipment for sets. An active goalkeeper; the second alternates.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-046": [
@@ -3062,7 +3062,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b46-047": [
     "Support party on all four sides",
-    "Two teams play on doors; Supports are offered on the sides without leaving the field. It is rewarded that the holder has two pass options, without making them mandatory. With four players use 2 vs 2; Wild if odd.",
+    "Two teams play on gates; Supports are offered on the sides without leaving the field. It is rewarded that the holder has two pass options, without making them mandatory. With four players use 2 vs 2; Wild if odd.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b46-048": [
@@ -3073,7 +3073,7 @@ window.CP_EN_LIBRARY = {
   "cp-b46-049": [
     "Pass round with change of partner to the march",
     "In groups, pass without opposition and walk towards a different support. Every two minutes take a free pause to drink and talk. No sprints, no marker and no obligation to complete repetitions.",
-    "conversational pace, breaks as needed and no added fatigue."
+    "Conversational pace, breaks as needed and no added fatigue."
   ],
   "cp-b46-050": [
     "Moving receiving circuit with signals",
@@ -3082,82 +3082,82 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b47-001": [
     "Reaction to pass that changes lane",
-    "A partner rolls the ball down one of two separate lanes. The participant reacts to the direction, accelerates 5–7 m through his own lane and brakes in the free zone. Alternate papers. One output per batch, maximum six per child; recover 90 s.",
-    "controlled progressions, complete recovery and free braking zone; Don't compete."
+    "A partner rolls the ball down one of two separate lanes. The participant reacts to the direction, accelerates 5–7 m through his own lane and brakes in the free zone. Alternate roles. One output per set, maximum six per child; recover 90 s.",
+    "Controlled progressions, complete recovery and free braking zone; Don't compete."
   ],
   "cp-b47-002": [
     "Exit after body orientation",
-    "Starting from the side, turn towards the indicated lane and make a progression of 6–8 m. Decelerate in five free meters. alternate profile and walk back; Maximum six outputs, with 90 s of recovery.",
-    "controlled progressions, complete recovery and free braking zone; Don't compete."
+    "Starting from the side, turn towards the indicated lane and make a progression of 6–8 m. Decelerate in five free meters. Alternate profile and walk back; Maximum six outputs, with 90 s of recovery.",
+    "Controlled progressions, complete recovery and free braking zone; Don't compete."
   ],
   "cp-b47-003": [
     "Short acceleration with arrival control",
     "Exit from a brand, increase the pace for 8 m and reduce it by another 5 m until you walk. Each lane is free before departure. Maximum six attempts, with 90 s of pause between efforts.",
-    "controlled progressions, complete recovery and free braking zone; Don't compete."
+    "Controlled progressions, complete recovery and free braking zone; Don't compete."
   ],
   "cp-b47-004": [
     "Two steps of adjustment and progression",
-    "Make two comfortable side steps next to a brand and then a 5 m front exit. Do not look for maximum speed. brake and walk back; Maximum six attempts with 90 s of recovery.",
-    "controlled progressions, complete recovery and free braking zone; Don't compete."
+    "Make two comfortable side steps next to a brand and then a 5 m front exit. Do not look for maximum speed. Brake and walk back; Maximum six attempts with 90 s of recovery.",
+    "Controlled progressions, complete recovery and free braking zone; Don't compete."
   ],
   "cp-b47-005": [
-    "ripped with delivery of breastplate witness",
+    "Ripped with delivery of breastplate witness",
     "A participant makes a progression of 6 m, slows down and delivers a bibs to the partner when both are stopped. The second leaves by independent lane. Maximum six exits per child, at least 90 s of recovery.",
-    "controlled progressions, complete recovery and free braking zone; Don't compete."
+    "Controlled progressions, complete recovery and free braking zone; Don't compete."
   ],
   "cp-b47-006": [
     "Squat with pause and pass in front",
-    "Perform 5–8 comfortable squats with a short pause when going down; Then deliver the ball with a soft pass to the partner. Up to three batches per child, with a minute off. No charges or failure.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Perform 5–8 comfortable squats with a short pause when going down; Then deliver the ball with a soft pass to the partner. Up to three sets per child, with a minute off. No charges or failure.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-007": [
     "Hip hinge and ball at the feet",
-    "With knees slightly flexed, carry back hip and return with neutral back, without weight. do 6 repetitions per batch; The set pieces serves as a visual reference, it does not rise. up to three batches with a minute's pause.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "With knees slightly flexed, carry back hip and return with neutral back, without weight. Do 6 repetitions per set; The set pieces serves as a visual reference, it does not rise. Up to three sets with a minute's pause.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-008": [
     "Reverse lunge with stable return",
-    "From an upright position, take one foot back, gently flex both knees and return. Perform 4–6 per side, up to three batches with one minute of rest. Reduce amplitude if you lose balance.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "From an upright position, take one foot back, gently flex both knees and return. Perform 4–6 per side, up to three sets with one minute of rest. Reduce amplitude if you lose balance.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-009": [
     "Hip bridge with alternate support",
-    "lying on his back on a comfortable surface, elevate the hip with both feet supported; Briefly unload a heel without turning pelvis, lowering and alternating. If it costs, use bilateral bridge. 4–6 per side, up to three batches with a minute pause.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Lying on his back on a comfortable surface, elevate the hip with both feet supported; Briefly unload a heel without turning pelvis, lowering and alternating. If it costs, use bilateral bridge. 4–6 per side, up to three sets with a minute pause.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-010": [
     "Inclined thrust and shoulder stability",
-    "With hands on the wall or surface fixed and safe, perform 5–8 tilted push-ups with aligned body. If there is no adequate support, make gentle thrusts of your own palms. Up to three batches with a minute of rest.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "With hands on the wall or surface fixed and safe, perform 5–8 tilted push-ups with aligned body. If there is no adequate support, make gentle thrusts of your own palms. Up to three sets with a minute of rest.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-011": [
     "Plank Kneeling with touch of cone",
-    "On a comfortable surface, from four supports and knees on the ground, touch a close cone with one hand without turning the trunk; alternate. Do 4–6 per side, up to three batches with a minute's pause. If it costs, keep hands supported.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "On a comfortable surface, from four supports and knees on the ground, touch a close cone with one hand without turning the trunk; alternate. Do 4–6 per side, up to three sets with a minute's pause. If it costs, keep hands supported.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-012": [
     "Calf raises and balance after ball delivery",
-    "Perform six heel lifts with control and then maintain balance on a foot three seconds before receiving a smooth pass. alternate legs; Up to three batches with a minute of rest, with stable support if necessary.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Perform six heel lifts with control and then maintain balance on a foot three seconds before receiving a smooth pass. Alternate legs; Up to three sets with a minute of rest, with stable support if necessary.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-013": [
     "Aerobic circulation of three supports",
-    "Three supports circulate the ball and move to the next position to a conversational trot. If there are more players, double positions. 90 s batches with 60 s of gear, maximum six; Adjust rhythm and stop if there is fatigue.",
+    "Three supports circulate the ball and move to the next position to a conversational trot. If there are more players, double positions. 90 s sets with 60 s of gear, maximum six; Adjust rhythm and stop if there is fatigue.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b47-014": [
     "Continuous driving with running areas",
-    "Each player drives through a one-way circuit; Two sections with a soft trot and two walking with the ball. batches of 90 s and one minute of rest, up to six. leave separation and avoid overtaking.",
+    "Each player drives through a one-way circuit; Two sections with a soft trot and two walking with the ball. Sets of 90 s and one minute of rest, up to six. Leave separation and avoid overtaking.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b47-015": [
     "Pass and support on oval tour",
-    "The players advance in a wide oval, passing to the next partner when he is ready. Jog soft for 90 sec and walk 60 s, up to six batches. A sense of circulation and no competitive careers.",
+    "The players advance in a wide oval, passing to the next partner when he is ready. Jog soft for 90 sec and walk 60 s, up to six sets. A sense of circulation and no competitive careers.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b47-016": [
     "Continuous Pressure Preservation Game",
-    "Two teams keep with a wild if odd. The defenders accompany at a smooth pace and do not press continuously. 90 s batches with 60 s of gear, maximum six; Allow pauses and talk.",
+    "Two teams keep with a wild if odd. The defenders accompany at a smooth pace and do not press continuously. 90 s sets with 60 s of gear, maximum six; Allow pauses and talk.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b47-017": [
@@ -3167,63 +3167,63 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b47-018": [
     "Reception with last instant support change",
-    "A goes to receiver B; Before receiving, C switches between two side marks. B Look, direct the control towards C and pass. With four or more, toggle pin and receiver. Don't demand a touch.",
+    "A goes to receiver B; Before receiving, C switches between two side marks. B Look, direct the control towards C and pass. With four or more, toggle passer and receiver. Don't demand a touch.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-019": [
     "Pass on the move with shadow opposition",
-    "A pin looks for a partner who moves between two marks; A defender accompanies a distance without stealing during the first trials. then you can intercept. The receiver controls and returns to support. Rotate.",
+    "A passer looks for a partner who moves between two marks; A defender accompanies a distance without stealing during the first trials. Then you can intercept. The receiver controls and returns to support. Rotate.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-020": [
     "Ball control from different angles",
-    "Two pins alternate from opposite sides and a receiver controls with interior or plant towards a cone outlet. Just an active ball. Change roles every four attempts.",
+    "Two passers alternate from opposite sides and a receiver controls with interior or plant towards a cone outlet. Just an active ball. Change roles every four attempts.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-021": [
     "Dribbling against side defender and download pass",
-    "An attacker drives with a defender accompanying one side. You can beat the brand or download the support if there is no way out. Support restarts the exercise. Change contactless papers.",
+    "An attacker drives with a defender accompanying one side. You can beat the brand or download the support if there is no way out. Support restarts the exercise. Change contactless roles.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-022": [
-    "reception and pass to the far foot of the support",
+    "Reception and pass to the far foot of the support",
     "Two supports separated by a reference cone. The receiver directs his control to deliver to the foot of the companion furthest from the cone. Alternate profiles and rotate positions. Adjust distance to level.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-023": [
     "Conservation with receiver arriving from outside",
-    "Two teams retain; An outside neutral can enter after receiving and the pin takes its place. With four players, make three possessors and a defender, with external support. With larger even number, toggle a short pause. Rotate.",
+    "Two teams retain; An outside neutral can enter after receiving and the passer takes its place. With four players, make three possessors and a defender, with external support. With larger even number, toggle a short pause. Rotate.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-024": [
     "Rondo with point per pass at different level",
-    "A defender and possessors distributed in two heights. Score a pass between heights that is controlled; Security passes are allowed at the same height. Rotate defender after robbery or 45 seconds.",
+    "A defender and possessors distributed in two heights. Score a pass between heights that is controlled; Security passes are allowed at the same height. Rotate defender after winning possession or 45 seconds.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-025": [
-    "keep with free diagonal support",
-    "Two teams keep with a wild if odd. The farthest partner looks for a pass diagonal outside the shadow of the defender. Point is added if it receives and the equipment retains. without limiting touches.",
+    "Keep with free diagonal support",
+    "Two teams keep with a wild if odd. The farthest partner looks for a pass diagonal outside the shadow of the defender. Point is added if it receives and the equipment retains. Without limiting touches.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-026": [
     "Match with driving point and pass",
-    "Two teams to two doors per background. A point is marked by crossing with a controlled ball and also when receiving a low pass behind a door, without invading a security zone. choose according to rival; Wild if odd.",
+    "Two teams to two gates per background. A point is marked by crossing with a controlled ball and also when receiving a low pass behind a gate, without invading a security zone. Choose according to rival; Wild if odd.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-027": [
     "Party with the restart of three alternatives",
-    "Each team restarts from one of three background marks; The possessor chooses place according to positions of companions. The rival waits in his half until the pass. Then free play on doors. Rotate starters.",
+    "Each team restarts from one of three background marks; The possessor chooses place according to positions of companions. The rival waits in his half until the pass. Then free play on gates. Rotate starters.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-028": [
     "Receiver side kick",
     "Restart according to category rules. The receiver part forward and back to offer support to the punch; Control and play a third open partner. Rotate and alternate side.",
-    "respect the rules of the competition; Satin hits and clear rail."
+    "Respect the rules of the competition; low strikes and clear lane."
   ],
   "cp-b47-029": [
     "Raso corner with receiver in second lane",
     "The punch shifts to a close support that attracts the reference defender. The third player appears in another lane to receive and knock on cones with a clear path only. Rotate.",
-    "respect the rules of the competition; Satin hits and clear rail."
+    "Respect the rules of the competition; low strikes and clear lane."
   ],
   "cp-b47-030": [
     "Triangle passes with quiet breathing",
@@ -3233,61 +3233,61 @@ window.CP_EN_LIBRARY = {
   "cp-b47-031": [
     "Eight-meter progression from side support",
     "From stable lateral support, rotate and accelerate 8 m; Have an additional 6 m to brake. Maximum six exits per player, with 90 s of recovery. Alternate profile and not compete.",
-    "controlled progressions, complete recovery and free braking zone; Don't compete."
+    "Controlled progressions, complete recovery and free braking zone; Don't compete."
   ],
   "cp-b47-032": [
-    "torn to the space marked by a pass",
-    "A support rolls the ball towards a mark; The runner reacts and progresses 6–10 m on his own lane to receive him. brake before the final line. maximum six attempts, 90 s of pause; Avoid simultaneous pursuits.",
-    "controlled progressions, complete recovery and free braking zone; Don't compete."
+    "Torn to the space marked by a pass",
+    "A support rolls the ball towards a mark; The runner reacts and progresses 6–10 m on his own lane to receive him. Brake before the final line. Maximum six attempts, 90 s of pause; Avoid simultaneous pursuits.",
+    "Controlled progressions, complete recovery and free braking zone; Don't compete."
   ],
   "cp-b47-033": [
     "Change of direction with pre-braking",
-    "Progress 6 m, reduce speed in marked area and change 45 degrees to another mark located at 5 m. Alternate side. maximum six attempts with 90 s of rest; Do not turn at maximum speed.",
-    "controlled progressions, complete recovery and free braking zone; Don't compete."
+    "Progress 6 m, reduce speed in marked area and change 45 degrees to another mark located at 5 m. Alternate side. Maximum six attempts with 90 s of rest; Do not turn at maximum speed.",
+    "Controlled progressions, complete recovery and free braking zone; Don't compete."
   ],
   "cp-b47-034": [
     "Squat control and side step",
-    "Perform five controlled squats and four side steps per side with soft knees. up to three batches with a minute's pause. Without ballast and without lowering more than what the technique allows.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Perform five controlled squats and four side steps per side with soft knees. Up to three sets with a minute's pause. Without ballast and without lowering more than what the technique allows.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-035": [
     "One-sided hinge with partner support",
-    "In balance on one leg, tilt the trunk from the hip with a soft knee; Use stable support or hand from the still companion to facilitate. Five repetitions per side, up to three batches with a minute pause.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "In balance on one leg, tilt the trunk from the hip with a soft knee; Use stable support or hand from the still companion to facilitate. Five repetitions per side, up to three sets with a minute pause.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-036": [
     "Side plank short with knees supported",
-    "On comfortable surface, support forearm and knees flexed, raise hip and hold 10–15 s breathing. toggle side; Up to three batches, one minute of rest. Reduce time if you lose alignment.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "On comfortable surface, support forearm and knees flexed, raise hip and hold 10–15 s breathing. Toggle side; Up to three sets, one minute of rest. Reduce time if you lose alignment.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-037": [
     "Controlled landing from small jump",
-    "Perform a low vertical jump, land with both feet and stabilize two seconds. Four repetitions per batch, up to three batches with one minute of rest. without looking for maximum height; Stop if you lose control.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Perform a low vertical jump, land with both feet and stabilize two seconds. Four repetitions per set, up to three sets with one minute of rest. Without looking for maximum height; Stop if you lose control.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b47-038": [
     "Rondo aerobic with relay and gear",
-    "Holders retain with a defender that accompanies low or moderate intensity. Change defender every 30 s. batches of 90 s and 60 s of gear, maximum six; allow pauses and maintain sustainable rhythm.",
+    "Holders retain with a defender that accompanies low or moderate intensity. Change defender every 30 s. Sets of 90 s and 60 s of gear, maximum six; allow pauses and maintain sustainable rhythm.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b47-039": [
     "Moderate long pass circuit and support",
-    "Passage 8–12 m to support, travel to trot and new reception. batches of 90 s, 60 s of gear and up to six repetitions. Do not increase the pace to compensate for errors; possible conversation.",
+    "Passage 8–12 m to support, travel to trot and new reception. Sets of 90 s, 60 s of gear and up to six repetitions. Do not increase the pace to compensate for errors; possible conversation.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b47-040": [
     "Aerobic progression game by stripes",
-    "Two teams progress between three strips with passes at a sustainable pace, a wild if odd. After reaching the bottom they restart walking. 90 s batches with one minute of recovery, maximum six. No maximum races.",
+    "Two teams progress between three strips with passes at a sustainable pace, a wild if odd. After reaching the bottom they restart walking. 90 s sets with one minute of recovery, maximum six. No maximum races.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b47-041": [
     "Exit of the control panel with side at different heights",
-    "An initiator represents central and two supports are offered as a side and midfielder at different heights. A reference defender closes a line; Choose another and progress. With five, add advanced support. Rotate papers.",
+    "An initiator represents central and two supports are offered as a side and midfielder at different heights. A reference defender closes a line; Choose another and progress. With five, add advanced support. Rotate roles.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-042": [
     "Construction on two lines with receiver between them",
-    "A team starts from the bottom and seeks support between two defensive references. with four players, three builders and a defender; With more, balanced teams and wildcard if odd. Restart and change side is allowed.",
+    "A team starts from the bottom and seeks support between two defensive references. With four players, three builders and a defender; With more, balanced teams and wildcard if odd. Restart and change side is allowed.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-043": [
@@ -3297,22 +3297,22 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b47-044": [
     "Rondo with inside back support of the defender",
-    "a defender and at least three possessors. One is offered behind the defender to receive in profile; If the line is closed, it is played on the outside. Rotate the inner support and the defender. With four, two exteriors and one interior.",
+    "A defender and at least three possessors. One is offered behind the defender to receive side-on; If the line is closed, it is played on the outside. Rotate the inner support and the defender. With four, two exteriors and one interior.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-045": [
     "Loss and return to two defensive lines",
-    "Two teams play on doors. After loss, the close defender accompanies the possessor and the others relocate behind the ball, without chasing them all. With two per team, one accompanies and the other protects the goal. change when recovering.",
+    "Two teams play on gates. After loss, the close defender accompanies the possessor and the others relocate behind the ball, without chasing them all. With two per team, one accompanies and the other protects the goal. Change when recovering.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-046": [
     "Recover and connect with advanced support",
-    "Two teams play in three stripes. After robbery, locate forward partner if you have free line; If not, pass by and move forward with support. It is scored when receiving control in the end zone. No rigid time limit.",
+    "Two teams play in three stripes. After winning possession, locate forward partner if you have free line; If not, pass by and move forward with support. It is scored when receiving control in the end zone. No rigid time limit.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-047": [
     "Orient exit to the side and relieve the partner",
-    "The attacker starts by background. The first defender accompanies towards the band, another cover inner pass and, when the possessor changes, they are relieved. with four play two against two; With more, add supports. Rotate.",
+    "The attacker starts by background. The first defender accompanies towards the band, another cover inner pass and, when the possessor changes, they are relieved. With four play two against two; With more, add supports. Rotate.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-048": [
@@ -3322,7 +3322,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b47-049": [
     "Small line tilting of three",
-    "With six players, three attackers circulate and three defenders move together to protect two back doors. With four or five, use two defenders and two attackers, with neutral if odd. Change roles after theft.",
+    "With six players, three attackers circulate and three defenders move together to protect two back gates. With four or five, use two defenders and two attackers, with neutral if odd. Change roles after winning possession.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b47-050": [
@@ -3337,7 +3337,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b48-002": [
     "Activation of supports through parallel corridors",
-    "Three players advance in parallel lanes with low passes to the neighbor, at the pace of a soft trot. Upon reaching the bottom, they return walking outside. With four to six, spread over two trios or couples.",
+    "Three players advance in parallel lanes with low passes to the neighbor, at the pace of a soft trot. Upon reaching the bottom, they return walking outside. With four to six, spread over two trios or pairs.",
     "Progressive pace, no sprints."
   ],
   "cp-b48-003": [
@@ -3351,18 +3351,18 @@ window.CP_EN_LIBRARY = {
     "Progressive pace, no sprints."
   ],
   "cp-b48-005": [
-    "Coordination of steps and pass through the side door",
-    "In a couple, make two short side shifts before receiving a pass through a cone door. Control, return and change side. With trio, alternate pin. Do not speed up to the maximum.",
+    "Coordination of steps and pass through the side gate",
+    "In a pair, make two short side shifts before receiving a pass through a cone gate. Control, return and change side. With trio, alternate passer. Do not speed up to the maximum.",
     "Progressive pace, no sprints."
   ],
   "cp-b48-006": [
     "Profile control with two defensive references",
-    "The receiver waits between two cones that simulate rivals. a razor raisin; B Controls towards the free space and delivers to C. Change the cone that limits the output on each shift. Rotate positions and fold them if there are more players.",
+    "The receiver waits between two cones that simulate rivals. A razor raisin; B Controls towards the free space and delivers to C. Change the cone that limits the output on each shift. Rotate positions and fold them if there are more players.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-007": [
     "Go to third man with approaching support",
-    "A starts, B approaches to download, and C opens to another height. A Choose to continue with C after the return or play again with B if the space is closed. rotate; No opposition first.",
+    "A starts, B approaches to download, and C opens to another height. A Choose to continue with C after the return or play again with B if the space is closed. Rotate; No opposition first.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-008": [
@@ -3371,23 +3371,23 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-009": [
-    "Reception between doors with choice of foot",
-    "A receiver receives from A between two doors and directs the control to the one indicated free by partner C. He drives two meters, goes to C and changes positions. If there are more players, alternate in the props.",
+    "Reception between gates with choice of foot",
+    "A receiver receives from A between two gates and directs the control to the one indicated free by partner C. He drives two meters, goes to C and changes positions. If there are more players, alternate in the props.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-010": [
     "Diagonal pass after uncheck pause",
-    "The receiver threatens a uncheck towards the bottom and returns to a support zone. The pin waits for it to be offered free and connects satin; The third player receives the next pass. Change roles.",
+    "The receiver threatens a uncheck towards the bottom and returns to a support zone. The passer waits for it to be offered free and connects satin; The third player receives the next pass. Change roles.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-011": [
     "Conservation with reception after change of height",
-    "Two teams keep with a wild if odd. After receiving, he is encouraged to look for a teammate who has changed height with respect to the ball; point if the reception is controlled and possession is maintained. without limiting touches.",
+    "Two teams keep with a wild if odd. After receiving, he is encouraged to look for a teammate who has changed height with respect to the ball; point if the reception is controlled and possession is maintained. Without limiting touches.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-012": [
     "Rondo with double broken line support",
-    "a defender and three or more possessors in staggered positions. After passing, the closest support modifies its angle to avoid being aligned with the defender. keep free; Rotate after theft or 45 seconds.",
+    "A defender and three or more possessors in staggered positions. After passing, the closest support modifies its angle to avoid being aligned with the defender. Keep free; Rotate after winning possession or 45 seconds.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-013": [
@@ -3397,42 +3397,42 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b48-014": [
     "Possession with reboot on the opposite side",
-    "Two teams retain. When a pass goes out on the side, the new owner restarts from the opposite side, with both teams relocated. Looking for amplitude without forcing a change of orientation during the game.",
+    "Two teams retain. When a pass goes out on the side, the new owner restarts from the opposite side, with both teams relocated. Looking for amplitude without forcing a switch of play during the game.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-015": [
-    "four against two in two connected halves",
-    "four possessors and two defenders; Three props are offered near the ball and the fourth gives depth in the other half. look for change when possible. With seven to nine, add holders; Change defenders every minute.",
+    "Four against two in two connected halves",
+    "Four possessors and two defenders; Three props are offered near the ball and the fourth gives depth in the other half. Look for change when possible. With seven to nine, add holders; Change defenders every minute.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-016": [
-    "Attachment after wall on the inside rail",
-    "A drives inside, plays with B to the side and receives a return to the space to finish off the goalkeeper. B leaves the path before the shot. toggle profile and rotate; one action at a time.",
+    "Attachment after wall on the inside lane",
+    "A drives inside, plays with B to the side and receives a return to the space to finish off the goalkeeper. B leaves the path before the shot. Toggle profile and rotate; one action at a time.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-017": [
     "CENTRO RASO FROM BAND WITH TWO STAFFED SUPPORTS",
-    "The end reaches the bottom line; Two companions are offered at different heights, one close and one delayed. The pin chooses a receiver, which controls and finishes; The other moves away. Active goalkeeper and role rotation.",
+    "The end reaches the bottom line; Two companions are offered at different heights, one close and one delayed. The passer chooses a receiver, which controls and finishes; The other moves away. Active goalkeeper and role rotation.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-018": [
     "Attack after attack of three against a defender",
-    "Three attackers advance before a non-contact defender and a goalkeeper. look for the free player and controlled shot; If there is no line, keep. The others rotate off the path after each attempt.",
+    "Three attackers advance before a non-contact defender and a goalkeeper. Look for the free player and controlled shot; If there is no line, keep. The others rotate off the path after each attempt.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-019": [
     "Shot after unchecking support and breaking the third",
-    "A passes to B approaching, B returns, and C is unmarked outside to receive A. C's pass controls and finishes A goal. The support does not cross the shot. Rotate papers and alternate side.",
+    "A passes to B approaching, B returns, and C is unmarked outside to receive A. C's pass controls and finishes A goal. The support does not cross the shot. Rotate roles and alternate side.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-020": [
     "Finish to the free side after two against two",
-    "Two attackers are looking for a low-two-door cone against two defenders. If both are covered, change the orientation with a pass. With five or six, alternate external supports. Rotate after every attempt.",
+    "Two attackers are looking for a low-two-gate cone against two defenders. If both are covered, change the orientation with a pass. With five or six, alternate external supports. Rotate after every attempt.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-021": [
     "Precision finish after a backward control",
-    "The receiver receives before a cone and orients the ball slightly backwards to gain space; Then he knocks satin at the door of cones. The pin is located out of the shot; Rotate and alternate foot.",
+    "The receiver receives before a cone and orients the ball slightly backwards to gain space; Then he knocks satin at the cone gate. The passer is located out of the shot; Rotate and alternate foot.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-022": [
@@ -3446,22 +3446,22 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-024": [
-    "Construction from doorman to third side support",
-    "doorman starts towards open support; This connects with a midfielder who plays a forward side. If a reference defender closes the center, return the doorman. progress towards opposite doors; Rotate the posts.",
+    "Construction from goalkeeper to third side support",
+    "Goalkeeper starts towards open support; This connects with a midfielder who plays a forward side. If a reference defender closes the center, return the goalkeeper. Progress towards opposite gates; Rotate the posts.",
     "Secure pass and safe decision; Do not press the goalkeeper in your area."
   ],
   "cp-b48-025": [
     "Starting with two central defenders and pivot against two rivals",
-    "Four builders (initiator, two central and pivot) before two defenders. Seek reception of the pivot or conduction of the free exchange until the final line. With more than six, add side supports. Restart after theft and rotate.",
+    "Four builders (initiator, two central and pivot) before two defenders. Seek reception of the pivot or conduction of the free exchange until the final line. With more than six, add side supports. Restart after winning possession and rotate.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-026": [
-    "side receives inside after opening of the end",
+    "Side receives inside after opening of the end",
     "The central one starts to a side that approaches the inner lane; One partner maintains amplitude and another gives advanced support. The side decides to play outside or connect forward according to the defensive reference. Rotate posts.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-027": [
-    "overcome two lines with face support",
+    "Overcome two lines with face support",
     "Four builders seek to progress between two defenders located at different heights. The receiver can download face and another advances to receive. With seven to nine, add support or a defender while maintaining superiority. Rotate.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
@@ -3471,23 +3471,23 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-029": [
-    "Robbery and attack with two supports at different heights",
+    "Winning possession and attack with two supports at different heights",
     "After recovering in conservation, a partner offers himself nearby and another more advanced. The holder chooses according to the pressure; Score upon arrival in a final zone. With two per team, alternate support near and forward during the play.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-030": [
     "Attack of three with return of a defender",
-    "Three attackers come out with the ball against two defenders and a third who returns from a side mark. look for a pass or drive to two doors; After robbery, defend the opposite fund. With more players, add supports. Rotate.",
+    "Three attackers come out with the ball against two defenders and a third who returns from a side mark. Look for a pass or drive to two gates; After winning possession, defend the opposite fund. With more players, add supports. Rotate.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-031": [
     "Refold when changing direction of attack",
-    "Two teams play at the opposite doors. After robbery, the new attacker can progress; The defenders back up protecting their background and the closest one accompanies. Do not demand to recover immediately. Wild if odd.",
+    "Two teams play at the opposite gates. After winning possession, the new attacker can progress; The defenders back up protecting their background and the closest one accompanies. Do not demand to recover immediately. Wild if odd.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-032": [
     "Exit after recovery in band zone",
-    "Two teams play between strips. If the robbery occurs in band, seek inner support to get out of the pressure or return back if closed. then progress to the opposite background. Wild if odd.",
+    "Two teams play between strips. If the winning possession occurs in band, seek inner support to get out of the pressure or return back if closed. Then progress to the opposite background. Wild if odd.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-033": [
@@ -3497,12 +3497,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b48-034": [
     "Pressure after control towards band with diagonal coverage",
-    "In conservation, the close defender directs the band if the receiver controls there. Another is staggered behind to close the inner pass. If the receiver rotates to the center, accompany without entering. Rotate after theft.",
+    "In conservation, the close defender directs the band if the receiver controls there. Another is staggered behind to close the inner pass. If the receiver rotates to the center, accompany without entering. Rotate after winning possession.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-035": [
     "Close two supports in four-on-two starts",
-    "Four builders try to progress; Two defenders coordinate approach and closing of the pass line. If they cannot arrive, they retain the position between the ball and the goal. with seven to nine add constructors. Rotate every action.",
+    "Four builders try to progress; Two defenders coordinate approach and closing of the pass line. If they cannot arrive, they retain the position between the ball and the goal. With seven to nine add constructors. Rotate every action.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-036": [
@@ -3512,7 +3512,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b48-037": [
     "Line of three protects two reception areas",
-    "Three attackers circulate before three lined defenders. Attackers score on receiving one of two background zones; Defenders tilt and cover. With more players, add supports or pairs. Change papers to theft.",
+    "Three attackers circulate before three lined defenders. Attackers score on receiving one of two background zones; Defenders tilt and cover. With more players, add supports or pairs. Change roles to winning possession.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-038": [
@@ -3522,7 +3522,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b48-039": [
     "Side coverage after passing first reference",
-    "Two attackers progress towards a door. If they beat the first defender, the second timed while the first one returns from the outside to a help position. Rotate at the end. No sliding inputs.",
+    "Two attackers progress towards a gate. If they beat the first defender, the second timed while the first one returns from the outside to a help position. Rotate at the end. No sliding inputs.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-040": [
@@ -3532,12 +3532,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b48-041": [
     "Protect the center lane in temporary inferiority",
-    "Two attackers advance before a defender. This protects the central lane and accompanies out without trying to steal at all costs. With more players, alternate support and defender after each action. point when arriving controlled to the final zone.",
+    "Two attackers advance before a defender. This protects the central lane and accompanies out without trying to steal at all costs. With more players, alternate support and defender after each action. Point when arriving controlled to the final zone.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-042": [
     "Short corner with the arrival of a third player",
-    "the punch passes short; The receiver returns to a third player who arrives from the outside and finishes at the door of cones with a free path. Alternate corner and rotate. Respect distances from the competition.",
+    "The punch passes short; The receiver returns to a third player who arrives from the outside and finishes at the cone gate with a free path. Alternate corner and rotate. Respect distances from the competition.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-043": [
@@ -3547,7 +3547,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b48-044": [
     "Side foul with a low pass to delayed support",
-    "From a side mark, the pitcher plays a support that starts late and receives outside the finishing zone. The support connects with another partner or ends at the door of cones with a free lane. Change roles.",
+    "From a side mark, the pitcher plays a support that starts late and receives outside the finishing zone. The support connects with another partner or ends at the cone gate with a free lane. Change roles.",
     "Controlled hit, without players on the path; Pick up after signal."
   ],
   "cp-b48-045": [
@@ -3557,98 +3557,98 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b48-046": [
     "Progression party with support in the intermediate zone",
-    "Two teams play on doors. The normal goal counts and a point is added if a teammate received in an intermediate strip before progressing. With four players, do not demand extra support. Wild if odd.",
+    "Two teams play on gates. The normal goal counts and a point is added if a teammate received in an intermediate strip before progressing. With four players, do not demand extra support. Wild if odd.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-047": [
     "Party of two teams departing from protected background",
-    "Three against three at least, at the doors of cones. At each reboot, the rival waits outside the background strip until the first pass comes out; Then free play. With seven to nine, add pairs or wildcard. change starters.",
+    "Three against three at least, at the cone gates. At each reboot, the rival waits outside the background strip until the first pass comes out; Then free play. With seven to nine, add pairs or wildcard. Change starters.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-048": [
-    "Party with two doors and support zone behind",
-    "Two teams play on two doors per background. Neutral support is allowed behind the ball to preserve, rotating every minute. With four players, 2 against 2 without neutral; With larger even number, toggle a short pause. free goal.",
+    "Party with two gates and support zone behind",
+    "Two teams play on two gates per background. Neutral support is allowed behind the ball to preserve, rotating every minute. With four players, 2 against 2 without neutral; With larger even number, toggle a short pause. Free goal.",
     "Prioritize decision, support and safety distance; Adapted opposition and no dangerous inputs."
   ],
   "cp-b48-049": [
     "Smooth pass with outer discharge path",
     "Circular the ball without opposition in a square. After passing, walk outside to another position; Anyone can rest and rejoin. Water-breaks as needed, no marker or quick stresses.",
-    "conversational pace, breaks as needed and no added fatigue."
+    "Conversational pace, breaks as needed and no added fatigue."
   ],
   "cp-b48-050": [
     "Comfortable mobility and pass to partner from another area",
     "In pairs, alternate four smooth passes with comfortable shoulders, ankle and hip movements; Walk to a free mark before repeating. With trio, rotate. No opposition, conversational pace and breaks as needed.",
-    "conversational pace, breaks as needed and no added fatigue."
+    "Conversational pace, breaks as needed and no added fatigue."
   ],
   "cp-b49-001": [
     "Childhood Reaction to signal behind the shoulder",
-    "In separate lanes, starting from profile. A visual signal in front indicates when to orient the body and progress 8 m. Leave 6 m to brake and walk back. One output per batch, up to six, with 90 s of recovery.",
-    "controlled progressions, fully recover and leave braking space; without competing."
+    "In separate lanes, starting from profile. A visual signal in front indicates when to orient the body and progress 8 m. Leave 6 m to brake and walk back. One output per set, up to six, with 90 s of recovery.",
+    "Controlled progressions, fully recover and leave braking space; without competing."
   ],
   "cp-b49-002": [
     "Children · Acceleration with two rhythms",
     "Travel 4 m at a smooth pace and increase progressively for another 6 m. Decelerate in the final free zone. One departure per turn, up to six, 90 s of pause; No stopwatch or competition.",
-    "controlled progressions, fully recover and leave braking space; without competing."
+    "Controlled progressions, fully recover and leave braking space; without competing."
   ],
   "cp-b49-003": [
     "Children · Reaction with control and stop",
     "A support rolls a ball into the runner's lane. This progresses 6–8 m, controls and brakes before the limit. Rotate support and runner, without opposition. Up to six exits, with 90 s of recovery.",
-    "controlled progressions, fully recover and leave braking space; without competing."
+    "Controlled progressions, fully recover and leave braking space; without competing."
   ],
   "cp-b49-004": [
     "Childhood · Squat and balance with change of support",
-    "perform six controlled squats; Then, keep balance three seconds on each foot. Up to three batches with a minute of rest. reduce amplitude if you lose technique; No external load.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Perform six controlled squats; Then, keep balance three seconds on each foot. Up to three sets with a minute of rest. Reduce amplitude if you lose technique; No external load.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b49-005": [
     "Children · Contrary extension in four supports",
-    "From four supports on comfortable surface, extending arm and leg without pelvis. do four repetitions per side; Facilitate by extending only arm. Up to three batches, one minute of rest.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "From four supports on comfortable surface, extending arm and leg without pelvis. Do four repetitions per side; Facilitate by extending only arm. Up to three sets, one minute of rest.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b49-006": [
     "Infant · lunge Side and balanced return",
-    "Take a side step, flex the support leg gently and return to the center. Alternate sides, five repetitions per side; Up to three batches with a minute of rest. Do not force amplitude or use weights.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Take a side step, flex the support leg gently and return to the center. Alternate sides, five repetitions per side; Up to three sets with a minute of rest. Do not force amplitude or use weights.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b49-007": [
     "Children · Support circuit for four seasons",
-    "Circular ball in four supports, moving to a trot to a free post after passing. batches of 90 s and one minute of walking, up to six; Fold posts if necessary. maintain sustainable rhythm.",
+    "Circular ball in four supports, moving to a trot to a free post after passing. Sets of 90 s and one minute of walking, up to six; Fold posts if necessary. Maintain sustainable rhythm.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b49-008": [
     "Children · Progression in pairs at a conversational pace",
-    "Advance through parallel lanes by exchanging low passes and returning walking out. batches of 90 s and 60 s of pause, up to six. With trio, alternate passes without crossing tours.",
+    "Advance through parallel lanes by exchanging low passes and returning walking out. Sets of 90 s and 60 s of pause, up to six. With trio, alternate passes without crossing tours.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b49-009": [
     "Children · Conservation with gear after point",
-    "Two teams keep with a wild if odd. After five consecutive passes, they both walk to their positions before restarting. batches of 90 s and 60 s of recovery, up to six; without pressing at maximum intensity.",
+    "Two teams keep with a wild if odd. After five consecutive passes, they both walk to their positions before restarting. Sets of 90 s and 60 s of recovery, up to six; without pressing at maximum intensity.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b49-010": [
     "Children · Arrival from interior lane after band pass",
-    "A pin leads by band and connects with a finisher that comes from within. The receiver controls and decides the free side before goalkeeper. The supports are set aside before pulling; Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "A passer leads by band and connects with a finisher that comes from within. The receiver controls and decides the free side before goalkeeper. The supports are set aside before pulling; Rotate.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-011": [
-    "Children · Cone door shot after protected spin",
-    "The receiver protects against an accompanying defender without contact. If you can turn, drive and knock on a free door; If not, return to the pin. Change roles in each action.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Children · cone gate shot after protected spin",
+    "The receiver protects against an accompanying defender without contact. If you can turn, drive and knock on a free gate; If not, return to the passer. Change roles in each action.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-012": [
     "Children · Two supports and shot after election",
-    "The attacker receives from a pin and chooses a short return or a pass to advanced support, which ends at the door of cones. A reference defender can close a line. Rotate posts and clear shot.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "The attacker receives from a passer and chooses a short return or a pass to advanced support, which ends at the cone gate. A reference defender can close a line. Rotate posts and clear shot.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-013": [
     "Children · Goal kick with receiver who changes profile",
     "Restart according to competition rules from a goal zone. Two supports are offered on different sides; The chosen receiver directs towards an advanced third party. No opposition to the beginning; Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-014": [
     "Children's Front Foul with Face Support",
-    "Rehearse a front restart with set pieces: move on to the support that comes towards the ball and return a teammate to different heights to finish at the door of cones. Respect distances and not shoot with anyone in front.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Rehearse a front restart with set pieces: move on to the support that comes towards the ball and return a teammate to different heights to finish at the cone gate. Respect distances and not shoot with anyone in front.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-015": [
     "Children · Circulation walking with alternate supports",
@@ -3657,57 +3657,57 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b49-016": [
     "Cadet · Progression of ten meters after auditory signal",
-    "Separate lanes with 10 m of progression and at least 8 m to brake. At a signal, accelerate in a controlled manner from stable position and walk back. A start per batch, up to six, with 90–120 s of rest; At low reduce pace.",
-    "controlled progressions, fully recover and leave braking space; without competing."
+    "Separate lanes with 10 m of progression and at least 8 m to brake. At a signal, accelerate in a controlled manner from stable position and walk back. A start per set, up to six, with 90–120 s of rest; At low reduce pace.",
+    "Controlled progressions, fully recover and leave braking space; without competing."
   ],
   "cp-b49-017": [
     "Cadet Acceleration after three-support adjustment",
-    "From a mark, perform three steps of lateral adjustment, orient the body and accelerate 8 m forward. brake in free zone. Toggle profile, maximum six outputs with 90–120 s pause; Go down to technical pace.",
-    "controlled progressions, fully recover and leave braking space; without competing."
+    "From a mark, perform three steps of lateral adjustment, orient the body and accelerate 8 m forward. Brake in free zone. Toggle profile, maximum six outputs with 90–120 s pause; Go down to technical pace.",
+    "Controlled progressions, fully recover and leave braking space; without competing."
   ],
   "cp-b49-018": [
     "Cadet Partner reaction in parallel lane",
-    "A guide decides when to start a progression of 8–10 m and the partner reacts in parallel lane, without competing. both slow down progressively. change guide; up to six exits and 90–120 s rest.",
-    "controlled progressions, fully recover and leave braking space; without competing."
+    "A guide decides when to start a progression of 8–10 m and the partner reacts in parallel lane, without competing. Both slow down progressively. Change guide; up to six exits and 90–120 s rest.",
+    "Controlled progressions, fully recover and leave braking space; without competing."
   ],
   "cp-b49-019": [
     "Cadet · Controlled descent squat",
-    "Perform 6–8 squats without load, descending in two or three seconds and going up with control. up to three batches with a minute's pause. in low, reduce to four repetitions; Avoid training to failure.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Perform 6–8 squats without load, descending in two or three seconds and going up with control. Up to three sets with a minute's pause. In low, reduce to four repetitions; Avoid training to failure.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b49-020": [
     "Cadet Unilateral stability and front range",
-    "Keep support on one leg with a soft knee and reach a close mark with your hand, without losing alignment. five repetitions per side, up to three batches and one minute of rest; Use stable support if necessary.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Keep support on one leg with a soft knee and reach a close mark with your hand, without losing alignment. Five repetitions per side, up to three sets and one minute of rest; Use stable support if necessary.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b49-021": [
     "Cadet Bilateral bridge with isometric pause",
-    "Lying on a comfortable surface, elevate the hip with both feet supported, hold two seconds breathing and down. Six to eight repetitions, up to three batches with a minute pause. In low, reduce repetitions.",
-    "technical supervision; No external loads or failure, stop if pain appears."
+    "Lying on a comfortable surface, elevate the hip with both feet supported, hold two seconds breathing and down. Six to eight repetitions, up to three sets with a minute pause. In low, reduce repetitions.",
+    "Technical supervision; No external loads or failure, stop if pain appears."
   ],
   "cp-b49-022": [
     "Cadet · Conservation by strips with relays",
-    "Two teams retain staggered supports; After two passes, look for another strip if you are free. Batches of 90 s and 60 s of recovery walking, up to six. Moderate opposition in medium and low accompaniment.",
+    "Two teams retain staggered supports; After two passes, look for another strip if you are free. Sets of 90 s and 60 s of recovery walking, up to six. Moderate opposition in medium and low accompaniment.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b49-023": [
     "Cadet · Technical circuit of three sustained actions",
-    "Chain driving of 8 m, move to support and travel to another brand at a sustainable pace. batches of 90 s and 60 s of gear, up to six. In low, walk more and reduce pace.",
+    "Chain driving of 8 m, move to support and travel to another brand at a sustainable pace. Sets of 90 s and 60 s of gear, up to six. In low, walk more and reduce pace.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b49-024": [
     "Cadet · rondo mobile with controlled zone changes",
-    "three or more possessors and one defender. After four passes, they all switch to an area adjoining a soft trot, with a controlled ball and without dispute. batches of 90 s, pause of 60 s, up to six; Low without intense pressure.",
+    "Three or more possessors and one defender. After four passes, they all switch to an area adjoining a soft trot, with a controlled ball and without dispute. Sets of 90 s, pause of 60 s, up to six; Low without intense pressure.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b49-025": [
-    "Cadet · Wheel with prior control to change of orientation",
-    "Four supports form a rectangle. Receive in profile and play partner diagonal if you are ready; If not, return. Rotate walking at the beginning and gently trot afterwards. Fold posts if there are five or six.",
+    "Cadet · Wheel with prior control to switch of play",
+    "Four supports form a rectangle. Receive side-on and play partner diagonal if you are ready; If not, return. Rotate walking at the beginning and gently trot afterwards. Fold posts if there are five or six.",
     "Progressive pace, no sprints."
   ],
   "cp-b49-026": [
     "Cadet · Pass with mobility before offering support",
-    "As a couple, alternate four soft passes with hip and ankle mobility; Then change the support angle two steps. With trio, toggle receiver. Progressive pace, no sprints.",
+    "As a pair, alternate four soft passes with hip and ankle mobility; Then change the support angle two steps. With trio, toggle receiver. Progressive pace, no sprints.",
     "Progressive pace, no sprints."
   ],
   "cp-b49-027": [
@@ -3717,42 +3717,42 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b49-028": [
     "Cadet · Attract inside and keep on the outside",
-    "Two teams retain, wild if odd. An inner pass can attract rivals; If it closes, circulate on the outside and maintain amplitude. point when receiving in an outside lane after touching inside; No obligation to force passes.",
+    "Two teams retain, wild if odd. An inner pass can attract rivals; If it closes, circulate on the outside and maintain amplitude. Point when receiving in an outside lane after touching inside; No obligation to force passes.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-029": [
     "Cadet · Five on two with security support",
-    "with seven assets, five possessors and two defenders; A possessor offers delayed support. with six, four against two; with eight or nine add holders. Keep, find depth if it exists and rotate defenders every minute.",
+    "With seven assets, five possessors and two defenders; A possessor offers delayed support. With six, four against two; with eight or nine add holders. Keep, find depth if it exists and rotate defenders every minute.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-030": [
     "Cadet Possession with internal support relief",
-    "Two teams retain. After receiving in the central strip, the receiver leaves it to offer another line and a partner occupies free space. point if they connect two interior receptions of different players. Wild if odd.",
+    "Two teams retain. After receiving in the central strip, the receiver leaves it to offer another line and a partner occupies free space. Point if they connect two interior receptions of different players. Wild if odd.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-031": [
     "Cadet · Attack after support of the front and internal arrival",
-    "the striker unloads facing a midfielder; This passes to a colleague who arrives in the inner lane to control and finish off against goalkeeper. The supports clear trajectory and rotate after each action.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "The striker unloads facing a midfielder; This passes to a colleague who arrives in the inner lane to control and finish off against goalkeeper. The supports clear trajectory and rotate after each action.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-032": [
     "Cadet Finishing after exterior unfolding",
-    "The inner attacker attracts a defensive reference and passes to the partner who folds by the wing. The partner chooses to return satin or pass back to the finisher. an active shot and goalkeeper; Rotate posts.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "The inner attacker attracts a defensive reference and passes to the partner who folds by the wing. The partner chooses to return along the ground or pass back to the finisher. An active shot and goalkeeper; Rotate posts.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-033": [
-    "Cadet Four attack with two doors",
-    "four attackers before two defenders; Two doors of cones in the background. Seek Side Superiority or Face Pass before finishing. With seven to nine add support or defender maintaining superiority. satin shot only with free line; Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Cadet Four attack with two gates",
+    "Four attackers before two defenders; Two cone gates in the background. Seek Side Superiority or Face Pass before finishing. With seven to nine add support or defender maintaining superiority. Low shot only with free line; Rotate.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-034": [
-    "Cadet · Finishing after change of orientation and control",
-    "A drives towards B, which finds C on the opposite lane. c Orient control towards a cone door and hit satin; Add Reference Defender with four or more. Rotate, without shooting with anyone in front.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Cadet · Finishing after switch of play and control",
+    "A drives towards B, which finds C on the opposite lane. C Orient control towards a cone gate and hit along the ground; Add Reference Defender with four or more. Rotate, without shooting with anyone in front.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-035": [
     "Cadet Central leads to free pivot",
-    "Four builders (start, two central and pivot) before two defenders. If the central defender has a free pass, he drives to attract and plays the pivot or other support. With more, add sides. Restart after theft and rotate.",
+    "Four builders (start, two central and pivot) before two defenders. If the central defender has a free pass, he drives to attract and plays the pivot or other support. With more, add sides. Restart after winning possession and rotate.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-036": [
@@ -3761,33 +3761,33 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-037": [
-    "Cadet Doorman reboots to attract and change side",
-    "The goalkeeper plays an open central defender; If the reference rival closes the inner pass, the central defender returns and the goalkeeper changes to the opposite support. progress to the opposite door. No pressure on goalkeeper; Rotate.",
+    "Cadet goalkeeper reboots to attract and change side",
+    "The goalkeeper plays an open central defender; If the reference rival closes the inner pass, the central defender returns and the goalkeeper changes to the opposite support. Progress to the opposite gate. No pressure on goalkeeper; Rotate.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-038": [
     "Cadet · Recovery with choice between pause and depth",
-    "Two teams play in background zones. After robbery, the new owner decides whether to attack depth with a pass or keep for support. If you lose again, reposition behind the ball. Wild if odd.",
+    "Two teams play in background zones. After winning possession, the new owner decides whether to attack depth with a pass or keep for support. If you lose again, reposition behind the ball. Wild if odd.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-039": [
     "Cadet Three against three with return from the interior",
-    "Three attack and three defend. After losing, two players return inside and the closest accompanies the possessor; The rival is looking for a two-door. With more, add pairs or wildcards. Change functions to theft.",
+    "Three attack and three defend. After losing, two players return inside and the closest accompanies the possessor; The rival is looking for a two-gate. With more, add pairs or wildcards. Change functions to winning possession.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-040": [
     "Cadet Pressure outlet after recovering near the bottom",
-    "Two teams play on doors. If he recovers near his own bottom, the new owner seeks side support or safety pass before progressing. The opposite accompanies without physically locking up. Restart after goal.",
+    "Two teams play on gates. If he recovers near his own bottom, the new owner seeks side support or safety pass before progressing. The opposite accompanies without physically locking up. Restart after goal.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-041": [
     "Cadet · Orient the central according to the pivot position",
-    "Four builders in front of two defenders. The closest one orients the center out when the pivot is covered; The second protects the inner line. With more, add supports. If there is no theft option, keep coverage.",
+    "Four builders in front of two defenders. The closest one orients the center out when the pivot is covered; The second protects the inner line. With more, add supports. If there is no winning possession option, keep coverage.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-042": [
     "Cadet Second defender's jump to the side pass",
-    "Two teams retain. The first defender accompanies the possessor and, when playing the band, the second takes the receiver's reference; The first goes to coverage. Rotate after theft and avoid dangerous entrances.",
+    "Two teams retain. The first defender accompanies the possessor and, when playing the band, the second takes the receiver's reference; The first goes to coverage. Rotate after winning possession and avoid dangerous entrances.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-043": [
@@ -3797,32 +3797,32 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b49-044": [
     "Cadet · Staggered defensive line against deep pass",
-    "Three attackers circulate before three defenders. One accompanies and the others are staggered to protect two final zones. Attackers score on receiving background control. add supports with more players; Rotate after theft.",
+    "Three attackers circulate before three defenders. One accompanies and the others are staggered to protect two final zones. Attackers score on receiving background control. Add supports with more players; Rotate after winning possession.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-045": [
     "Cadet · Side coverage when the central",
-    "Three attackers against three defenders. If the central defender accompanies the receiver, the close side defender closes the inner hole and the third protects depth. The attackers are looking for two doors. Rotate without dangerous contact.",
+    "Three attackers against three defenders. If the central defender accompanies the receiver, the close side defender closes the inner hole and the third protects depth. The attackers are looking for two gates. Rotate without dangerous contact.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-046": [
     "Cadet · Defense of two against one with support that returns",
-    "Two attackers advance before a timed defender; Another defender starts late and returns down a side lane to cover. The others alternate supports. point when crossing the door or recovering; Rotate all roles.",
+    "Two attackers advance before a timed defender; Another defender starts late and returns down a side lane to cover. The others alternate supports. Point when crossing the gate or recovering; Rotate all roles.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b49-047": [
     "Cadet Short Corner with option to change orientation",
-    "Punch plays Short and receiver decides to return or pass back to outside support to change side. It is finished at the door of cones only with a free path. respect competition rules; Rotate and alternate corner.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Punch plays Short and receiver decides to return or pass back to outside support to change side. It is finished at the cone gate only with a free path. Respect competition rules; Rotate and alternate corner.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-048": [
     "Cadet · Side foul with delayed arrival at the goal",
-    "Rehearse lateral foul with a low pass to the delayed support; A second companion offers return and the receiver chooses controlled shot before goalkeeper if there is free line. without human barrier or air shots; Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Rehearse lateral foul with a low pass to the delayed support; A second companion offers return and the receiver chooses controlled shot before goalkeeper if there is free line. Without human barrier or air shots; Rotate.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b49-049": [
     "Cadet · Free mobility download passes",
-    "As a couple, make comfortable passes and alternate with soft joint mobility and gait. With trio, alternate receivers. without opposition or fatigue; Pauses free of water and conversation.",
+    "As a pair, make comfortable passes and alternate with soft joint mobility and gait. With trio, alternate receivers. Without opposition or fatigue; Pauses free of water and conversation.",
     "Sustainable pace, breaks as needed, available water and heat adjustment."
   ],
   "cp-b49-050": [
@@ -3857,7 +3857,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b50-006": [
     "Cadet Four against two with outer support outlet",
-    "Four holders before two defenders, one of the holders offers breadth near the band. Conserve and score by connecting external support and internal receiver in successive passes. add holders with seven to nine assets; Rotate defenders.",
+    "Four holders before two defenders, one of the holders offers breadth near the band. Conserve and score by connecting external support and internal receiver in successive passes. Add holders with seven to nine assets; Rotate defenders.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-007": [
@@ -3872,22 +3872,22 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b50-009": [
     "Cadet Pass back after side break",
-    "The side starts on the outside after passing from the end; He arrives deep and looks for the midfielder who enters late. This controls and finishes before goalkeeper. toggle roles; No one crosses the path of the hit.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "The side starts on the outside after passing from the end; He arrives deep and looks for the midfielder who enters late. This controls and finishes before goalkeeper. Toggle roles; No one crosses the path of the hit.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-010": [
     "Cadet Attempt after forward diagonal support",
-    "The striker goes down diagonally to receive and unload the midfielder. A third party enters the released space, receives and ends before goalkeeper. rotate; Remove the previous ball before restarting.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "The striker goes down diagonally to receive and unload the midfielder. A third party enters the released space, receives and ends before goalkeeper. Rotate; Remove the previous ball before restarting.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-011": [
-    "Cadet Two-door shot after band superiority",
-    "Four attackers before two defenders. Create superiority on one side and finish satin to one of two cones doors, or switch sides. With seven to nine, add support or a defender while maintaining superiority. Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Cadet Two-gate shot after band superiority",
+    "Four attackers before two defenders. Create superiority on one side and finish along the ground to one of two cone gates, or switch sides. With seven to nine, add support or a defender while maintaining superiority. Rotate.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-012": [
     "Cadet · Central and pivot with weak side support",
-    "four builders and two defenders. A central defender plays pivot if he is free; If it receives pressure, it returns and connects with the opposite center. progress through a back door. With more, add open supports.",
+    "Four builders and two defenders. A central defender plays pivot if he is free; If it receives pressure, it returns and connects with the opposite center. Progress through a back gate. With more, add open supports.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-013": [
@@ -3897,27 +3897,27 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b50-014": [
     "Cadet · Starting from goalkeeper with central driving",
-    "Goalkeeper starts towards an open central, which drives if the defender does not jump or unloads the pivot. A second central offers return. progress towards opposite doors. Do not press the goalkeeper inside your zone.",
+    "Goalkeeper starts towards an open central, which drives if the defender does not jump or unloads the pivot. A second central offers return. Progress towards opposite gates. Do not press the goalkeeper inside your zone.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-015": [
     "Cadet · Recover with external and internal break",
-    "Two teams play in background zones. After robbery, offer a break on the outside and another on the inside if there are enough companions; With two per team, choose one. The holder can keep if both are closed. Rotate after goal.",
+    "Two teams play in background zones. After winning possession, offer a break on the outside and another on the inside if there are enough companions; With two per team, choose one. The holder can keep if both are closed. Rotate after goal.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-016": [
     "Cadet · Loss in band and coverage of the center",
-    "In play at two doors per background, if the band is lost in the band, the close player accompanies and the others protect the center before trying to recover. If the rival overcomes the pressure, retract. Wild if odd.",
+    "In play at two gates per background, if the band is lost in the band, the close player accompanies and the others protect the center before trying to recover. If the rival overcomes the pressure, retract. Wild if odd.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-017": [
     "Cadet · Three against two with return of the third defender",
-    "Three attackers in front of two defenders and a third who returns from behind. look for a two-door controlled ball; To robbery, investing sense. add supports with more players; Rotate all papers.",
+    "Three attackers in front of two defenders and a third who returns from behind. Look for a two-gate controlled ball; To winning possession, investing sense. Add supports with more players; Rotate all roles.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-018": [
     "Cadet · Closing of the pivot from two profiles",
-    "Four builders before two defenders. One defender orients to the central, the other covers the pivot; When the side changes, they exchange roles without crossing. Add holders with more players. Do not seek theft at any price.",
+    "Four builders before two defenders. One defender orients to the central, the other covers the pivot; When the side changes, they exchange roles without crossing. Add holders with more players. Do not seek winning possession at any price.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-019": [
@@ -3927,33 +3927,33 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b50-020": [
     "Cadet · Three line to change side and break",
-    "Three attackers circulate before three defenders. At the change of side, the line tils and the farthest defender protects depth from possible rupture. Two doors in the background. With more, add pairs or wildcard; Rotate.",
+    "Three attackers circulate before three defenders. At the change of side, the line tils and the farthest defender protects depth from possible rupture. Two gates in the background. With more, add pairs or wildcard; Rotate.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-021": [
     "Cadet · Alternate coverages in two against two",
-    "Two attackers seek to cross a door. When the next defender goes out to accompany, the partner protects his back; If the ball passes to the other attacker, they are relieved. With more, alternate supports and turns. No dangerous contact.",
+    "Two attackers seek to cross a gate. When the next defender goes out to accompany, the partner protects his back; If the ball passes to the other attacker, they are relieved. With more, alternate supports and turns. No dangerous contact.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-022": [
     "Cadet · Protect the pass between side and center",
-    "Three attackers against three defenders. Find reception behind the line by the interval between center and side; Defenders adjust distance and coverage. Add support with more players. Rotate after point or theft.",
+    "Three attackers against three defenders. Find reception behind the line by the interval between center and side; Defenders adjust distance and coverage. Add support with more players. Rotate after point or winning possession.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-023": [
     "Cadet throw-in with double support movement",
     "The punch resets according to the rules. One support approaches and another breaks to the bottom; Choose the free one and continue with a third pass. If there is no option, keep using security support. Rotate and respect distances.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-024": [
     "Cadet · Raso corner with swap of two receivers",
-    "Two receivers exchange heights before short serve; The pitcher plays free, which downloads the other to finish satin at the door of cones if it is clear. No human barrier or aerial shots. Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Two receivers exchange heights before short serve; The pitcher plays free, which downloads the other to finish along the ground at the cone gate if it is clear. No human barrier or aerial shots. Rotate.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-025": [
     "Cadet · Side-pass fender with a low pass",
     "Three attackers rehearse side foul against three defenders. One accompanies the receiver and the others protect the central area and depth. Respect regulatory distances, without human barrier or aerial shots. Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-026": [
     "Cadet · Reduced match with two-height start",
@@ -3961,47 +3961,47 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-027": [
-    "Cadet Three-on-three match with side doors",
-    "three against three at least. two doors per background; It is encouraged to change orientation if the rival closes one side. Free goal without minimum number of passes. With more, add pairs or wildcards. Rotate functions.",
+    "Cadet Three-on-three match with side gates",
+    "Three against three at least. Two gates per background; It is encouraged to change orientation if the rival closes one side. Free goal without minimum number of passes. With more, add pairs or wildcards. Rotate functions.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-028": [
     "Cadet · Party with external support after recovery",
-    "Two teams play on doors; After recovering, outside support is offered within the field. If you are free, use it to progress; If not, keep. Normal goal and extra point after departure by band. Wild if odd.",
+    "Two teams play on gates; After recovering, outside support is offered within the field. If you are free, use it to progress; If not, keep. Normal goal and extra point after departure by band. Wild if odd.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-029": [
     "Cadet · Ball ride and unloading support",
-    "Circular without opposition, alternating smooth pass and march to a free post. leave a fixed support for anyone to rest when they need; Fold posts with five or six. No marker or fatigue.",
-    "conversational pace, breaks as needed, available water and no added fatigue."
+    "Circular without opposition, alternating smooth pass and march to a free post. Leave a fixed support for anyone to rest when they need; Fold posts with five or six. No marker or fatigue.",
+    "Conversational pace, breaks as needed, available water and no added fatigue."
   ],
   "cp-b50-030": [
     "Cadet · Soft mobility in two lanes",
-    "Walking on parallel lanes with comfortable ankle, hip and shoulder mobility. Stop for a soft satin pass and continue walking. With trio, toggle receiver. breaks as needed and water available.",
-    "conversational pace, breaks as needed, available water and no added fatigue."
+    "Walking on parallel lanes with comfortable ankle, hip and shoulder mobility. Stop for a soft ground pass and continue walking. With trio, toggle receiver. Breaks as needed and water available.",
+    "Conversational pace, breaks as needed, available water and no added fatigue."
   ],
   "cp-b50-031": [
     "Youth and Senior · Safety Pass and Progressive Opening",
-    "Four diamond supports circulate with security return and opening to the opposite side. After the pass, change position walking and then jog. double posts if necessary; Do not sprint.",
+    "Four diamond supports circulate with security return and opening to the opposite side. After the pass, change position walking and then jog. Double posts if necessary; Do not sprint.",
     "Progressive pace, no sprints."
   ],
   "cp-b50-032": [
-    "Juvenile and Senior · rondo Technical without initial pressure",
-    "Outside holders circulate and a defender accompanies at first without stealing. After several laps, allow interceptions at a moderate pace. Rotate defender every minute. progress without maximum races.",
+    "Youth and Senior · rondo Technical without initial pressure",
+    "Outside holders circulate and a defender accompanies at first without stealing. After several laps, allow interceptions at a moderate pace. Rotate defender every minute. Progress without maximum races.",
     "Progressive pace, no sprints."
   ],
   "cp-b50-033": [
-    "Juvenile and Senior · Control oriented after return pass",
-    "A plays towards B, B returns and A switches to C, which receives a profile outside of a defensive reference. c Progresses and returns from bottom. Rotate positions, fold them if there are more players.",
+    "Youth and Senior · Control oriented after return pass",
+    "A plays towards B, B returns and A switches to C, which receives a profile outside of a defensive reference. C Progresses and returns from bottom. Rotate positions, fold them if there are more players.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-034": [
-    "Juvenile and Senior Vertical Pass with Discharge from the Back",
-    "A striker receives his back from his back to the reference defender and unloads the midfielder who arrives face to face. The midfielder chooses to connect with another support or restart. Rotate papers and alternate profile.",
+    "Youth and Senior Vertical Pass with Discharge from the Back",
+    "A striker receives his back from his back to the reference defender and unloads the midfielder who arrives face to face. The midfielder chooses to connect with another support or restart. Rotate roles and alternate profile.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-035": [
-    "Juvenile and Senior Driving to fix and go to the interval",
+    "Youth and Senior Driving to fix and go to the interval",
     "The possessor leads to a reference defender to attract him and seeks support between two cones. If the line closes, download back. A third player receives in the background. Rotate, without forcing a pass.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
@@ -4011,14 +4011,14 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-037": [
-    "Juvenile and Senior · Finishing after third man and inner rupture",
-    "The tip receives and unloads to the pivot, which connects with a partner who breaks inside. This controls and finishes before goalkeeper. the rest clears the path; Rotate positions and alternate side.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Youth and Senior · Finishing after third man and inner rupture",
+    "The tip receives and unloads to the pivot, which connects with a partner who breaks inside. This controls and finishes before goalkeeper. The rest clears the path; Rotate positions and alternate side.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-038": [
-    "Juvenile and Senior · Four against two with completion at doors",
-    "Four attackers before two defenders seek to finish in one of two cone doors by means of a back pass or change of orientation. With seven to nine add support or defender maintaining superiority. I hit satin and clear rail.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Youth and senior · 4v2 finishing through gates",
+    "Four attackers play against two defenders and aim to finish through one of two cone gates after a backward pass or a switch of play. With seven to nine players, add a support player or defender while maintaining numerical superiority. Keep the shot low and the lane clear.",
+    "Strike the ball with control and keep its path clear; retrieve balls on the signal and follow the rules."
   ],
   "cp-b50-039": [
     "Youth and Senior · Build with pivot that attracts the striker",
@@ -4026,148 +4026,148 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-040": [
-    "Juvenile and Senior · After robbery connect with support between lines",
-    "Two teams play in three stripes. After recovering, look for the receiver between lines if there is a safe pass; If not, keep until supports arrive. point when receiving deep. With two per team, alternate near and deep support.",
+    "Youth and Senior · After winning possession connect with support between lines",
+    "Two teams play in three stripes. After recovering, look for the receiver between lines if there is a safe pass; If not, keep until supports arrive. Point when receiving deep. With two per team, alternate near and deep support.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-041": [
-    "Juvenile and Senior · Jumping and coverage before the center of the center",
-    "four builders and two defenders. If the central defender leads, the close defender accompanies and the second protects the pivot; If it happens, they exchange reference without losing coverage. with more, add supports; Rotate.",
+    "Youth and Senior · Jumping and coverage before the center of the center",
+    "Four builders and two defenders. If the central defender leads, the close defender accompanies and the second protects the pivot; If it happens, they exchange reference without losing coverage. With more, add supports; Rotate.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-042": [
-    "Juvenile and Senior Three line with back pass protection",
+    "Youth and Senior Three line with back pass protection",
     "Three attackers circulate looking for a bottom line; Three defenders distribute accompaniment, inner coverage and protection of the back pass. Two reception areas. With more, add pairs or wildcards. Change roles when recovering.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-043": [
     "Youth and Senior Short Corner with Change to the Opposite Side",
-    "Rehearse a short corner with two supports; The receiver downloads back and the third player switches to a support from the opposite side. Finish to door of cones if there is free line. Rotate and respect rules and distances.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Rehearse a short corner with two supports; The receiver downloads back and the third player switches to a support from the opposite side. Finish to cone gate if there is free line. Rotate and respect rules and distances.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-044": [
-    "Juvenile and Senior · Side foul with double download option",
-    "Set pieces side; One receiver approaches and another stays behind. The launcher chooses the free one, which connects with a support or finishes to the door of cones. without human barrier; Respect distances. Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Youth and Senior · Side foul with double download option",
+    "Set pieces side; One receiver approaches and another stays behind. The launcher chooses the free one, which connects with a support or finishes to the cone gate. Without human barrier; Respect distances. Rotate.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b50-045": [
-    "Youth and Senior · Party with two doors and support between the lines",
-    "Two teams play on two doors per background. It is rewarded to receive in profile between defenders and keep before the goal, but every goal is worth. With two per team, allow free play. Wild if odd.",
+    "Youth and Senior · Party with two gates and support between the lines",
+    "Two teams play on two gates per background. It is rewarded to receive side-on between defenders and keep before the goal, but every goal is worth. With two per team, allow free play. Wild if odd.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-046": [
     "Youth and Senior · Reduced match with return after loss",
-    "Three against three at least at the doors of cones. After loss, the close one accompanies the ball and the others return to protect the bottom. The game is not stopped to correct until the ball comes out. With more, add pairs or wildcards.",
+    "Three against three at least at the cone gates. After loss, the close one accompanies the ball and the others return to protect the bottom. The game is not stopped to correct until the ball comes out. With more, add pairs or wildcards.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-047": [
     "Youth and Senior · Two Lane Progression Match",
-    "Two teams play on two doors per background. After attacking on one lane, they can change the other if the rival is concentrated; There is no obligation of passes. Wild if odd. Normal goal and feedback in pauses.",
+    "Two teams play on two gates per background. After attacking on one lane, they can change the other if the rival is concentrated; There is no obligation of passes. Wild if odd. Normal goal and feedback in pauses.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b50-048": [
-    "Juvenile and Senior Discharge circulation without opposition",
-    "Four supports retain at the pace of march; After passing, walk outside to a free post. With five or six, double posts. water and breaks as needed; No marker or high intensity stresses.",
-    "conversational pace, breaks as needed, available water and no added fatigue."
+    "Youth and Senior Discharge circulation without opposition",
+    "Four supports retain at the pace of march; After passing, walk outside to a free post. With five or six, double posts. Water and breaks as needed; No marker or high intensity stresses.",
+    "Conversational pace, breaks as needed, available water and no added fatigue."
   ],
   "cp-b50-049": [
     "Youth and Senior · Mobility and return pass in pairs",
-    "Make four comfortable passes per couple and alternate with soft joint mobility and walking. With trio, alternate receivers. maintain conversational pace and adapt to discomfort or fatigue; breaks as needed.",
-    "conversational pace, breaks as needed, available water and no added fatigue."
+    "Make four comfortable passes per pair and alternate with soft joint mobility and walking. With trio, alternate receivers. Maintain conversational pace and adapt to discomfort or fatigue; breaks as needed.",
+    "Conversational pace, breaks as needed, available water and no added fatigue."
   ],
   "cp-b50-050": [
     "Youth and Senior Walking tour with support exchange",
-    "In groups, walk through a wide circuit. At each corner, pass a partner and continue in the same direction. free individual pauses, without pressure or objective rhythm; Stop if discomfort appears.",
-    "conversational pace, breaks as needed, available water and no added fatigue."
+    "In groups, walk through a wide circuit. At each corner, pass a partner and continue in the same direction. Free individual pauses, without pressure or objective rhythm; Stop if discomfort appears.",
+    "Conversational pace, breaks as needed, available water and no added fatigue."
   ],
   "cp-b51-001": [
     "Acceleration of 15 meters after profile support",
-    "In separate lanes, starting from the profile and accelerating 15 m at a controlled high speed, leaving at least 10 m of braking. Toggle profile. One output per batch, maximum five; recover 120 s.",
-    "high quality of execution; Only players prepared and with full warm up. stop in the face of pain, loss of technique or fatigue; recover completely."
+    "In separate lanes, starting from the profile and accelerating 15 m at a controlled high speed, leaving at least 10 m of braking. Toggle profile. One output per set, maximum five; recover 120 s.",
+    "High quality of execution; Only players prepared and with full warm up. Stop in the face of pain, loss of technique or fatigue; recover completely."
   ],
   "cp-b51-002": [
-    "ten-meter thrown progression",
-    "Perform 10 m of progressive approach, 10 m fast with a stable technique and 12 m of deceleration. Individual lane, one departure per batch, maximum five and 120 s of pause. Do not pursue maximum marks.",
-    "high quality of execution; Only players prepared and with full warm up. stop in the face of pain, loss of technique or fatigue; recover completely."
+    "Ten-meter thrown progression",
+    "Perform 10 m of progressive approach, 10 m fast with a stable technique and 12 m of deceleration. Individual lane, one departure per set, maximum five and 120 s of pause. Do not pursue maximum marks.",
+    "High quality of execution; Only players prepared and with full warm up. Stop in the face of pain, loss of technique or fatigue; recover completely."
   ],
   "cp-b51-003": [
     "Reactive output with passage to longitudinal space",
-    "A support rolls a ball into the runner's path, which accelerates 12–15 m in its own lane and controls before the braking zone. One attempt per batch, maximum five and 120 s of recovery. alternate support.",
-    "high quality of execution; Only players prepared and with full warm up. stop in the face of pain, loss of technique or fatigue; recover completely."
+    "A support rolls a ball into the runner's path, which accelerates 12–15 m in its own lane and controls before the braking zone. One attempt per set, maximum five and 120 s of recovery. Alternate support.",
+    "High quality of execution; Only players prepared and with full warm up. Stop in the face of pain, loss of technique or fatigue; recover completely."
   ],
   "cp-b51-004": [
     "Diagonal acceleration after technical braking",
-    "Progress 6 m, slow down before a mark and orient the body to accelerate another 8 m diagonally. Leave final braking space. One action per batch, maximum five, with 120 s of pause; Alternate side.",
-    "high quality of execution; Only players prepared and with full warm up. stop in the face of pain, loss of technique or fatigue; recover completely."
+    "Progress 6 m, slow down before a mark and orient the body to accelerate another 8 m diagonally. Leave final braking space. One action per set, maximum five, with 120 s of pause; Alternate side.",
+    "High quality of execution; Only players prepared and with full warm up. Stop in the face of pain, loss of technique or fatigue; recover completely."
   ],
   "cp-b51-005": [
     "Unchecked unchecked reaction in lanes",
-    "The pin gives a signal and the runner executes a break of 12 m at a controlled high rate; Receive satin if the pass is accurate. Brake in free zone and change papers. One start per batch, maximum five per player, 120 s of pause.",
-    "high quality of execution; Only players prepared and with full warm up. stop in the face of pain, loss of technique or fatigue; recover completely."
+    "The passer gives a signal and the runner executes a break of 12 m at a controlled high rate; Receive satin if the pass is accurate. Brake in free zone and change roles. One start per set, maximum five per player, 120 s of pause.",
+    "High quality of execution; Only players prepared and with full warm up. Stop in the face of pain, loss of technique or fatigue; recover completely."
   ],
   "cp-b51-006": [
     "Vertical power with stabilized landing",
-    "From stable position, perform four vertical jumps of good quality, one by one, stabilizing each landing two seconds. Up to three batches with 90 s of recovery. No ballast, do not look for fatigue or maximum height if technique is lost.",
-    "technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
+    "From stable position, perform four vertical jumps of good quality, one by one, stabilizing each landing two seconds. Up to three sets with 90 s of recovery. No ballast, do not look for fatigue or maximum height if technique is lost.",
+    "Technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
   ],
   "cp-b51-007": [
     "Strength unilateral with slow descent and steady climb",
-    "Lunge Static without weight, three seconds descent and firm climb; Six repetitions per leg at most per batch, up to three batches with 90 s of pause. Adjust amplitude, leave repetitions in reserve and avoid failure.",
-    "technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
+    "Lunge Static without weight, three seconds descent and firm climb; Six repetitions per leg at most per set, up to three sets with 90 s of pause. Adjust amplitude, leave repetitions in reserve and avoid failure.",
+    "Technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
   ],
   "cp-b51-008": [
     "Flexing of arms with pause and rapid extension",
-    "In clean soil, perform 5–8 push-ups with controlled descent, short pause and firm extension without taking off hands. Adapt by supporting knees or on a fixed surface. up to three batches, 90 s of pause; Leave two or more repetitions in reserve.",
-    "technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
+    "In clean soil, perform 5–8 push-ups with controlled descent, short pause and firm extension without taking off hands. Adapt by supporting knees or on a fixed surface. Up to three sets, 90 s of pause; Leave two or more repetitions in reserve.",
+    "Technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
   ],
   "cp-b51-009": [
     "Individual side jumps with stable reception",
-    "Jump sideways a short distance, land on both feet and stabilize before repeating to the other side. Four per side, up to three batches with 90 s of recovery. No high obstacles or competition.",
-    "technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
+    "Jump sideways a short distance, land on both feet and stabilize before repeating to the other side. Four per side, up to three sets with 90 s of recovery. No high obstacles or competition.",
+    "Technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
   ],
   "cp-b51-010": [
     "One-sided Slow Tempo Twin and Control",
-    "Perform up to eight heel lifts per leg with slow descent and stable support if necessary. up to three batches with 90 s of pause; Stop before failure, adapt to bilateral if control is lost.",
-    "technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
+    "Perform up to eight heel lifts per leg with slow descent and stable support if necessary. Up to three sets with 90 s of pause; Stop before failure, adapt to bilateral if control is lost.",
+    "Technical supervision; No fault, external loads or forced repetitions. Adapt to level and maturation."
   ],
   "cp-b51-011": [
     "Three-minute intervals in wide circuit",
-    "Circulating in an oval without crossings at a sustainable live rate (perceived effort 7–8/10), for 180 sec. Recover walking 90 s. up to four batches; Individualize rhythm, reduce by heat or fatigue.",
-    "Individualized living effort, not maximum. reduce load according to fatigue, heat and recovery; water available."
+    "Circulating in an oval without crossings at a sustainable live rate (perceived effort 7–8/10), for 180 sec. Recover walking 90 s. Up to four sets; Individualize rhythm, reduce by heat or fatigue.",
+    "Individualized living effort, not maximum. Reduce load according to fatigue, heat and recovery; water available."
   ],
   "cp-b51-012": [
     "Reduced play of continuity with replacement ball",
-    "Two teams keep with a wild if odd. Replenish a single ball when it comes out and maintain intense sustainable play for 120 s; 90 s of recovery, up to five batches. adjust opposition and space to the level; Do not pursue exhaustion.",
-    "Individualized living effort, not maximum. reduce load according to fatigue, heat and recovery; water available."
+    "Two teams keep with a wild if odd. Replenish a single ball when it comes out and maintain intense sustainable play for 120 s; 90 s of recovery, up to five sets. Adjust opposition and space to the level; Do not pursue exhaustion.",
+    "Individualized living effort, not maximum. Reduce load according to fatigue, heat and recovery; water available."
   ],
   "cp-b51-013": [
     "Alternate driving and running intervals without ball",
-    "In separate round-trip lanes, alternate controlled fast driving and run without the ball after delivery to support. Maintain Sustainable Live Rhythm 120s; Walk 90 s, up to five batches. No maximum repeated sprints.",
-    "Individualized living effort, not maximum. reduce load according to fatigue, heat and recovery; water available."
+    "In separate round-trip lanes, alternate controlled fast driving and run without the ball after delivery to support. Maintain Sustainable Live Rhythm 120s; Walk 90 s, up to five sets. No maximum repeated sprints.",
+    "Individualized living effort, not maximum. Reduce load according to fatigue, heat and recovery; water available."
   ],
   "cp-b51-014": [
     "Directional possession of four against two in intervals",
-    "Four possessors before two defenders, seeking to progress to the opposite half. Rotate defenders every 40 s. batches of 120 s and 90 s of recovery, up to five; Add holders with seven to nine assets. Adjust pressure to individual stress.",
-    "Individualized living effort, not maximum. reduce load according to fatigue, heat and recovery; water available."
+    "Four possessors before two defenders, seeking to progress to the opposite half. Rotate defenders every 40 s. Sets of 120 s and 90 s of recovery, up to five; Add holders with seven to nine assets. Adjust pressure to individual stress.",
+    "Individualized living effort, not maximum. Reduce load according to fatigue, heat and recovery; water available."
   ],
   "cp-b51-015": [
     "Interval race with changes of pace by brands",
-    "Travel unidirectional circuit alternating 30 s of live rhythm and 30 s moderate for 180 s. Recover walking 90 s, up to four batches. maintain technical control; Reduce if it does not recover or it is hot.",
-    "Individualized living effort, not maximum. reduce load according to fatigue, heat and recovery; water available."
+    "Travel unidirectional circuit alternating 30 s of live rhythm and 30 s moderate for 180 s. Recover walking 90 s, up to four sets. Maintain technical control; Reduce if it does not recover or it is hot.",
+    "Individualized living effort, not maximum. Reduce load according to fatigue, heat and recovery; water available."
   ],
   "cp-b51-016": [
-    "Pass wheel with face and open profile supports",
-    "Four positions in rhombus: Receive in profile, download the face partner and change the meaning after three actions. Double positions with more players. Start walking, progress to jog and add dynamic mobility.",
+    "Pass wheel with face and open body position supports",
+    "Four positions in rhombus: receive side-on, download the face partner and change the meaning after three actions. Double positions with more players. Start walking, progress to jog and add dynamic mobility.",
     "Progressive pace, no sprints."
   ],
   "cp-b51-017": [
     "Dynamic mobility and passing in longitudinal lanes",
-    "Couples advance in parallel lanes with gentle hip and ankle mobility and alternate saturation passes. return walking outside. With trio toggle receiver. Progress the rhythm without sprints.",
+    "Pairs advance in parallel lanes with gentle hip and ankle mobility and alternate saturation passes. Return walking outside. With trio toggle receiver. Progress the rhythm without sprints.",
     "Progressive pace, no sprints."
   ],
   "cp-b51-018": [
     "Pass between lines with pre-reception orientation",
-    "A plays towards B between two references; B Check both profiles before receiving and controls C, which changes its height. If closed, return to A. rotate; Optional reference defender with five.",
+    "A plays towards B between two references; B Check both profiles before receiving and controls C, which changes its height. If closed, return to A. Rotate; Optional reference defender with five.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-019": [
@@ -4177,7 +4177,7 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b51-020": [
     "Possession with double pivot stepped",
-    "four possessors before two defenders; Two interior supports are staggered, never at the same height. Find the free and change side if it closes. with more, add amplitude; Rotate defenders and functions.",
+    "Four possessors before two defenders; Two interior supports are staggered, never at the same height. Find the free and change side if it closes. With more, add amplitude; Rotate defenders and functions.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-021": [
@@ -4187,28 +4187,28 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b51-022": [
     "Positional game with free receiver in the last slot",
-    "Four possessors before two defenders, with support in the last slot. seek deep reception without rushing; After receiving, return to the start maintaining possession. With seven to nine add supports, rotate roles.",
+    "Four possessors before two defenders, with support in the last slot. Seek deep reception without rushing; After receiving, return to the start maintaining possession. With seven to nine add supports, rotate roles.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-023": [
     "Termination of arrival from the second line after fixing the tip",
-    "the tip fixed to a reference defender and unloads to the midfielder; A third player arrives inside and finishes off after a low pass. toggle side; An active shot, prepared goalkeeper and props out of path.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "The tip fixed to a reference defender and unloads to the midfielder; A third player arrives inside and finishes off after a low pass. Toggle side; An active shot, prepared goalkeeper and props out of path.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-024": [
     "Center back with alternate arrival at two heights",
     "Extreme comes to the bottom with the ball; An attacker occupies first support and another arrives late. The passer decides to pass back according to the position of the goalkeeper. Only the chosen one finishes off; The other clears lane. Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-025": [
     "Attack of three against two with shot and return",
-    "Three attackers are looking for a two-door shot against two defenders; A sixth acts as a reboot support. If they lose, they return to protect their own door. add supports with more assets; Rotate all papers.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Three attackers are looking for a two-gate shot against two defenders; A sixth acts as a reboot support. If they lose, they return to protect their own gate. Add supports with more assets; Rotate all roles.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-026": [
     "Attempt after rupture of the end to the back of the side",
-    "The midfielder receives from a central defender; The end part opens and breaks diagonally after the side reference. He receives a pass to space and ends before goalkeeper. control outside the goalkeeper's zone; Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "The midfielder receives from a central defender; The end part opens and breaks diagonally after the side reference. He receives a pass to space and ends before goalkeeper. Control outside the goalkeeper's zone; Rotate.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-027": [
     "Home 4-2-3-1 with pivot that frees the side",
@@ -4217,12 +4217,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b51-028": [
     "Exit with goalkeeper and central that breaks the first line",
-    "Goalkeeper starts towards Central Open. If you do not receive pressure, lead to overcome first reference; If the rival jumps, plays the pivot or returns. progress to the opposite door. Rotate and protect the doorman's area.",
+    "Goalkeeper starts towards Central Open. If you do not receive pressure, lead to overcome first reference; If the rival jumps, plays the pivot or returns. Progress to the opposite gate. Rotate and protect the goalkeeper's area.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-029": [
     "Superiority construction with third man after pressure",
-    "four builders before two pressure. The first receiver download and the third is offered behind the rival first line. If you are not free, change side. With more, add outside supports. Rotate.",
+    "Four builders before two pressure. The first receiver download and the third is offered behind the rival first line. If you are not free, change side. With more, add outside supports. Rotate.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-030": [
@@ -4231,8 +4231,8 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-031": [
-    "Robbery and attack on the forward side space",
-    "Two teams play on two doors per background. After robbery, identify outer space left by rival ahead; Attack if there is support, or ensure possession. When losing, inner return. Wild if odd.",
+    "Winning possession and attack on the forward side space",
+    "Two teams play on two gates per background. After winning possession, identify outer space left by rival ahead; Attack if there is support, or ensure possession. When losing, inner return. Wild if odd.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-032": [
@@ -4261,8 +4261,8 @@ window.CP_EN_LIBRARY = {
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-037": [
-    "third man break defensive line",
-    "Three attackers combine discharge and break before three defenders. One accompanies receiver, another protects the interval and the third controls depth. Score by reception in background or theft; Rotate with more players.",
+    "Third man break defensive line",
+    "Three attackers combine discharge and break before three defenders. One accompanies receiver, another protects the interval and the third controls depth. Score by reception in background or winning possession; Rotate with more players.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-038": [
@@ -4272,47 +4272,47 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b51-039": [
     "Block timing against direct attack",
-    "Three attackers progress towards two doors and three defenders step back, pointing out and avoiding passing to the back. The close defender timed until there is coverage. With more, add pairs or wildcards.",
+    "Three attackers progress towards two gates and three defenders step back, pointing out and avoiding passing to the back. The close defender timed until there is coverage. With more, add pairs or wildcards.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-040": [
     "Offensive corner with drag and arrival to the second space",
-    "Rehearse Corner Satin: An attacker approaches and drags reference without blocking; Another arrives in delayed space to receive and finish. an active goalkeeper; Do not simultaneous finishing, no contact on locks. Rotate punch and receivers.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Rehearse Corner Satin: An attacker approaches and drags reference without blocking; Another arrives in delayed space to receive and finish. An active goalkeeper; Do not simultaneous finishing, no contact on locks. Rotate punch and receivers.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-041": [
     "Defensive corner with three references output",
-    "Rehearse a corner with three defenders: one protects a nearby area, another central zone and the other is offered outside to leave after intercepting. Three attackers included punch if there are six field; With four, two attackers and two defenders alternating zone and exit. Prepared doorman; No contacts or air balls.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Rehearse a corner with three defenders: one protects a nearby area, another central zone and the other is offered outside to leave after intercepting. Three attackers included punch if there are six field; With four, two attackers and two defenders alternating zone and exit. Prepared goalkeeper; No contacts or air balls.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-042": [
     "Indirect foul with feint and pass to the free side",
-    "Rehearse indirect reset: A support approaches without touching and the pitcher goes to the second, which downloads a third party to finish satin at the door of cones. respect distances; No human barrier. Rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Rehearse indirect reset: A support approaches without touching and the pitcher goes to the second, which downloads a third party to finish along the ground at the cone gate. Respect distances; No human barrier. Rotate.",
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-043": [
     "Throw-in with third man and security return",
     "Punch has short support, inner support and deep receiver. The first discharges inside, which seeks depth if it is free; If not, return to reinstatement punch. Rotate and comply with reset rules.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-044": [
     "Defender side kick with reference marking and coverage",
     "Three attackers rehearse side kick; Three defenders distribute next receiver, inner pass and depth. After intercepting, seek free support. With more, add pairs. Respect distances and rotate.",
-    "Controlled hit and clear path; Collection after sign and respect of the rules."
+    "Controlled hit and clear path; retrieve balls on the signal and respect of the rules."
   ],
   "cp-b51-045": [
     "Directional party with security support and breakup",
-    "Three against three at least two doors per background. The normal goal is worth; A rupture is awarded after security support. With more, add pairs or wildcards. Correct in pauses and allow free play.",
+    "Three against three at least two gates per background. The normal goal is worth; A rupture is awarded after security support. With more, add pairs or wildcards. Correct in pauses and allow free play.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-046": [
     "Match with a bottom out and counterattack at the gates",
-    "A team builds from goalkeeper with goalkeeper and looks for two opposite doors; The other, if he steals, ends up in goal. with four from the field, 2 against 2; Change equipment and sense of tasks for batches. an active goalkeeper.",
+    "A team builds from goalkeeper with goalkeeper and looks for two opposite gates; The other, if he steals, ends up in goal. With four from the field, 2 against 2; Change equipment and sense of tasks for sets. An active goalkeeper.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-047": [
     "Reduced match with system changes on reboots",
-    "three against three or more on doors. In a reboot, a team starts with two low supports and one high; In another, one low and two high. Then free play. With more, add pairs or wildcard; Rotate and comment on solutions.",
+    "Three against three or more on gates. In a reboot, a team starts with two low supports and one high; In another, one low and two high. Then free play. With more, add pairs or wildcard; Rotate and comment on solutions.",
     "Prioritize decision and support; Adapted opposition and no dangerous inputs."
   ],
   "cp-b51-048": [
@@ -4322,12 +4322,12 @@ window.CP_EN_LIBRARY = {
   ],
   "cp-b51-049": [
     "Regeneration with a low pass and a march between supports",
-    "Circular unopposed with four supports and walk after passing. Double positions with more players. conversational pace, without marker or demand for repetitions; stop or adapt according to discomfort.",
-    "conversational pace, breaks as needed and no added fatigue."
+    "Circular unopposed with four supports and walk after passing. Double positions with more players. Conversational pace, without marker or demand for repetitions; stop or adapt according to discomfort.",
+    "Conversational pace, breaks as needed and no added fatigue."
   ],
   "cp-b51-050": [
     "Individual recovery mobility with a stationary ball",
-    "Each player has personal space. Alternate comfortable movements of the ankles, hips and shoulders with walking with the ball a few meters. breaks as needed and water; No bouncing or forced stretching.",
-    "conversational pace, breaks as needed and no added fatigue."
+    "Each player has personal space. Alternate comfortable movements of the ankles, hips and shoulders with walking with the ball a few meters. Breaks as needed and water; No bouncing or forced stretching.",
+    "Conversational pace, breaks as needed and no added fatigue."
   ]
 };
