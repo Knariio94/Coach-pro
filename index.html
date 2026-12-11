@@ -595,7 +595,7 @@ button.cp-feedback-done{outline:2px solid #22c55e;outline-offset:-2px}
 <script src="./technical-en.js"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V0.96.0';
+const CP_APP_VERSION='V0.96.1';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -2871,7 +2871,7 @@ async function cpTplEnsure(){
  if(cpTplStatus!=='idle')return;
  cpTplStatus='loading';
  try{
-  const res=await fetch('./plantillas-pack.json',{cache:'no-cache'});
+  const res=await fetch('./plantillas-pack.json?v=0961',{cache:'no-cache'});
   if(!res.ok)throw Error('Catálogo no publicado');
   const raw=await res.text();if(raw.length>CP_TPL_LIMIT)throw Error('Archivo demasiado grande');
   cpTplPack=cpTplValidate(JSON.parse(raw));cpTplStatus='ready';cpTplSource='official';
