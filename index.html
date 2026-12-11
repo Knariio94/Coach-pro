@@ -690,7 +690,7 @@ button.cp-feedback-done{outline:2px solid #22c55e;outline-offset:-2px}
 <script src="./technical-en.js"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V0.99.13';
+const CP_APP_VERSION='V0.99.14';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -2774,7 +2774,7 @@ let cp85Lang=cp85Language(),cp85AuthOpen=false,cp852WelcomeAnimated=false;
 const CP852_CONNECTED={es:'Cuenta conectada',en:'Account connected',pt:'Conta ligada',fr:'Compte connecté',it:'Account connesso',de:'Konto verbunden'};
 function cp85Stadium(){return '<svg class="cp85-stadium" viewBox="0 0 900 1100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="cp85sky" x2="0" y2="1"><stop stop-color="#08131d"/><stop offset="1" stop-color="#1b4338"/></linearGradient><linearGradient id="cp85grass" x2="0" y2="1"><stop stop-color="#255840"/><stop offset="1" stop-color="#123628"/></linearGradient><radialGradient id="cp85light"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".24" stop-color="#d8f3d9" stop-opacity=".24"/><stop offset="1" stop-color="#c1f1d2" stop-opacity="0"/></radialGradient><pattern id="cp85seats" width="12" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#91aa9c" opacity=".35"/><circle cx="9" cy="7" r=".8" fill="#c6d6c9" opacity=".22"/></pattern></defs><rect width="900" height="1100" fill="url(#cp85sky)"/><path d="M0 180Q450 65 900 180V530H0Z" fill="#12262a"/><path d="M0 242Q450 137 900 242V478H0Z" fill="url(#cp85seats)"/><path d="M0 214Q450 102 900 214M0 292Q450 193 900 292M0 372Q450 283 900 372M0 452Q450 383 900 452" fill="none" stroke="#698478" stroke-opacity=".38" stroke-width="5"/><path d="M0 130L190 95M710 95L900 130" stroke="#abc8be" stroke-opacity=".7" stroke-width="9"/><g fill="#e7ffeb"><rect x="15" y="126" width="140" height="15" rx="4"/><rect x="745" y="126" width="140" height="15" rx="4"/></g><ellipse cx="88" cy="140" rx="245" ry="265" fill="url(#cp85light)"/><ellipse cx="812" cy="140" rx="245" ry="265" fill="url(#cp85light)"/><path d="M0 515L900 515V1100H0Z" fill="url(#cp85grass)"/><g fill="#91cb70" opacity=".11"><path d="M0 530H900V575H0Z"/><path d="M0 620H900V685H0Z"/><path d="M0 750H900V835H0Z"/><path d="M0 930H900V1050H0Z"/></g><g stroke="#d3ead5" stroke-width="3" fill="none" opacity=".48"><path d="M250 535H650L960 1100H-60Z"/><path d="M98 812H802M385 535H515L550 590H350Z"/><ellipse cx="450" cy="812" rx="91" ry="35"/></g><g fill="none" stroke="#b4ed52" stroke-width="3" opacity=".32" stroke-dasharray="9 9"><path d="M200 930Q320 810 470 700T690 575"/></g><g fill="#b4ed52" opacity=".45"><circle cx="200" cy="930" r="8"/><circle cx="470" cy="700" r="8"/><circle cx="690" cy="575" r="8"/></g></svg>'}
 let cp86Seen=false;try{cp86Seen=localStorage.getItem('coachpro-tour-complete-v1')==='1'}catch{}
-const CP86_GATE={es:'Antes de entrar, descubre COACH PRO (42 s). Solo la primera vez.',en:'Before entering, discover COACH PRO (42 s). First visit only.',pt:'Antes de entrar, descobre COACH PRO (42 s). Só na primeira vez.',fr:'Avant d’entrer, découvrez COACH PRO (42 s). Première visite uniquement.',it:'Prima di entrare, scopri COACH PRO (42 s). Solo la prima volta.',de:'Entdecke zuerst COACH PRO (42 s). Nur beim ersten Besuch.'};
+const CP86_GATE={es:'Antes de entrar, descubre COACH PRO (32 s). Solo la primera vez.',en:'Before entering, discover COACH PRO (32 s). First visit only.',pt:'Antes de entrar, descobre COACH PRO (32 s). Só na primeira vez.',fr:'Avant d’entrer, découvrez COACH PRO (32 s). Première visite uniquement.',it:'Prima di entrare, scopri COACH PRO (32 s). Solo la prima volta.',de:'Entdecke zuerst COACH PRO (32 s). Nur beim ersten Besuch.'};
 function welcomeView(){
  const t=CP85_TEXT[cp85Lang],a=cpCloudAccount;
  const animate=!cp852WelcomeAnimated;cp852WelcomeAnimated=true;
@@ -2783,7 +2783,7 @@ function welcomeView(){
  const langs=[['es','Español'],['en','English'],['pt','Português'],['fr','Français'],['it','Italiano'],['de','Deutsch']];
  const select='<label class="sr-only" for="cp85-lang">'+t[1]+'</label><select id="cp85-lang" aria-label="'+t[1]+'">'+langs.map(([k,n])=>'<option value="'+k+'" '+(k===cp85Lang?'selected':'')+'>'+n+'</option>').join('')+'</select>';
  const form='<label class="field">'+t[10]+'<input id="cp-cloud-email" type="email" autocomplete="username" maxlength="254" placeholder="tu@email.com"></label><label class="field">'+t[11]+'<input id="cp-cloud-password" type="password" autocomplete="current-password" maxlength="128"></label><div class="actions"><button id="cp-cloud-login" class="primary">'+t[12]+'</button><button id="cp-cloud-signup">'+t[13]+'</button></div><p id="cp-cloud-message" role="status" aria-live="polite">'+esc(cpCloudMessage||'')+'</p><button id="cp85-auth-close">'+t[14]+'</button>';
- const tour=(!cp86Seen||!cp85AuthOpen||a)?'<button type="button" class="cp86-launch" id="cp86-launch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg>'+CP86_TOUR[cp85Lang].launch+' · 42 s</button>':'';
+ const tour=(!cp86Seen||!cp85AuthOpen||a)?'<button type="button" class="cp86-launch" id="cp86-launch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg>'+CP86_TOUR[cp85Lang].launch+' · 32 s</button>':'';
  let access=a?account+'<button class="primary" data-tab="home">'+t[9]+' →</button>':cp85AuthOpen?form:'<button class="primary" id="cp85-auth-open">'+t[7]+' →</button><button data-tab="home">'+t[8]+'</button><p>'+t[15]+'</p>';
  if(!cp86Seen){access=(a?account:'')+'<button class="primary" disabled aria-disabled="true">🔒 '+t[9]+'</button><p>'+CP86_GATE[cp85Lang]+'</p>';} 
  return '<section class="cp85-welcome'+(animate?' cp852-intro':'')+'" lang="'+cp85Lang+'">'+cp85Stadium()+'<div class="cp85-shell"><div class="cp85-top"><span class="eyebrow">'+t[0]+'</span>'+select+'</div><div class="cp85-emblem" aria-hidden="true"><img src="./icon.svg?v=0960" alt=""></div><div class="cp85-brand"><h1 class="brand-word">COACH <span>PRO</span></h1><p class="brand-line">'+t[2]+'</p></div><p class="cp85-description">'+t[3]+'</p><div class="cp85-features"><span>'+homeIcon('session')+t[4]+'</span><span>'+homeIcon('board')+t[5]+'</span><span>'+homeIcon('week')+t[6]+'</span></div><div class="cp85-access">'+access+tour+(cp85Lang!=='es'?'<p>'+t[16]+'</p>':'')+'</div><p class="cp85-credits">'+t[17]+' · '+CP_APP_VERSION+'<small>Designed by Jose Santos</small></p></div></section>';
@@ -2791,7 +2791,7 @@ function welcomeView(){
 document.addEventListener('change',e=>{if(e.target.id!=='cp85-lang')return;if(cpCloudBusy){e.target.value=cp85Lang;return}const v=e.target.value;if(!Object.hasOwn(CP85_TEXT,v))return;cp85Lang=v;try{localStorage.setItem('coachpro-language-v1',v)}catch{}render();document.getElementById('cp85-lang')?.focus()});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||tab!=='welcome'||cpCloudBusy)return;if(b.id==='cp85-auth-open'||b.id==='cp85-auth-close'){cp85AuthOpen=b.id==='cp85-auth-open';cpCloudMessage='';render();document.getElementById(cp85AuthOpen?'cp-cloud-email':'cp85-auth-open')?.focus()}});
 
-/* V0.87.13: seven scenes, six seconds each; no network, audio, or account required. */
+/* V0.87.13: seven scenes, variable durations (32 seconds total); no network, audio, or account required. */
 const CP86_TOUR={
  es:{launch:'Descubre Coach Pro',skip:'Salir',back:'Anterior',next:'Siguiente',pause:'Pausar',play:'Reanudar',replay:'Repetir',finish:'Finalizar',step:'Función',slides:[
  ['Entrena a tu manera','Genera sesiones adaptadas a tus jugadores, objetivo y tiempo.'],
@@ -2847,7 +2847,7 @@ function cp86Illustration(i){
  return '<svg viewBox="0 0 300 190" aria-hidden="true" focusable="false">'+art+'</svg>';
 }
 let cp86State=null;
-const CP86_MS=6000;
+const CP86_MS=[4000,5000,4000,5000,4000,4000,6000];
 function cp86Close(){
  if(!cp86State)return;const s=cp86State;cp86State=null;clearInterval(s.timer);
  if(s.el.open)s.el.close();s.el.remove();if(s.trigger?.isConnected)s.trigger.focus();
@@ -2866,7 +2866,7 @@ function cp86Render(){
 }
 function cp86Update(){
  const s=cp86State;if(!s)return;const t=CP86_TOUR[s.lang];
- const progress=s.el.querySelector('.cp86-stepbar .current i');if(progress)progress.style.width=Math.min(100,s.elapsed/CP86_MS*100)+'%';
+ const progress=s.el.querySelector('.cp86-stepbar .current i');if(progress)progress.style.width=Math.min(100,s.elapsed/CP86_MS[s.index]*100)+'%';
  s.el.dataset.paused=String(!s.playing);
  s.el.querySelector('#cp86-play').textContent=s.ended?t.replay:s.playing?t.pause:t.play;
 }
@@ -2879,7 +2879,7 @@ function cp86Tick(){
  const now=performance.now(),delta=Math.max(0,now-s.last);s.last=now;
  if(!s.playing||document.hidden)return;
  s.elapsed+=delta;
- if(s.elapsed>=CP86_MS){if(s.index<CP86_TOUR[s.lang].slides.length-1){cp86Go(s.index+1);return}s.elapsed=CP86_MS;s.playing=false;s.ended=true;if(!cp86Seen){cp86Seen=true;try{localStorage.setItem('coachpro-tour-complete-v1','1')}catch{}render();s.trigger=document.getElementById('cp86-launch');s.el.querySelector('#cp86-next').disabled=false;}}
+ if(s.elapsed>=CP86_MS[s.index]){if(s.index<CP86_TOUR[s.lang].slides.length-1){cp86Go(s.index+1);return}s.elapsed=CP86_MS[s.index];s.playing=false;s.ended=true;if(!cp86Seen){cp86Seen=true;try{localStorage.setItem('coachpro-tour-complete-v1','1')}catch{}render();s.trigger=document.getElementById('cp86-launch');s.el.querySelector('#cp86-next').disabled=false;}}
  cp86Update();
 }
 function cp86Open(trigger){
