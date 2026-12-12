@@ -1034,7 +1034,7 @@ summary{font-size:14px}
 <script src="./technical-en.js"></script><script src="./support.js?v=1000"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V1.0.18';
+const CP_APP_VERSION='V1.0.19';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -1667,14 +1667,14 @@ function cp109Pool(s,v,min=null,exclude=[]){
 }
 function cp109Fit(s){
  const slots=cp109Slots(s),d=Number(s.d);if(!slots||!Number.isInteger(d)||d<4||d>180)return null;
- const pools=[compatiblePool(cp109Warm(s,slots),'Activación',null),...slots.map(v=>cp109Pool(s,v))].map(p=>genRank(p));
+ const weights=recentTaskWeights(),pools=[compatiblePool(cp109Warm(s,slots),'Activación',null),...slots.map(v=>cp109Pool(s,v))].map(p=>genRank(p,[],1,weights));
  if(pools.some(p=>!p.length))return null;
- const maps=pools.map((p,i)=>{let m=new Map();const fixed=i?slots[i-1].min:'';for(let t of p){const r=taskRange(t);if(!r)continue;for(let n=Math.max(1,r.tmin);n<=Math.min(d-3,r.tmax);n++){if(fixed&&n!==Number(fixed))continue;if(!m.has(n))m.set(n,[]);m.get(n).push(t)}}return m});
+ const maps=pools.map((p,i)=>{let m=new Map();const fixed=i&&slots[i-1].min?Number(slots[i-1].min):null;for(let t of p){const r=taskRange(t);if(!r)continue;const lo=Math.max(1,r.tmin,fixed??1),hi=Math.min(d-3,r.tmax,fixed??d-3);for(let n=lo;n<=hi;n++){if(!m.has(n))m.set(n,[]);m.get(n).push(t)}}return m});
  if(maps.some(m=>!m.size))return null;
  const ideal=minutes(d),times=maps.map((m,i)=>[...m.keys()].sort((a,b)=>Math.abs(a-ideal[i])-Math.abs(b-ideal[i])));let best=null,cost=Infinity;
- for(const a of times[0]){const ca=(a-ideal[0])**2;if(ca>=cost)continue;
-  for(const b of times[1]){const cb=ca+(b-ideal[1])**2;if(cb>=cost||a+b>=d-1)continue;
-   for(const c of times[2]){const e=d-a-b-c;if(!maps[3].has(e))continue;const score=cb+(c-ideal[2])**2+(e-ideal[3])**2;if(score>=cost)continue;
+ for(const a of times[0]){const ca=(a-ideal[0])**2;if(ca>=cost)break;
+  for(const b of times[1]){const cb=ca+(b-ideal[1])**2;if(cb>=cost)break;if(a+b>=d-1)continue;
+   for(const c of times[2]){const cc=cb+(c-ideal[2])**2;if(cc>=cost)break;const e=d-a-b-c;if(!maps[3].has(e))continue;const score=cc+(e-ideal[3])**2;if(score>=cost)continue;
     const ids=matchFour([maps[0].get(a),maps[1].get(b),maps[2].get(c),maps[3].get(e)]);if(ids){best={ids,minutes:[a,b,c,e]};cost=score;if(cost===0)return best}
    }
   }
@@ -3043,9 +3043,9 @@ function genFeatures(t){
 function genOverlap(a,b){let common=0;for(let x of a)if(b.has(x))common++;return a.size&&b.size?common/Math.min(a.size,b.size):0}
 function genSimilarity(a,b){return (a.mode===b.mode&&a.mode!=='private'?2.5:0)+genOverlap(a.tokens,b.tokens)*6+genOverlap(a.stations,b.stations)*5}
 function genRank(pool,others=[],slot=1,weights=recentTaskWeights()){
- let refs=others.filter(Boolean).map(genFeatures);return pool.map(t=>{let f=genFeatures(t),cost=(weights.get(t.id)||0)*18+(t.private?0:1.5)+refs.reduce((sum,o)=>sum+genSimilarity(f,o),0);return {t,cost}}).sort((a,b)=>a.cost-b.cost||a.t.name.localeCompare(b.t.name,'es')).map(v=>v.t)
+ let refs=others.filter(Boolean).map(genFeatures);return pool.map(t=>{let cost=(weights.get(t.id)||0)*18+(t.private?0:1.5);if(refs.length){let f=genFeatures(t);cost+=refs.reduce((sum,o)=>sum+genSimilarity(f,o),0)}return {t,cost}}).sort((a,b)=>a.cost-b.cost||a.t.name.localeCompare(b.t.name,'es')).map(v=>v.t)
 }
-function chooseCompatible(pool){if(!pool.length)return undefined;let ranked=genRank(pool),n=Math.min(4,ranked.length),first=recentTaskWeights().get(ranked[0].id)||0;let options=ranked.slice(0,n).filter(t=>(recentTaskWeights().get(t.id)||0)===first&&!!t.private===!!ranked[0].private);return options[Math.floor(Math.random()*options.length)]||ranked[0]}
+function chooseCompatible(pool){if(!pool.length)return undefined;let weights=recentTaskWeights(),ranked=genRank(pool,[],1,weights),n=Math.min(4,ranked.length),first=weights.get(ranked[0].id)||0;let options=ranked.slice(0,n).filter(t=>(weights.get(t.id)||0)===first&&!!t.private===!!ranked[0].private);return options[Math.floor(Math.random()*options.length)]||ranked[0]}
 function genBestFour(slots,seed,features,weights,jitter,objective){
  // Bounded search improves a known valid matching; the seed guarantees feasibility.
  let get=id=>features.get(id),cost=(f,i,prior)=>{let c=(weights.get(f.t.id)||0)*18+(f.t.private?0:1.5)+(jitter.get(f.t.id)||0);
@@ -3073,6 +3073,7 @@ function matchFour(slots){
  for(let i of order)if(!assign(i,new Set()))return null;
  return ids
 }
+function cp119DurationMap(pool,d){const m=new Map();for(const t of pool){const r=taskRange(t);if(!r)continue;for(let n=Math.max(1,Math.ceil(r.tmin));n<=Math.min(d-3,180,r.tmax);n++){if(!m.has(n))m.set(n,[]);m.get(n).push(t)}}return new Map([...m].sort((a,b)=>a[0]-b[0]))}
 function fitTraining(s){
  let d=Number(s.d);if(!Number.isInteger(d)||d<4||d>180)return null;
  let warm=compatiblePool(s,'Activación',null),main=compatiblePool(s,s.objective,null);
@@ -3081,8 +3082,7 @@ function fitTraining(s){
  function order(pool){return pool.map(t=>({t,score:(weights.get(t.id)||0)*18+(t.private?0:1.5)+jitter.get(t.id)})).sort((a,b)=>a.score-b.score).map(x=>x.t)}
  function solve(w,m){
   if(!w.length||m.length<3)return null;
-  let wp=order(w),mp=order(m),wa=new Map(),ma=new Map(),ranges=new Map([...wp,...mp].map(v=>[v.id,taskRange(v)]));
-  for(let t=1;t<=Math.min(d-3,180);t++){let x=wp.filter(v=>{let r=ranges.get(v.id);return t>=r.tmin&&t<=r.tmax}),y=mp.filter(v=>{let r=ranges.get(v.id);return t>=r.tmin&&t<=r.tmax});if(x.length)wa.set(t,x);if(y.length)ma.set(t,y)}
+  let wp=order(w),mp=order(m),wa=cp119DurationMap(wp,d),ma=cp119DurationMap(mp,d);
   let wtimes=[...wa.keys()].sort((a,b)=>Math.abs(a-ideal[0])-Math.abs(b-ideal[0])),mtimes=[...ma.keys()].sort((a,b)=>a-b),best=null,score=Infinity;
   for(let wmin of wtimes){let rem=d-wmin,ws=(wmin-ideal[0])**2;if(ws>score)continue;
    for(let x of mtimes){if(x*3>rem)break;for(let y of mtimes){if(y<x)continue;if(x+2*y>rem)break;let z=rem-x-y;if(z<y||!ma.has(z))continue;
