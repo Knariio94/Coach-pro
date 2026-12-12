@@ -1006,7 +1006,7 @@ summary{font-size:14px}
 <script src="./technical-en.js"></script><script src="./support.js?v=1000"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V1.0.14';
+const CP_APP_VERSION='V1.0.15';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -1710,16 +1710,25 @@ function savedName(v){return typeof v?.title==='string'?v.title.trim().slice(0,1
 function savedTitle(v){return savedName(v)||(cp109Active(v?.settings)?cp109MixLabel():String(v?.settings?.objective||'Entrenamiento'))}
 function savedNormalize(v){return String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()}
 function savedDate(v){let d=new Date(v.created);return Number.isFinite(d.getTime())?d.toLocaleDateString(cp87Locale()):cp87Text('Sin fecha')}
+/* V1.0.15: index the real main-drill objectives of mixed saved sessions. */
+function cp115SavedObjectives(v){
+ const cfg=v?.settings||{},blocks=Array.isArray(v?.blocks)?v.blocks:[],slots=Array.isArray(cfg.mixedSlots)&&cfg.mixedSlots.length===3?cfg.mixedSlots:null;
+ const main=blocks.filter(b=>b&&b.label!=='Calentamiento'&&b.mix?.objective!=='Activación');
+ if(!slots&&!main.some(b=>objectives.includes(b.mix?.objective)))return objectives.includes(cfg.objective)?[cfg.objective]:[];
+ const found=main.map((b,i)=>objectives.includes(b.mix?.objective)?b.mix.objective:slots?.[i]?.objective).filter(o=>objectives.includes(o));
+ return [...new Set(found.length?found:(slots||[]).map(b=>b?.objective).filter(o=>objectives.includes(o)))];
+}
 function savedFilterRows(list,filters,taskName=()=> ''){
  let q=savedNormalize(filters.query),words=q.split(/\s+/).filter(Boolean);
  let rows=list.map((v,i)=>({v,i})).filter(({v})=>{
   if(!v?.settings||!Array.isArray(v.blocks))return false;
   let cfg=v.settings;
-  if(filters.objective!=='all'&&cfg.objective!==filters.objective)return false;
+  let sessionObjectives=cp115SavedObjectives(v);
+  if(filters.objective!=='all'&&!sessionObjectives.includes(filters.objective))return false;
   if(filters.category!=='all'&&cfg.category!==filters.category)return false;
   if(filters.duration!=='all'&&Number(cfg.d)!==Number(filters.duration))return false;
   if(filters.status!=='all'&&(filters.status==='approved')!==!!v.approved)return false;
-  let text=savedNormalize([savedTitle(v),cfg.objective,cfg.category,cfg.day,savedDate(v),...v.blocks.map(b=>taskName(b.id))].join(' '));
+  let text=savedNormalize([savedTitle(v),...sessionObjectives,...sessionObjectives.map(o=>cp87Text(o)),cfg.category,cfg.day,savedDate(v),...v.blocks.map(b=>taskName(b.id))].join(' '));
   return words.every(w=>text.includes(w))
  });
  return rows.sort((a,b)=>{if(filters.sort==='name')return savedTitle(a.v).localeCompare(savedTitle(b.v),'es')||a.i-b.i;if(filters.sort==='duration')return (+a.v.settings.d)-(+b.v.settings.d)||a.i-b.i;let d=(Date.parse(b.v.created)||0)-(Date.parse(a.v.created)||0);return (filters.sort==='oldest'?-d:d)||a.i-b.i})
@@ -1732,13 +1741,13 @@ function savedDuplicateRecord(v,list,now=Date.now()){
 function savedCards(){
  let rows=savedRows();return rows.map(({v,i})=>{
  let cfg=v.settings,editing=savedEditing===i,custom=savedName(v);
- return '<article class="saved-card"><div class="row between"><small>'+esc(savedDate(v))+'</small><span class="tag">'+esc(cp87Text(v.approved?'✓ Aprobada':'Borrador'))+'</span></div><h3>'+esc(custom||cp87Text(savedTitle(v)))+'</h3><div class="meta">'+(custom?esc(cp87Text(cfg.objective))+' · ':'')+esc(cp87Text(cfg.category))+' · '+esc(cfg.d)+' min</div><div class="meta">'+esc(cfg.n)+' de campo + '+esc(cfg.k)+' porteros · '+v.blocks.length+' tareas</div>'+(editing?'<div class="saved-rename"><label class="field">'+esc(cp87Text("Nombre de la sesión"))+'<input id="saved-rename-value" maxlength="100" value="'+esc(custom||savedTitle(v))+'" placeholder="Nombre personalizado"></label><div class="row"><button class="primary small" data-saved-rename-save="'+i+'">'+esc(cp87Text("Guardar nombre"))+'</button><button class="small" id="saved-rename-cancel">'+esc(cp87Text("Cancelar"))+'</button></div><small>Deja vacío para mostrar el objetivo original.</small></div>':'<div class="saved-card-actions"><button class="primary" data-open="'+i+'">'+esc(cp87Text("Abrir sesión"))+'</button><button data-saved-rename="'+i+'">'+esc(cp87Text("Renombrar"))+'</button><button data-saved-duplicate="'+i+'">'+esc(cp87Text("Duplicar"))+'</button>'+cpShareButton(i,'session')+'<button data-delete="'+i+'">'+esc(cp87Text("Eliminar"))+'</button></div>')+'</article>'
+ return '<article class="saved-card"><div class="row between"><small>'+esc(savedDate(v))+'</small><span class="tag">'+esc(cp87Text(v.approved?'✓ Aprobada':'Borrador'))+'</span></div><h3>'+esc(custom||cp87Text(savedTitle(v)))+'</h3><div class="meta">'+(custom||cp109Active(cfg)?esc(cp115SavedObjectives(v).map(o=>cp87Text(o)).join(' · '))+' · ':'')+esc(cp87Text(cfg.category))+' · '+esc(cfg.d)+' min</div><div class="meta">'+esc(cfg.n)+' de campo + '+esc(cfg.k)+' porteros · '+v.blocks.length+' tareas</div>'+(editing?'<div class="saved-rename"><label class="field">'+esc(cp87Text("Nombre de la sesión"))+'<input id="saved-rename-value" maxlength="100" value="'+esc(custom||savedTitle(v))+'" placeholder="Nombre personalizado"></label><div class="row"><button class="primary small" data-saved-rename-save="'+i+'">'+esc(cp87Text("Guardar nombre"))+'</button><button class="small" id="saved-rename-cancel">'+esc(cp87Text("Cancelar"))+'</button></div><small>Deja vacío para mostrar el objetivo original.</small></div>':'<div class="saved-card-actions"><button class="primary" data-open="'+i+'">'+esc(cp87Text("Abrir sesión"))+'</button><button data-saved-rename="'+i+'">'+esc(cp87Text("Renombrar"))+'</button><button data-saved-duplicate="'+i+'">'+esc(cp87Text("Duplicar"))+'</button>'+cpShareButton(i,'session')+'<button data-delete="'+i+'">'+esc(cp87Text("Eliminar"))+'</button></div>')+'</article>'
  }).join('')||'<section class="panel"><p class="muted">'+esc(cp87Text(saved.length?'No hay sesiones que coincidan con los filtros.':'Aún no tienes sesiones guardadas.'))+'</p>'+(saved.length?'':'<button class="primary full" data-tab="session">'+esc(cp87Text("Crear entrenamiento"))+'</button>')+'</section>'
 }
 function savedView(){
  let opts=(id,options,value)=>'<select id="'+id+'">'+options.map(([k,t])=>'<option value="'+esc(k)+'" '+(String(k)===String(value)?'selected':'')+'>'+esc(cp87Text(t))+'</option>').join('')+'</select>';
  let values=k=>[...new Set(saved.map(v=>v?.settings?.[k]).filter(v=>v!==undefined&&v!==null&&v!==''))];
- let objs=values('objective').sort((a,b)=>String(a).localeCompare(String(b),'es')),cats=values('category').sort((a,b)=>String(a).localeCompare(String(b),'es')),dur=values('d').sort((a,b)=>a-b);
+ let objs=[...new Set(saved.flatMap(cp115SavedObjectives))].sort((a,b)=>String(a).localeCompare(String(b),'es')),cats=values('category').sort((a,b)=>String(a).localeCompare(String(b),'es')),dur=values('d').sort((a,b)=>a-b);
  if(savedObjective!=='all'&&!objs.includes(savedObjective))savedObjective='all';if(savedCategory!=='all'&&!cats.includes(savedCategory))savedCategory='all';if(savedDuration!=='all'&&!dur.some(x=>String(x)===savedDuration))savedDuration='all';
  return '<section class="panel saved-filters"><div class="eyebrow">'+esc(cp87Text("Mi biblioteca de entrenamientos"))+'</div><h2>'+esc(cp87Text("Sesiones guardadas"))+' · '+saved.length+'</h2>'+cpShareImportButton()+'<div class="cp103-box cp112-saved-search"><h3>'+esc(cp85Lang==='en'?'Search and filters':'Búsqueda y filtros')+'</h3><label class="field">'+esc(cp87Text("Buscar sesión"))+'<input id="saved-query" value="'+esc(savedQuery)+'" placeholder="Nombre, objetivo o ejercicio…"></label><div class="grid"><label class="field">'+esc(cp87Text("Objetivo"))+opts('saved-objective',[['all','Todos'],...objs.map(x=>[x,x])],savedObjective)+'</label><label class="field">'+esc(cp87Text("Categoría"))+opts('saved-category',[['all','Todas'],...cats.map(x=>[x,x])],savedCategory)+'</label><label class="field">'+esc(cp87Text("Duración"))+opts('saved-duration',[['all','Todas'],...dur.map(x=>[x,x+' min'])],savedDuration)+'</label><label class="field">'+esc(cp87Text("Estado"))+opts('saved-status',[['all','Todos'],['approved','Aprobadas'],['draft','Borradores']],savedStatus)+'</label></div><div class="row saved-sort-row"><label class="field">'+esc(cp87Text("Ordenar"))+opts('saved-sort',[['recent','Más recientes'],['oldest','Más antiguas'],['name','Nombre A–Z'],['duration','Menor duración']],savedSort)+'</label><button id="saved-reset" class="small">'+esc(cp87Text("Limpiar filtros"))+'</button></div></div><div class="row between"><small id="saved-count" aria-live="polite">'+savedRows().length+' de '+saved.length+' sesiones</small></div><details><summary>'+esc(cp87Text("Copias de seguridad"))+'</summary><p class="meta">'+esc(cp87Text("Exporta tus datos antes de cambiar de dispositivo."))+'</p><button id="backup" class="full small">'+esc(cp87Text("Exportar copia completa JSON"))+'</button><label class="field">'+esc(cp87Text("Importar copia"))+'<input type="file" id="restore" accept=".json,application/json"></label></details></section><div id="saved-results">'+savedCards()+'</div>'
 }
