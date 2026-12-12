@@ -1034,7 +1034,7 @@ summary{font-size:14px}
 <script src="./technical-en.js"></script><script src="./support.js?v=1000"></script>
 <script>
 'use strict';
-const CP_APP_VERSION='V1.0.19';
+const CP_APP_VERSION='V1.0.20';
 const objectives=['Técnica','Posesión','Finalización','Transiciones','Salida de balón','Presión','Velocidad','Fuerza','Resistencia','ABP','Recuperación','Defensa','Juego'];
 // Each task is explicitly a drill, not a complete session. Its allocation is calculated for the actual attendance.
 const raw=[
@@ -1216,22 +1216,27 @@ async function refreshGraphicCount(){
   if(el.isConnected)el.textContent=ids.size+' / '+active.length+' fichas importadas con gráfico · '+(active.length-ids.size)+' pendientes.';
  }catch(e){if(el.isConnected)el.textContent='No se ha podido consultar el almacenamiento de gráficos.'}
 }
-async function hydrateGraphics(){
+function cp120GraphicVisible(node){if(!node.isConnected)return false;for(let p=node.parentElement;p;p=p.parentElement){if(p.tagName==='DETAILS'&&!p.open)return false}return true}
+let cp120GraphicToken=0;
+async function hydrateGraphics(force=false){
  if(document.getElementById('graphic-count')?.closest('details')?.open)refreshGraphicCount();
- let nodes=[...document.querySelectorAll('[data-graphic-id]')];if(!nodes.length)return;
- let pending=new Map();
+ let nodes=[...document.querySelectorAll('[data-graphic-id]')].filter(node=>cp120GraphicVisible(node)&&(force||!node.dataset.cp120GraphicState));if(force)document.querySelectorAll('[data-graphic-id]').forEach(node=>{if(!cp120GraphicVisible(node)){delete node.dataset.cp120GraphicState;delete node.dataset.cp120GraphicToken}});if(!nodes.length)return;
+ let pending=new Map(),token=String(++cp120GraphicToken);for(const node of nodes){node.dataset.cp120GraphicState='loading';node.dataset.cp120GraphicToken=token}
  for(let node of nodes){
+  if(!cp120GraphicVisible(node)){if(node.dataset.cp120GraphicToken===token)delete node.dataset.cp120GraphicState;continue}
   let id=node.dataset.graphicId,t=privateExercises.find(x=>x.id===id),content=node.querySelector('.graphic-content'),remove=node.querySelector('[data-graphic-remove]');
-  if(!t||!content)continue;
+  if(!t||!content){delete node.dataset.cp120GraphicState;continue}
   if(!pending.has(id))pending.set(id,graphicGet(id).catch(()=>null));
   let p=graphicClean(await pending.get(id),t);
-  if(!node.isConnected)continue;
+  if(node.dataset.cp120GraphicToken!==token)continue;
+  if(!cp120GraphicVisible(node)){delete node.dataset.cp120GraphicState;continue}
   const original=p?'<img class="graphic-img" loading="lazy" src="'+esc(p.data)+'" alt="'+esc(cp85Lang==='en'?'Original drill diagram':'Gráfico de '+t.name)+'"><p class="meta">'+esc(cpEnText(p.source||'Gráfico aportado por el entrenador'))+' · '+esc(cpEnText('Comprueba que corresponda a la organización revisada.'))+'</p>':'<p class="meta">'+esc(cpEnText('Esta ficha aún no tiene gráfico asociado.'))+'</p>';
   const translated=cpEnImportedCircuitGraphic(t);
   content.innerHTML=translated+(translated&&p?'<details><summary>Original diagram (Spanish)</summary>'+original+'</details>':original);
-  if(remove)remove.classList.toggle('hidden',!p);
+  if(remove)remove.classList.toggle('hidden',!p);node.dataset.cp120GraphicState='ready';
  }
 }
+document.addEventListener('toggle',e=>{if(e.target.tagName==='DETAILS'&&e.target.open&&e.target.isConnected&&e.target.querySelector('[data-graphic-id]'))void hydrateGraphics()},true);
 function graphicPatch(z,existing=[]){
  if(!z||z.format!=='coach-pro-graphics'||!Array.isArray(z.graphics)||z.graphics.length>1000)throw Error('Paquete de gráficos incompatible');
  let map=new Map(privateExercises.map(t=>[t.id,t])),seen=new Set(),have=new Set(existing.map(p=>p.id)),records=[],skipped=0,duplicates=0;
@@ -1255,12 +1260,12 @@ async function graphicExport(){
 }
 document.addEventListener('change',async e=>{
  let x=e.target;
- if(x.id==='graphic-import'&&x.files?.[0]){try{let file=x.files[0];if(file.size>200000000)throw Error('Divide el paquete en archivos menores de 200 MB.');let result=await importGraphics(JSON.parse(await file.text()));if(result){await hydrateGraphics();notify(result.records.length+' gráficos añadidos; '+result.duplicates+' existentes; '+result.skipped+' no coincidentes o inválidos.')}}catch(err){notify(err.message||'No se pudieron importar los gráficos.')}finally{x.value=''}return}
- if(x.dataset.graphicUpload&&x.files?.[0]){try{if(await graphicUpload(x.dataset.graphicUpload,x.files[0])){await hydrateGraphics();cpConfirm('Gráfico guardado en este dispositivo.',null)}}catch(err){notify(err.message||'No se pudo guardar la imagen.')}finally{x.value=''}}
+ if(x.id==='graphic-import'&&x.files?.[0]){try{let file=x.files[0];if(file.size>200000000)throw Error('Divide el paquete en archivos menores de 200 MB.');let result=await importGraphics(JSON.parse(await file.text()));if(result){await hydrateGraphics(true);notify(result.records.length+' gráficos añadidos; '+result.duplicates+' existentes; '+result.skipped+' no coincidentes o inválidos.')}}catch(err){notify(err.message||'No se pudieron importar los gráficos.')}finally{x.value=''}return}
+ if(x.dataset.graphicUpload&&x.files?.[0]){try{if(await graphicUpload(x.dataset.graphicUpload,x.files[0])){await hydrateGraphics(true);cpConfirm('Gráfico guardado en este dispositivo.',null)}}catch(err){notify(err.message||'No se pudo guardar la imagen.')}finally{x.value=''}}
 });
 document.addEventListener('click',async e=>{let b=e.target.closest('button');if(!b)return;
  if(b.id==='graphic-export'){try{await graphicExport()}catch(err){notify('No se pudo exportar la copia de gráficos.')}return}
- if(b.dataset.graphicRemove&&confirm('¿Quitar solo el gráfico de esta ficha?')){try{await graphicWrite([],[b.dataset.graphicRemove]);await hydrateGraphics();cpConfirm('Gráfico eliminado; ficha conservada.',b)}catch(err){notify('No se pudo quitar el gráfico.')}}
+ if(b.dataset.graphicRemove&&confirm('¿Quitar solo el gráfico de esta ficha?')){try{await graphicWrite([],[b.dataset.graphicRemove]);await hydrateGraphics(true);cpConfirm('Gráfico eliminado; ficha conservada.',b)}catch(err){notify('No se pudo quitar el gráfico.')}}
 });
 function pick(cat,exclude=[]){let a=tasks.filter(t=>t.cat===cat&&!exclude.includes(t.id));return a[Math.floor(Math.random()*a.length)]?.id}
 function minutes(d){d=Math.max(4,Math.min(720,Math.round(Number(d)||90)));let unit=d>=45&&d%5===0?5:1;let warm=Math.max(1,d-540,Math.min(180,Math.round(d*.17/unit)*unit,d-3));let rem=d-warm;let a=Math.max(1,rem-360,Math.min(180,Math.round(rem/3/unit)*unit,rem-2));let b=Math.max(1,rem-a-180,Math.min(180,Math.round((rem-a)/2/unit)*unit,rem-a-1));return[warm,a,b,rem-a-b]}
@@ -2111,7 +2116,7 @@ async function bVideoFlatMP4(j){
  }catch(e){if(bVideoJob!==j)return true;try{j.encoder?.close()}catch(e){}j.encoder=null;return false}
 }
 
-function bVideoRelease(j){clearTimeout(j.timer);try{j.encoder?.close()}catch(e){}if(j.stream)j.stream.getTracks().forEach(t=>t.stop());j.canvas.width=2;j.canvas.height=2}
+function bVideoRelease(j){clearTimeout(j.timer);try{j.encoder?.close()}catch(e){}if(j.recorder){j.recorder.ondataavailable=null;j.recorder.onerror=null;j.recorder.onstop=null}if(j.stream)j.stream.getTracks().forEach(t=>t.stop());j.chunks.length=0;j.encoder=null;j.recorder=null;j.stream=null;j.canvas.width=2;j.canvas.height=2}
 function bVideoCancel(message='Exportación cancelada.',error=false){
  let j=bVideoJob;if(!j)return;
  bVideoJob=null;
@@ -2142,7 +2147,7 @@ function bVideoRecorder(j){
   try{
    let rec=new MediaRecorder(j.stream,{...(mime?{mimeType:mime}:{}),videoBitsPerSecond:2500000});
    j.mime=mime;j.recorder=rec;
-   rec.ondataavailable=e=>{if(e.data&&e.data.size)j.chunks.push(e.data)};
+   rec.ondataavailable=e=>{if(bVideoJob===j&&e.data&&e.data.size)j.chunks.push(e.data)};
    rec.onerror=()=>{if(bVideoJob===j)bVideoCancel('No se pudo grabar el vídeo en este navegador.',true)};
    rec.onstop=()=>bVideoComplete(j);
    rec.start(500);return
